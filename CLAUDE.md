@@ -51,6 +51,17 @@ Small static web app to study for the Israeli theory test, class B, **English on
   Instant mode saves on tap; end mode saves on Next / End session.
 - Not a git repo yet. Tests were ad-hoc Playwright scripts (not kept in the project).
 
+## Project documentation (Google Drive)
+- Projects are documented in the user's Google Drive, folder "KYC Online Projects"
+  (the account is in Claude's memory, not written here). Index doc: "00 ראשי".
+  This project's status doc: "מצב - אפליקציית תיאוריה".
+1. At the start: read "00 ראשי" and this project's status doc.
+2. Compare with what was actually done; show the user what is missing or out of date BEFORE writing.
+3. After approval: create an updated status doc (goal, what was decided, where we stopped, next step)
+   and move the old one to "99 ארכיון".
+4. When starting something new, ask the user whether to document it there.
+5. Never write passwords, keys or account details in Drive.
+
 ## Working style
 - Explain to the user in Hebrew, in small steps. Code/comments in English.
 - Stop after each step and wait for approval.
