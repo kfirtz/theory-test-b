@@ -145,7 +145,19 @@ E = {
 src = open(os.path.join(H, '..', 'data/questions.js'), encoding='utf-8').read()
 signs = {q['id'] for q in json.loads(src[src.index('['):src.rindex(']') + 1]) if q['topic'] == 'signs'}
 assert set(E) <= signs, set(E) - signs  # every explanation must belong to a class-B Traffic signs question
-print('explained', len(E), 'of', len(signs), 'Traffic signs questions')
+# More explanations, one JSON file per topic: tools/explanations/<topic>.json = {"<id>": ["why", "tip or empty"]}
+allq = {q['id']: q for q in json.loads(src[src.index('['):src.rindex(']') + 1])}
+for f in sorted(os.listdir(os.path.join(H, 'explanations'))):
+    if not f.endswith('.json'): continue
+    topic = f[:-5]
+    for k, (w, t) in json.load(open(os.path.join(H, 'explanations', f), encoding='utf-8')).items():
+        i = int(k)
+        assert i in allq and allq[i]['topic'] == topic, (f, i)
+        assert i not in E, ('duplicate', i)
+        assert w.strip(), ('empty why', i)
+        E[i] = (w.strip(), (t or "").strip() or None)
+from collections import Counter
+print('explained:', dict(Counter(allq[i]['topic'] for i in E)), 'total', len(E))
 out = {str(i): {k: v for k, v in (('why', w), ('tip', t)) if v} for i, (w, t) in sorted(E.items())}
 open(os.path.join(H, '..', 'data/explanations.js'), 'w', encoding='utf-8').write(
     '// AI-written study aids (NOT official). Official questions/answers are never edited.\n'

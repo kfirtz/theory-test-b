@@ -1,0 +1,426 @@
+{
+"688": [
+"Wheels on the same axle work as a pair, so they must match in size and follow the manufacturer's manual. Date, colour or brand are not the point.",
+"Same axle = same size, as the manual says."
+],
+"689": [
+"The handbrake holds a parked vehicle in place. It is not meant for normal braking.",
+"Handbrake = parking."
+],
+"696": [
+"Seat belts, head rests and airbags are the parts built to protect people in a crash.",
+"Wipers, fog lights and pedals help you drive; they do not protect you in a crash."
+],
+"742": [
+"In an automatic car a sharp, quick press on the accelerator (kick-down), or a special switch, makes the gearbox drop to a lower gear.",
+"Kick-down = press the gas pedal hard and fast."
+],
+"743": [
+"To leave P you must press the brake pedal and the selector lock button, then move the selector to the drive position.",
+"Brake + lock button, then move the selector."
+],
+"765": [
+"Keeping a safe distance lets you drive smoothly. Less sudden braking and accelerating means less brake wear and less fuel.",
+"Smooth driving saves brakes and fuel."
+],
+"830": [
+"A hybrid has an electric engine next to its regular engine.",
+"Hybrid = regular engine + electric engine."
+],
+"886": [
+"A hybrid uses less fuel than a regular vehicle, because the electric engine shares the work.",
+"Hybrid = lower fuel consumption."
+],
+"935": [
+"A brake warning light means the brakes may not work properly. Stop and do not drive on.",
+"Brake warning light = stop, do not continue."
+],
+"986": [
+"Brakes work by friction: the brake pads press on the brake disc and slow the wheel.",
+"Pads rub the disc = friction."
+],
+"987": [
+"Using the brakes too much makes them very hot, and hot brakes brake less well.",
+"Too much braking = overheating = weaker brakes."
+],
+"988": [
+"On a long steep descent, use a lower gear so the engine helps to slow the car, and use the brakes only partly. This keeps the brakes from overheating.",
+"Long downhill: low gear + light braking."
+],
+"989": [
+"Overheated brakes lose much of their braking power.",
+"Hot brakes = weak brakes."
+],
+"990": [
+"Overheated brakes brake less well, and you may smell something burning.",
+"Weaker braking + burning smell."
+],
+"991": [
+"Stop and let the brakes cool down. Then continue in a very low gear so the engine does more of the braking.",
+"Hot brakes: stop, cool down, then low gear."
+],
+"992": [
+"ABS keeps the wheels from locking, so you can still steer while braking.",
+"ABS = you can steer while braking."
+],
+"993": [
+"A wheel that is locked slides instead of turning, so you lose the ability to steer.",
+"Locked wheels = no steering."
+],
+"994": [
+"Wheel locking is when the wheels stop turning because of strong, continuous braking, and the car slides.",
+"Locking = wheels stop turning while the car still moves."
+],
+"995": [
+"The starter turns the engine so that it starts running.",
+"Starter = starts the engine."
+],
+"996": [
+"The driver checks the brakes: the brake fluid level, how well the car brakes, and any vibration or noise while braking.",
+"Fluid level + braking power + noises."
+],
+"997": [
+"The handbrake does not work on all the wheels and is not very strong, so it is only for parking.",
+"Handbrake is weak: parking only."
+],
+"999": [
+"A brake fault is dangerous. Stop driving at once and have the car towed to a garage.",
+"Brake fault = stop and tow, do not drive on."
+],
+"1000": [
+"On a long descent, use a low gear so the engine helps to hold the speed.",
+"Never neutral downhill: low gear."
+],
+"1001": [
+"ABS keeps your ability to steer and manoeuvre during emergency braking.",
+"ABS = steering while braking hard."
+],
+"1002": [
+"ESP helps keep the car stable and reduces the danger of skidding.",
+"ESP = against skidding. ABS = against wheel locking."
+],
+"1003": [
+"ESP brakes each wheel separately and controls the engine power to keep the car on course.",
+"ESP works on each wheel separately."
+],
+"1004": [
+"ESP is the system that stabilizes the car when it skids or might roll over.",
+"Skidding or rolling over = ESP."
+],
+"1005": [
+"Bumpers absorb part of the hit and reduce damage in an accident.",
+"Bumpers reduce damage; they do not prevent accidents."
+],
+"1008": [
+"Hard objects sticking out inside the car can hit and injure people in a crash.",
+"Anything hard inside the cabin can hurt you in a crash."
+],
+"1009": [
+"An airbag works together with the seat belt. Without a seat belt, the person is thrown into the airbag and can be badly hurt.",
+"Airbag only with a seat belt."
+],
+"1010": [
+"Airbags do not replace seat belts. Seat belts must be fastened whenever the vehicle is moving.",
+"Airbags + seat belts, always both."
+],
+"1011": [
+"SRS is the airbag system: airbags fill with air in a collision to reduce the impact on the people inside.",
+"SRS = airbags."
+],
+"1012": [
+"If the seat is tilted too far back, the seat belt cannot hold the body properly in a crash.",
+"Seat too far back = belt works badly."
+],
+"1013": [
+"Head rests stop the head from jerking back and forth (whiplash) when the car is hit from behind.",
+"Head rest = against whiplash."
+],
+"1014": [
+"The head rests reduce whiplash, the sharp back-and-forth movement of the head in a crash.",
+"Whiplash = head rest."
+],
+"1015": [
+"Bad wipers do not clean the glass, so you see less, and they can also scratch the windshield.",
+"Bad wipers = poor view + scratched glass."
+],
+"1016": [
+"A working engine matters for safety, especially when you need power to get out of an emergency.",
+"Engine power can help you escape danger."
+],
+"1017": [
+"Calm, moderate driving and correct tyre pressure make the tyres last longer.",
+"Correct pressure + calm driving = longer tyre life."
+],
+"1018": [
+"Check tyre pressure before driving, when the tyres are cold, so the reading is correct.",
+"Check pressure on cold tyres."
+],
+"1019": [
+"When a lamp does not work, check its bulb and the fuse connected to it.",
+"Lamp out = check bulb and fuse."
+],
+"1020": [
+"If the indicator light on the dashboard flashes too fast, one of the indicator bulbs is probably not working.",
+"Fast blinking = a bulb is out."
+],
+"1021": [
+"Use the type of bulb that the manufacturer's manual says.",
+"Spare parts: what the manual says."
+],
+"1023": [
+"A broken headlamp lens spreads the light in the wrong direction, so it can dazzle other drivers.",
+"Broken lens = you blind others."
+],
+"1024": [
+"The spare tyre needs the pressure stated by the manufacturer, like the other tyres.",
+"Tyre pressure always = manufacturer's value."
+],
+"1025": [
+"The correct tyre pressure is the one in the manufacturer's manual.",
+"Tyre pressure = manufacturer's manual."
+],
+"1026": [
+"Too little air makes the tyres wear out faster and makes the car less stable.",
+"Low pressure = faster wear + less stability."
+],
+"1027": [
+"Too much air makes the tyres wear unevenly, so they do not last as long.",
+"High pressure = uneven wear."
+],
+"1028": [
+"The required tyre pressure is written in the manufacturer's manual.",
+"Tyre information = manufacturer's manual."
+],
+"1029": [
+"A tyre with too little air bends more as it rolls and gets too hot.",
+"Low pressure = hot tyre."
+],
+"1030": [
+"A soft tyre rolls less easily, so the car uses more fuel and pollutes more.",
+"Low pressure = more fuel, more pollution."
+],
+"1031": [
+"The correct tyre size is the one set by the vehicle's manufacturer, not by the tyre maker or the garage.",
+"The car's manufacturer decides the tyre size."
+],
+"1032": [
+"The permitted tyre size is set by the manufacturer and written in the vehicle's registration document.",
+"Manufacturer + registration document."
+],
+"1033": [
+"After changing a wheel, tighten the nuts once the jack is removed, and check them again after a short drive (50 km).",
+"Tighten, then tighten again after 50 km."
+],
+"1034": [
+"Check the oil with the dipstick when the engine is cold and turned off.",
+"Oil check: dipstick, cold engine, engine off."
+],
+"1035": [
+"Changing the tyre size needs approval in advance from the Licensing Authority of the Ministry of Transport.",
+"Different tyre size = approval first."
+],
+"1037": [
+"Replace the fire extinguisher once it has been used, even partly, or when its gauge shows low pressure.",
+"Used or low pressure = replace."
+],
+"1038": [
+"Check tyre pressure when the tyres are cold. Hot tyres give a higher, misleading reading.",
+"Cold tyres = correct reading."
+],
+"1039": [
+"A leaking exhaust can let burnt gases into the cabin. Breathing them can make people lose consciousness.",
+"Exhaust leak = poisonous gas inside the car."
+],
+"1040": [
+"A closed garage has little fresh air. Exhaust gases build up, so do not leave the engine running for long.",
+"Closed space + running engine = dangerous gases."
+],
+"1041": [
+"Changing gear at the right speed and avoiding high engine revs saves fuel.",
+"Right gear, low revs = less fuel."
+],
+"1042": [
+"Regular maintenance of the engine and the other systems keeps emissions low.",
+"Maintenance = less pollution."
+],
+"1045": [
+"The handbrake holds the vehicle so it does not move or roll downhill.",
+"Handbrake = keeps the car in place."
+],
+"1046": [
+"The vehicle's emissions are checked in the annual test at a licensing facility.",
+"Emissions = annual test."
+],
+"1047": [
+"With low pressure in one front tyre, the steering pulls towards that tyre.",
+"The car pulls to the side of the soft tyre."
+],
+"1048": [
+"Problems in the steering system can make the front tyres wear unevenly.",
+"Uneven front tyre wear = check the steering."
+],
+"1049": [
+"Low pressure in one of the front tyres makes the steering wheel pull to one side.",
+"Pulling steering = front tyre pressure."
+],
+"1050": [
+"Loosen the nuts while the wheel is still on the ground, then lift the car with the jack, and only then remove the nuts completely.",
+"Loosen, lift, remove."
+],
+"1051": [
+"The required tyre pressure is written on a sticker inside the vehicle.",
+"Tyre pressure: sticker in the car (and the manual)."
+],
+"1052": [
+"The dashboard shows the driver information from the vehicle's systems and lets them control those systems.",
+"Dashboard = information and control."
+],
+"1055": [
+"A safety fault in the steering or brakes is dangerous. Stop driving at once.",
+"Steering or brake fault = stop now."
+],
+"1056": [
+"Safety parts may be repaired only by a qualified mechanic in a licensed garage.",
+"Safety repairs = licensed garage only."
+],
+"1057": [
+"Preventive maintenance is regular, planned care that keeps the vehicle and its systems working properly.",
+"Preventive = planned in advance, before things break."
+],
+"1058": [
+"Service the vehicle as often as the manufacturer recommends.",
+"Maintenance schedule = manufacturer."
+],
+"1059": [
+"Moderate driving without hard acceleration saves fuel.",
+"Gentle on the gas = less fuel."
+],
+"1062": [
+"The clutch connects and disconnects the engine's turning from the gearbox.",
+"Clutch = connects/disconnects engine and gearbox."
+],
+"1064": [
+"Using a GPS while driving takes your attention off the road.",
+"GPS while driving = distraction."
+],
+"1065": [
+"A GPS shows where the vehicle is and helps the driver reach the destination.",
+"GPS = location + directions."
+],
+"1066": [
+"Place the jack where the manufacturer marked it, or another strong, safe place close to the wheel you are changing.",
+"Jack: the marked point near the wheel."
+],
+"1067": [
+"Besides holding a parked car, the handbrake can serve as an emergency brake.",
+null
+],
+"1068": [
+"Tyre pressure is checked with a tyre pressure gauge. Looking at the tyre is not enough.",
+"Pressure = gauge, not your eyes."
+],
+"1069": [
+"The fuel light means you need fuel soon, not that something is broken, so you can keep driving to a filling station.",
+"Fuel light = refuel soon. Engine, brake, oil lights = stop."
+],
+"1077": [
+"Before lifting the car, make sure it cannot move (handbrake on, blocks under the wheels) and loosen the wheel nuts.",
+"Secure the car, loosen the nuts, then lift."
+],
+"1079": [
+"Stop and let the engine run at medium revs so it can cool down. If it does not cool down, turn it off.",
+null
+],
+"1080": [
+"The driver regularly checks fluids and oil, tyre pressure, and that the lamps and wipers work.",
+"Fluids, tyres, lights, wipers."
+],
+"1081": [
+"The driver checks four fluids: engine oil, coolant, brake fluid and windshield washer fluid.",
+"Oil, coolant, brake fluid, washer fluid."
+],
+"1287": [
+"The right gear and a moderate speed (up to 90 k.p.h) keep fuel consumption low.",
+"Right gear + moderate speed."
+],
+"1288": [
+"Driving calmly within the speed limit and keeping the correct tyre pressure reduce fuel consumption.",
+"Calm driving + correct pressure."
+],
+"1289": [
+"Maintenance by the manufacturer's manual reduces fuel consumption and wear of the vehicle's parts.",
+"Good maintenance = less fuel, less wear."
+],
+"1290": [
+"According to the question, a manual gearbox usually uses less fuel than an automatic.",
+null
+],
+"1468": [
+"A tyre's manufacture date is marked on the tyre itself.",
+"The date is on the tyre."
+],
+"1485": [
+"Emergency lights (hazard lights) are all the indicators flashing together.",
+"All indicators blinking = emergency lights."
+],
+"1498": [
+"Pressing the clutch pedal disconnects the engine from the wheels.",
+"Clutch pedal = disconnect."
+],
+"1499": [
+"Before lifting the car, make sure in every possible way that it cannot move.",
+"First: the car must not be able to move."
+],
+"1562": [
+"If the handbrake light is on while driving, the handbrake is still on. Release it, because it is braking the car.",
+"Handbrake light while driving = release it."
+],
+"1578": [
+"The driver controls the vehicle with three systems: brakes, steering and accelerator.",
+"Control = brake, steer, accelerate."
+],
+"1656": [
+"Check the tyre's manufacture date, so you do not buy a tyre that is too old (over 6 years).",
+"New tyre: check the date (not over 6 years)."
+],
+"1673": [
+"For a used tyre, check its manufacture date so it is not too old (over 2 years).",
+"Used tyre: not over 2 years old."
+],
+"1675": [
+"The oil pressure light means the engine may not be getting oil. Stop at once and turn off the engine.",
+"Oil light = stop and turn off the engine."
+],
+"1691": [
+"A seat belt worn properly reduces how badly people are hurt in an accident.",
+"Seat belt reduces injury; it does not prevent accidents."
+],
+"1694": [
+"Headlights that are not adjusted properly do not light the road as they should.",
+"Badly adjusted lights = poorly lit road."
+],
+"1702": [
+"With ABS, hard braking makes the brake pedal vibrate and the system make noise. This is normal.",
+"ABS: vibration and noise are normal, keep pressing."
+],
+"1706": [
+"The blue light on the dashboard shows that the high beam is on.",
+"Blue light = high beam."
+],
+"1708": [
+"The grooves in the tyre tread let water out from under the tyre on wet roads, so the tyre keeps grip on the road.",
+"Grooves = drain water, keep grip."
+],
+"1744": [
+"ESP prevents loss of control in a skid and keeps the vehicle on its course.",
+"ESP = against skidding. ABS = against wheel locking."
+],
+"1778": [
+"In the annual test the facility records the vehicle's mileage from the odometer.",
+"Annual test records the kilometres."
+],
+"1789": [
+"Check the engine oil before starting the engine, with the car on level ground.",
+"Oil: engine cold, level ground."
+]
+}
