@@ -49,7 +49,7 @@ Small static web app to study for the Israeli theory test, class B, **English on
 - Storage keys: `tt.profiles` [{id,name}], `tt.current` id, `tt.p.<id>` {mistakes:{qid:streak}}.
   Wrong answer -> streak 0; correct answer on a listed question -> +1; at 3 it is removed.
   Instant mode saves on tap; end mode saves on Next / End session.
-- Not a git repo yet. Tests were ad-hoc Playwright scripts (not kept in the project).
+- Git: pushed to GitHub repo theory-test-b, branch main. Tests were ad-hoc Playwright scripts (not kept in the project).
 
 ## Project documentation (Google Drive)
 - Projects are documented in the user's Google Drive, folder "KYC Online Projects"
