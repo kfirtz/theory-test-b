@@ -1,0 +1,1222 @@
+{
+"43": [
+"Another person may guide you while you reverse. It is allowed, not required.",
+"Permitted, not obligatory."
+],
+"140": [
+"Slow down whenever your vehicle, a passer-by or property is at risk.",
+"Any risk = slow down."
+],
+"142": [
+"The picture shows a give-way sign and a pedestrian crossing ahead, so slow down.",
+"Give-way sign + crossing = slow down."
+],
+"144": [
+"People are walking at the edge of the road ahead, so slow down.",
+"Pedestrians at the roadside = slow down."
+],
+"145": [
+"An emergency stop is only for preventing an accident that cannot be prevented any other way, because a sudden stop is itself dangerous for the traffic behind you.",
+"Emergency stop = the only way to prevent an accident."
+],
+"179": [
+"You must give right-of-way here, so slow down and stop if needed.",
+"Give right-of-way = slow down, stop if needed."
+],
+"185": [
+"The light is red, so stop before the junction and do not enter it.",
+null
+],
+"188": [
+"Before pulling out, signal and make sure you can join the traffic without putting anyone in danger. Signalling does not give you right-of-way.",
+"Signal + check it is safe. Others do not have to stop for you."
+],
+"194": [
+"On a long steep descent, slow down and change to a lower gear that fits the slope, so the engine helps to brake.",
+"Downhill: slow down + lower gear. Never neutral."
+],
+"195": [
+"Only public-works vehicles and army (IDF) vehicles, while doing their duties, may stop on the hard shoulder of an inter-urban main road.",
+"Hard shoulder stopping: public works or IDF on duty only."
+],
+"257": [
+"Another person may guide you while you reverse. It is allowed, not required.",
+"Permitted, not obligatory."
+],
+"273": [
+"LPG vehicles may park only in parking lots permitted for them, as the Ministry of Environmental Protection directs.",
+"LPG parking: Ministry of Environmental Protection rules."
+],
+"301": [
+"A can of beer and a shot of whisky affect your driving about the same.",
+"Beer is alcohol too."
+],
+"302": [
+"Beer affects driving like any other alcoholic drink.",
+"Beer = alcohol."
+],
+"309": [
+"What matters is the amount of alcohol in the blood compared to the legal limit, not whether you mixed drinks.",
+"Blood alcohol level decides, not the type of drink."
+],
+"311": [
+"Alcohol makes the driver react more slowly.",
+"Alcohol = slower reactions."
+],
+"312": [
+"Alcohol harms judgement, so drivers take more risks.",
+"Alcohol = bad judgement, more risks."
+],
+"313": [
+"Alcohol disturbs the coordination of the arms and legs.",
+null
+],
+"314": [
+"A lot of alcohol narrows what you see, including at the sides.",
+null
+],
+"315": [
+"After drinking alcohol, the eyes take longer to recover from being dazzled.",
+null
+],
+"316": [
+"Alcohol has a bad effect on eyesight.",
+null
+],
+"317": [
+"Alcohol makes it harder to judge distances and speeds.",
+null
+],
+"318": [
+"Alcohol makes you sleepy.",
+null
+],
+"319": [
+"Alcohol is a depressant: it slows the body and the driver's reactions.",
+"Alcohol slows you down, even if you feel good."
+],
+"444": [
+"A reasonable speed fits the traffic conditions and does not exceed the speed limit on that road.",
+"Reasonable = fits the conditions AND within the limit."
+],
+"611": [
+"On a wet road, the faster you drive, the greater the danger of skidding and rolling over.",
+"Wet road + speed = skidding."
+],
+"626": [
+"Slow down when driving down a steep or long descent.",
+"Descent = slow down."
+],
+"654": [
+"Braking distance is measured from the moment the brakes are applied until the vehicle stops.",
+"Braking distance starts when the brakes work, not when you see the danger."
+],
+"660": [
+"Stopping distance = reaction distance + braking distance, so it is always longer than the braking distance alone.",
+"Stopping > braking."
+],
+"671": [
+"Worn tyres hold the wet road less well, so the risk of skidding is greater.",
+"Worn tyres = more skidding."
+],
+"687": [
+"Always use the handbrake when you park.",
+"Parked = handbrake on, always."
+],
+"692": [
+"If the foot brake does not work, try to slow down with the handbrake.",
+"No foot brake = handbrake."
+],
+"730": [
+"Looking far ahead lets you plan your driving by what is coming, so other road users do not surprise you.",
+"Look far = plan ahead, no surprises."
+],
+"731": [
+"Signal, look in all directions, and wait until you can join without getting in anyone's way.",
+"Signal, look, wait."
+],
+"732": [
+"First make sure the handbrake is on, then adjust the driver's seat.",
+"Handbrake on, then adjust the seat."
+],
+"733": [
+"Look in the mirrors first, then ease off the accelerator, then slow down with the brakes or gears.",
+"Mirrors, off the gas, brake."
+],
+"735": [
+"Choose the gear by your speed, taking into account traffic, road conditions and visibility.",
+null
+],
+"737": [
+"To secure a parked automatic car, put the selector in P and apply the handbrake.",
+"Automatic parked = P + handbrake."
+],
+"738": [
+"Before moving the automatic selector, press the foot brake so the car cannot move.",
+"Foot on the brake before moving the selector."
+],
+"739": [
+"Before releasing the handbrake in an automatic car, press the foot brake so the car does not move.",
+"Foot brake first, then release the handbrake."
+],
+"740": [
+"On a long steep descent in an automatic car, brake on and off, not all the time, and shift to a lower gear that fits the slope.",
+"Brake on and off + lower gear."
+],
+"741": [
+"Start an automatic car with the handbrake on and the selector in P or N.",
+"Start in P or N, handbrake on."
+],
+"745": [
+"Keeping to the right keeps you further from oncoming traffic and lowers the risk of a head-on collision.",
+"Keep right = distance from oncoming traffic."
+],
+"746": [
+"Keeping to the right lets you escape quickly to the hard shoulder if there is danger.",
+null
+],
+"748": [
+"When you keep to the right, other vehicles can overtake you.",
+null
+],
+"749": [
+"Keeping to the right improves the view of the drivers behind you.",
+null
+],
+"750": [
+"Keeping to the right creates a safety distance from oncoming traffic.",
+"Keep right = space from oncoming traffic."
+],
+"760": [
+"If you change lanes suddenly, you may hit a vehicle you did not see before moving.",
+"Sudden lane change = hitting someone you did not see."
+],
+"761": [
+"Signal early, check all around and in the mirrors, and only then start to change lanes.",
+"Signal early, check, then move."
+],
+"762": [
+"Check the mirrors and the lane you want to move to, make sure you can, and then move over gradually at a gentle angle.",
+"Check, then move gently."
+],
+"763": [
+"Change lanes only after checking where the vehicles in that lane are and how fast they are going.",
+"Check position and speed in the new lane."
+],
+"766": [
+"Before stopping or parking, check that it is allowed there, look all around, and slow down carefully.",
+"Allowed? Look. Slow down."
+],
+"769": [
+"At an intersection the driver must do many things at once in a short time: look, signal, choose a lane, give way.",
+"Intersection = many tasks, little time."
+],
+"770": [
+"Slow down before the intersection, look around, and do nothing except drive.",
+"Slow down, look, focus only on driving."
+],
+"771": [
+"Many signs take time to read and obey, so the driver has to slow down.",
+"Many signs = slow down to read them."
+],
+"772": [
+"Start overtaking only when the road ahead is clear for a long enough distance, and keep checking that it stays clear.",
+"Clear road before AND during the overtaking."
+],
+"774": [
+"On a wet road the vehicle may skid into the intersection instead of stopping before it.",
+"Wet road = you may slide into the intersection."
+],
+"775": [
+"Pedestrians near an intersection may do dangerous things. Expect it in advance.",
+"Expect pedestrians to surprise you."
+],
+"776": [
+"At an intersection many kinds of road users cross each other's paths, so there are many points where they can collide.",
+"Many crossing paths = many chances to collide."
+],
+"778": [
+"The pedestrian crossing next to an intersection is the safest place to cross, because drivers must slow down near the intersection.",
+null
+],
+"779": [
+"Before crossing an intersection, first make sure it is clear and can be crossed safely.",
+"First: is the intersection clear?"
+],
+"781": [
+"When turning right, start and finish the turn close to the right edge of the road.",
+"Right turn = stay close to the right edge."
+],
+"782": [
+"While you turn right, a two-wheeler may squeeze into the gap on your right.",
+"Right turn: watch for bikes on your right."
+],
+"789": [
+"If the intersection is not clear, stop before it and wait until it clears. Do not enter, even on green.",
+"Not clear = do not enter, even on green."
+],
+"794": [
+"A U-turn can delay other vehicles, make them brake suddenly, and lead to a collision. All of these are risks.",
+"U-turn risks: all of the above."
+],
+"797": [
+"Before a U-turn, make sure it is allowed and that it will not disturb other traffic.",
+"Allowed + no disturbance."
+],
+"799": [
+"When reversing, road users may be in your blind spots and you may hit them.",
+"Reversing danger = blind spots."
+],
+"800": [
+"A blind spot is an area around the vehicle where the driver cannot see road users.",
+"Blind spot = you cannot see there."
+],
+"801": [
+"When reversing, keep looking all around and drive slowly.",
+"Reverse: look all the time, go slowly."
+],
+"804": [
+"At high speed it is harder to stop in time to prevent an accident, and you may even lose control.",
+"Fast = harder to stop, easier to lose control."
+],
+"805": [
+"At a low speed the driver reacts, brakes and stops in a shorter time.",
+"Slow = shorter stopping."
+],
+"806": [
+"The higher the speed, the harder the hit: people are hurt more badly and there is more damage.",
+"Faster crash = worse injuries."
+],
+"807": [
+"A reasonable speed fits the road and traffic conditions, so the driver stays in full control and can always stop safely.",
+"Reasonable = in control and able to stop."
+],
+"808": [
+"At high speed the driver has very little time to respond to what happens on the road.",
+"Fast = less time to react."
+],
+"809": [
+"The higher the speed, the longer the stopping distance.",
+"Faster = longer to stop."
+],
+"810": [
+"Stopping distance is measured from the moment the driver sees the danger until the vehicle stops.",
+"Stopping distance starts when you SEE the danger."
+],
+"811": [
+"Stopping distance = reaction distance + braking distance.",
+"Stopping = reaction + braking."
+],
+"812": [
+"Reaction distance is what the vehicle covers from the moment you see the danger until you start to react.",
+"Reaction distance: see it, until you act."
+],
+"813": [
+"Braking distance is what the vehicle covers from the moment you press the brake until it stops.",
+"Braking distance: press the brake, until you stop."
+],
+"814": [
+"A safe distance lets you stop without hitting the vehicle in front if it stops or slows down.",
+"Distance = no rear-end crash."
+],
+"815": [
+"Keep the distance required by law, which lets you always prevent an accident, considering all the conditions.",
+null
+],
+"816": [
+"The more distance you keep from the vehicle in front, the more you can see ahead.",
+"More distance = better view."
+],
+"817": [
+"Keeping a proper distance means less braking, so less brake wear and less fuel.",
+"Distance = smooth driving = less wear and fuel."
+],
+"818": [
+"Keeping a proper distance makes driving calmer and less tiring, and it prevents risks.",
+"Distance = calm driving."
+],
+"819": [
+"When someone drives too close behind you, keep enough distance in front so you can brake gently and avoid being hit from behind.",
+"Tailgater behind? Leave more room in front."
+],
+"820": [
+"The recommended way to keep distance is the two-second count.",
+"Count two seconds."
+],
+"821": [
+"Keep a larger distance than usual when visibility is poor, the road is slippery, or you are tired.",
+"Bad view, slippery road, tired = more distance."
+],
+"822": [
+"You may pass more than one vehicle if overtaking is not restricted and there is enough room in the overtaking lane to finish safely.",
+null
+],
+"823": [
+"Before overtaking, check that it is allowed and that you can certainly finish it safely.",
+"Allowed? Can I surely finish safely?"
+],
+"824": [
+"Overtaking makes sense only if your speed is enough higher than the other vehicle's to finish the manoeuvre.",
+"Need enough speed difference to finish."
+],
+"825": [
+"When you keep a proper distance, an overtaking vehicle has room to move into the space in front of you.",
+null
+],
+"826": [
+"On a two-way road with one lane each way, overtaking means using the opposite lane, where a vehicle may appear.",
+"Opposite lane = oncoming traffic may appear."
+],
+"827": [
+"On a freeway you may, if needed, use the horn briefly before passing.",
+"Horn: briefly, before passing, only if needed."
+],
+"828": [
+"On a one-way road with two lanes, moving left may disturb a vehicle already in the left lane.",
+"Check the left lane before moving into it."
+],
+"831": [
+"Before pulling onto the hard shoulder, look carefully, mainly behind you, signal, and slow down.",
+"Look back, signal, slow down."
+],
+"832": [
+"To pull onto the hard shoulder safely, it should be level with the road and wide enough.",
+"Level and wide enough."
+],
+"833": [
+"If the hard shoulder is lower than the road, slow down a lot and move onto it gradually.",
+"Lower shoulder = slow and gradual."
+],
+"834": [
+"On the hard shoulder, stand the vehicle as far as possible from the edge of the road.",
+"As far from the traffic as possible."
+],
+"835": [
+"To get back on the road, watch all the traffic, signal, and move back gradually.",
+"Watch, signal, merge gradually."
+],
+"836": [
+"The first step in getting back on the road from the hard shoulder is to signal.",
+"Signal first."
+],
+"837": [
+"A sudden pull onto the hard shoulder is justified if something unexpected appears in your lane.",
+"Sudden obstacle = sudden escape."
+],
+"838": [
+"When the wheels on the road and on the shoulder grip differently, braking can make the vehicle spin.",
+"Different surfaces under the wheels + braking = spin."
+],
+"839": [
+"A mountain road is usually narrow and winding, with sharp curves, bends and sudden slopes.",
+null
+],
+"840": [
+"On a mountain road the brakes may stop working well, you may collide head-on, and it is hard to pull off the road.",
+null
+],
+"841": [
+"Drive in a suitable low gear and do not overuse the brakes, so they do not overheat.",
+"Mountain: low gear, light braking."
+],
+"842": [
+"Keep to the far right, turn on your lights, and fit your speed to the road, so oncoming traffic does not hit you.",
+"Narrow winding road: far right + lights + right speed."
+],
+"843": [
+"A vehicle skids when the braking forces or its own momentum are stronger than the tyres' grip on the road.",
+"Skid = force bigger than grip."
+],
+"844": [
+"When braking, inertia keeps pushing the vehicle forward.",
+"Inertia = the vehicle wants to keep moving."
+],
+"845": [
+"In a turn, centrifugal force pushes the vehicle outward, against the direction of the turn.",
+"Turning = centrifugal force pushes out."
+],
+"846": [
+"Anything between the tyre and the road, like water, oil, mud or gravel, can cause a skid.",
+"Something between tyre and road = skid."
+],
+"847": [
+"Late, sudden braking and anything that reduces grip on the road surface cause skids.",
+null
+],
+"848": [
+"In a skid you lose the ability to steer and control the vehicle.",
+"Skid = no control."
+],
+"849": [
+"The right speed, correct steering, and early, correct use of the brakes reduce a skid.",
+null
+],
+"850": [
+"Drive at a reasonable speed and brake gently to prevent skidding.",
+"Gentle braking prevents skids."
+],
+"851": [
+"At night you see less, you can be dazzled, and it is harder to judge distances.",
+"Night: less view, dazzle, bad distance judging."
+],
+"852": [
+"When dazzled, slow down, keep to the right, and look at the yellow line or the right edge of the road, not at the lights.",
+"Dazzled? Look right, slow down."
+],
+"853": [
+"At night, drive at a speed that lets you stop within the distance you can see.",
+"Stop within what you can see."
+],
+"854": [
+"Do not look into the bright lights, slow down, and keep to the right.",
+"Don't look at the lights."
+],
+"855": [
+"Driving for many hours without a break makes you very tired and you may fall asleep.",
+null
+],
+"856": [
+"Rest well before the drive, and take rest breaks during the journey.",
+"Rest before, breaks during."
+],
+"857": [
+"A short break helps, but only for a short time.",
+"Short break = short relief."
+],
+"858": [
+"Walk to the car from the front, so you face the traffic and can see it coming.",
+"Face the traffic."
+],
+"859": [
+"Before driving, adjust the seat, steering wheel, mirrors and head rests.",
+"Seat, wheel, mirrors, head rests."
+],
+"860": [
+"The inside mirror should show the view through the rear window and, as much as possible, both sides of it.",
+null
+],
+"861": [
+"The side mirrors should show a little of the vehicle's side and the road beside the vehicle.",
+"Side mirror: a bit of your car + the road beside it."
+],
+"862": [
+"Before driving, make sure you know how to operate and use this vehicle well.",
+"Know your vehicle before you drive it."
+],
+"863": [
+"Before starting the engine: foot on the brake, handbrake on, gear in neutral and clutch pressed (in an automatic: P).",
+"Brake, handbrake, neutral/P."
+],
+"864": [
+"Before you start driving, look properly at the road and the traffic.",
+"Look before you move."
+],
+"865": [
+"Check the mirrors and turn your head toward the direction you are going to drive.",
+"Mirrors + turn your head."
+],
+"866": [
+"A signal gives you no right. You must also look around properly.",
+"Signal is not permission."
+],
+"867": [
+"To drive straight, look at the furthest point you can see.",
+"Look far = drive straight."
+],
+"868": [
+"Looking far ahead gives you the information to plan your driving and avoid surprises.",
+"Look far = plan ahead."
+],
+"869": [
+"When you know the controls well, you can concentrate fully on the traffic and the road.",
+"Know the controls = focus on the road."
+],
+"870": [
+"A correctly adjusted seat lets you see the road well and drive comfortably without getting tired.",
+null
+],
+"871": [
+"Before braking, check the mirrors to see if there is a vehicle behind you.",
+"Mirrors before braking."
+],
+"872": [
+"A correct grip lets you turn the wheel precisely, so you stay in control at all times.",
+null
+],
+"873": [
+"Choose the gear to match the speed you need without straining the engine.",
+"Gear fits the speed, no strain on the engine."
+],
+"874": [
+"To reduce speed: slow down, then shift to a lower gear.",
+"Slow down first, then lower gear."
+],
+"875": [
+"In reverse you see less and it is awkward to operate the vehicle.",
+"Reverse = limited view."
+],
+"876": [
+"Always reverse slowly.",
+"Reverse = always slow."
+],
+"877": [
+"When reversing, always take care and take steps to prevent danger, damage, nuisance or disturbance.",
+null
+],
+"878": [
+"A vehicle is backing out of a parking space into your way. Slow down and be ready to stop.",
+"Car backing out = slow down, be ready to stop."
+],
+"879": [
+"When turning right, expect a cyclist on your right and take care not to hit him.",
+"Right turn: watch for cyclists on your right."
+],
+"880": [
+"Your lane is blocked. Slow down, let the oncoming vehicle pass, and only then go around the parked car.",
+"Oncoming traffic first, then pass the obstacle."
+],
+"881": [
+"A vehicle coming from a dirt road must give way to all vehicles on the paved road, from both sides.",
+"Dirt road to paved road = give way to everyone."
+],
+"882": [
+"A double continuous line may not be crossed, whatever the mirrors show.",
+"Double continuous line = never cross."
+],
+"884": [
+"Driving too close to the vehicle in front hides the road ahead and makes overtaking more dangerous.",
+"Too close = you cannot see = risky overtaking."
+],
+"885": [
+"The extra shadow in front of the silver car shows there is another vehicle ahead of it.",
+"Shadows can show vehicles you cannot see."
+],
+"887": [
+"Let the overtaking vehicle return to the right lane safely and without disturbance.",
+"Let it back in."
+],
+"888": [
+"Slow down and let the vehicle leaving the parking space join the traffic.",
+null
+],
+"889": [
+"Slow down, or even stop, and let the other driver finish parking.",
+null
+],
+"890": [
+"The hard shoulder on a freeway is an escape place in case of danger.",
+"Hard shoulder = escape route, not a rest stop."
+],
+"892": [
+"Pedestrians or children may suddenly step out from between parked cars.",
+"Parked cars hide children."
+],
+"893": [
+"Even when nobody is on the crossing, slow down to make sure no pedestrians are about to cross.",
+"Crossing ahead = slow down anyway."
+],
+"895": [
+"The fog is what makes it hard to see.",
+null
+],
+"896": [
+"It is not clear how the drivers ahead will react to the car pulling out, so the truck driver should slow down and stop if needed.",
+"Unclear situation = slow down."
+],
+"897": [
+"Pedestrians on the crossing come first. Slow down, stop if needed, and let them cross.",
+"Pedestrians on the crossing = let them cross."
+],
+"898": [
+"A cyclist may move onto the road or fall into it. Be ready for that.",
+"Cyclists can wobble or fall into your way."
+],
+"899": [
+"Let the truck enter your lane without disturbing it.",
+null
+],
+"900": [
+"The car parked right before the pedestrian crossing is wrong: it hides pedestrians from drivers and drivers from pedestrians.",
+"Do not park just before a crossing."
+],
+"901": [
+"In heavy traffic, look all around, keep a safe distance on every side, and drive at a reasonable speed.",
+"Space all around, eyes all around."
+],
+"902": [
+"Slow down before you enter a sharp curve, not inside it.",
+"Brake before the curve."
+],
+"903": [
+"Never assume that other drivers will give you right-of-way.",
+"Expect mistakes from others."
+],
+"904": [
+"The oncoming car has already started turning left. Slow down or stop and let it finish the turn.",
+null
+],
+"905": [
+"Check the mirrors, slow down, and stop if needed.",
+"Mirrors, slow down, be ready to stop."
+],
+"906": [
+"Children are on the road. Check the mirrors, slow down, and stop if needed.",
+"Children = slow down, be ready to stop."
+],
+"907": [
+"Slow down, keep enough space to the side of the cyclist, and watch what he does while you pass.",
+"Cyclist: slow, wide, watch him."
+],
+"908": [
+"Children are playing on the road. Take every precaution so you do not put them in danger.",
+null
+],
+"909": [
+"Slow down, watch the children, and be ready to stop.",
+"Children near the road = ready to stop."
+],
+"910": [
+"Check the mirrors, slow down, watch the children on both sides, and stop if needed.",
+null
+],
+"913": [
+"Continue only when the barrier is fully open and the traffic light is green.",
+"Barrier fully open AND green light."
+],
+"914": [
+"A ball on the road means a child may run after it. Slow down and be ready to stop.",
+"Ball = a child may follow."
+],
+"915": [
+"Drive slowly and notice the pedestrian as early as possible.",
+"Slow + early = time to react."
+],
+"916": [
+"Slow down and stop if needed.",
+null
+],
+"917": [
+"Slow down, and stop if needed, to let the pedestrian cross, even outside a crossing.",
+"Pedestrian on the road = let him cross."
+],
+"918": [
+"Slow down, be very careful, and do nothing that could endanger or frighten the pedestrian.",
+null
+],
+"919": [
+"A car door may open. Slow down and be ready to stop.",
+"Parked car = a door may open."
+],
+"920": [
+"Keep enough distance from parked vehicles, in case a door opens.",
+"Leave room for an opening door."
+],
+"921": [
+"This is an urban road with parked cars, and pedestrians may step out from between them.",
+"Parked cars hide pedestrians."
+],
+"922": [
+"Children may cross around a school bus that is picking them up or letting them off. Slow down and be ready to stop.",
+"School bus stopped = ready to stop."
+],
+"923": [
+"You may overtake the bus, but only with every precaution so you do not hit a child who runs into the road.",
+null
+],
+"924": [
+"Slow down, stop if needed, and let the pedestrian finish crossing safely.",
+null
+],
+"925": [
+"The driver must prevent the accident: slow down and stop if needed.",
+"The driver is responsible."
+],
+"926": [
+"Pedestrians are crossing. Stop.",
+null
+],
+"928": [
+"The vehicle is standing on a traffic island and blocking the traffic.",
+"Never stop on a traffic island."
+],
+"929": [
+"Slow down and keep to the right.",
+null
+],
+"930": [
+"Before lifting the car to change a wheel, make sure it cannot move.",
+"Car must not move."
+],
+"931": [
+"Fruit on the road reduces grip. Slow down and drive carefully.",
+"Anything on the road = less grip."
+],
+"932": [
+"A vehicle is in the pick-up's blind spot on its right, so the driver must be careful when turning right.",
+"Right turn: check the blind spot on the right."
+],
+"933": [
+"You cannot see far here, so slow down and keep to the right.",
+"Short view = slow down + keep right."
+],
+"934": [
+"A vehicle from the opposite direction may appear in your lane.",
+null
+],
+"936": [
+"Slow down and keep to the right.",
+null
+],
+"937": [
+"The signs at both sides of the road show 80, so the limit here is 80 k.p.h.",
+"Read the number on the sign."
+],
+"938": [
+"Pay attention to the vehicle coming out of the dirt road. It should give way, but it may not.",
+null
+],
+"939": [
+"These signs mean urban driving: drive at urban speed, give right-of-way to the vehicle on your right, and watch for pedestrians.",
+null
+],
+"940": [
+"Both vehicles should slow down before the sharp curve and keep to the far right.",
+null
+],
+"942": [
+"Slow down and watch for any change in how the other road users behave.",
+null
+],
+"943": [
+"Winding road ahead: slow down and keep to the right.",
+null
+],
+"944": [
+"Nothing here requires a change. Keep driving normally and watch the other vehicles in your direction.",
+null
+],
+"945": [
+"Slow down and keep to the right before entering the curve.",
+"Slow down before the curve."
+],
+"946": [
+"Slow down before the curve and accelerate as you come out of it.",
+"Slow in, faster out."
+],
+"947": [
+"You cannot see far here, so slow down and keep to the right.",
+null
+],
+"948": [
+"Something blocks the bus bay, so the bus cannot pull in and will block traffic when it stops.",
+null
+],
+"949": [
+"The blue vehicle is not driving in the right-hand lane.",
+null
+],
+"951": [
+"When you park, make sure that getting out of the vehicle does not disturb any other road user.",
+"Check before opening the door."
+],
+"952": [
+"The road is wet, visibility is poor, and traffic is heavy.",
+null
+],
+"953": [
+"Dip your lights, keep to the right, and slow down so you can stop if needed.",
+"Oncoming car at night = low beam, keep right."
+],
+"954": [
+"The cyclist is unsteady and fast cars passing affect him. Slow down when you come near.",
+"Cyclists wobble: slow down near them."
+],
+"955": [
+"Vehicles are joining your lane from both left and right. Watch out for them.",
+null
+],
+"956": [
+"The number of lanes is getting smaller. Move to the right lane and keep right.",
+null
+],
+"958": [
+"The signs ahead show road works, a speed limit, and no overtaking.",
+null
+],
+"968": [
+"A vehicle on the hard shoulder may pull out, or people may be next to it. Slow down.",
+"Car on the shoulder = slow down."
+],
+"969": [
+"The white vehicle is joining the traffic. Slow down and let it in.",
+null
+],
+"970": [
+"Behind a heavy vehicle in these conditions, keep your distance and drive slowly and patiently.",
+null
+],
+"971": [
+"Stay in a low gear and keep to the right.",
+null
+],
+"972": [
+"The continuous line is there because you cannot see far ahead, so overtaking would be dangerous.",
+"Short view = no overtaking line."
+],
+"973": [
+"There is a give-way sign facing the silver vehicle (2), so it must give right-of-way.",
+"Look for the sign facing each vehicle."
+],
+"974": [
+"Even on green, pedestrians may step out suddenly from between the parked vehicles.",
+"Green light does not stop pedestrians appearing."
+],
+"975": [
+"Slow down, stop if needed, and let the traffic from the opposite direction pass first.",
+null
+],
+"977": [
+"The garbage container hides what is behind it, so slow down.",
+"Something blocks your view = slow down."
+],
+"978": [
+"The light is red, so the drivers must stay stopped, ready to move on when they are allowed.",
+null
+],
+"979": [
+"Yes. Both vehicles keep to the right, as they should in a sharp curve.",
+"Sharp curve = keep right."
+],
+"980": [
+"No. The white vehicle is close to the middle of the road and endangers oncoming traffic.",
+"Never cut a curve."
+],
+"981": [
+"No. The truck is not keeping to the right, so it endangers vehicles coming from the opposite direction.",
+"Never cut a curve."
+],
+"982": [
+"The driver is not keeping to the far right of the road.",
+null
+],
+"983": [
+"The road is narrow with no hard shoulder to escape to, so slow down and stay alert.",
+"No escape route = slower and more alert."
+],
+"984": [
+"Keep to the right and enter the curve carefully.",
+null
+],
+"985": [
+"The tanker driver cannot see oncoming vehicles, yet he does not keep to the right.",
+"Cannot see ahead = keep right."
+],
+"1006": [
+"On a flooded road, drive slowly in a low gear.",
+"Water = slow + low gear."
+],
+"1043": [
+"A spark from the running engine can ignite the fuel fumes.",
+"Engine off when refuelling."
+],
+"1044": [
+"Before starting the engine, make sure the handbrake is on.",
+null
+],
+"1054": [
+"Before driving, check that no warning lights are on in the dashboard.",
+null
+],
+"1060": [
+"Wet brakes work less well. Drive very slowly until they dry and work normally again.",
+null
+],
+"1061": [
+"Exhaust gases are poisonous, so do not run the engine in a closed place.",
+"Exhaust = poison."
+],
+"1063": [
+"Always use the handbrake when you park.",
+"Parked = handbrake on, always."
+],
+"1071": [
+"A correct sitting position gives you good control of the vehicle, its controls, and your view.",
+null
+],
+"1072": [
+"Adjust the seat position, the back rest angle, and the steering wheel position.",
+null
+],
+"1074": [
+"In fog, besides fog lights, drive slowly, at a speed that fits how far you can see.",
+"Fog = speed by what you can see. No high beam."
+],
+"1075": [
+"Dirty mirrors make it harder for the driver to see.",
+null
+],
+"1076": [
+"A panoramic (curved) mirror shows a wide view but does not show distances correctly.",
+"Curved mirror: things are closer than they look."
+],
+"1082": [
+"Seat belts, airbags and head rests reduce injuries to passengers in an accident.",
+null
+],
+"1183": [
+"The vehicle in front may brake suddenly, so do not drive too close to it.",
+null
+],
+"1291": [
+"The slower you drive, the better you can control the vehicle and prevent accidents.",
+"Slower = more control."
+],
+"1292": [
+"Oil makes the road slippery. Slow down as gently as you can and avoid hard braking.",
+"Oil: gentle, no hard braking."
+],
+"1293": [
+"On a road with bumps and cracks, slow down and fit your speed to the road.",
+null
+],
+"1296": [
+"When the sun is behind you, oncoming drivers face it and may not see you. Lights on help them see you.",
+"Sun behind you = lights on, so others see you."
+],
+"1298": [
+"Headlights that are not adjusted do not light the road as the law requires.",
+null
+],
+"1332": [
+"Even in emergency braking, the vehicle travels some distance before it stops.",
+"No car stops on the spot."
+],
+"1389": [
+"Yes. Some medicines, even without a prescription, can harm your driving.",
+null
+],
+"1397": [
+"Yes. On every steep descent you must use a suitable lower gear.",
+null
+],
+"1417": [
+"After a flooded section, drive slowly and press the brake gently a few times to make sure the brakes work.",
+"After water: test the brakes gently."
+],
+"1476": [
+"Sand on the road reduces grip and can make the vehicle skid.",
+null
+],
+"1480": [
+"Centrifugal force acts on the vehicle in curves and turns.",
+null
+],
+"1481": [
+"Slow down in curves and bends to reduce centrifugal force.",
+"Slower in the curve = less push outward."
+],
+"1483": [
+"A low gear uses the engine to hold a slow, steady speed downhill, so you do not overuse the brakes.",
+null
+],
+"1489": [
+"Reaction distance depends on how long the driver takes to react and how fast the vehicle is going.",
+"Reaction distance = reaction time x speed."
+],
+"1490": [
+"Reaction distance is covered from the moment you notice the danger until you start doing what you decided.",
+null
+],
+"1491": [
+"Stopping distance includes the braking distance, so it is always longer.",
+"Stopping > braking."
+],
+"1492": [
+"The vehicle in front signals left, so expect it to move left and let it do so.",
+"Signal left = let it go left."
+],
+"1493": [
+"When visibility is poor, slow down to fit what you can see, and turn on your dipped (low) beam.",
+null
+],
+"1497": [
+"The faster you drive, the longer the braking distance.",
+"Faster = longer braking."
+],
+"1503": [
+"Wind resistance affects the vehicle's stability and speed.",
+null
+],
+"1508": [
+"Driving for many hours makes you tired, and you may fall asleep at the wheel.",
+null
+],
+"1509": [
+"Rest well before driving and take rest breaks during the journey.",
+"Rest before, breaks during."
+],
+"1510": [
+"A refreshment break helps, but only for a short time.",
+null
+],
+"1515": [
+"Blind spots are areas around the vehicle where you cannot see road users, either directly or in the mirrors.",
+null
+],
+"1518": [
+"The real solution for tiredness is to stop and rest.",
+"Tired = stop and rest."
+],
+"1523": [
+"Slow down while approaching and crossing a narrow bridge.",
+null
+],
+"1529": [
+"On a wet road, slow down and drive at a reasonable speed for the conditions.",
+null
+],
+"1531": [
+"Keep a safe distance from the vehicle in front to prevent an accident.",
+null
+],
+"1532": [
+"The distance needed to overtake depends on the speeds of both vehicles: yours and the one you pass.",
+"Both speeds count."
+],
+"1534": [
+"In a strong side wind, slow down to a speed at which you can control the vehicle.",
+null
+],
+"1542": [
+"High beam in the dark can dazzle other drivers.",
+"High beam = dazzles others."
+],
+"1550": [
+"If you are tired at night, find a safe place where you do not disturb traffic and take a short nap.",
+"Tired = stop and nap."
+],
+"1554": [
+"Decide in advance on a driver who will not drink alcohol at all.",
+"Designated driver = drinks nothing."
+],
+"1555": [
+"Always keep enough distance from the vehicle in front, so a sudden stop does not surprise you.",
+null
+],
+"1558": [
+"If a tyre bursts, hold the steering wheel firmly and brake gradually, not hard.",
+"Burst tyre: firm grip, gentle braking."
+],
+"1559": [
+"When the sun dazzles you, slow down to fit what you can see, and use the sun visor.",
+null
+],
+"1563": [
+"When the sun dazzles you, slow down to fit how far you can see.",
+null
+],
+"1564": [
+"When an oncoming car dazzles you, slow down and keep as far right as you can.",
+"Dazzled = slow down + keep right."
+],
+"1580": [
+"In an automatic car, press the brake firmly before moving the selector out of P.",
+null
+],
+"1598": [
+"When visibility is poor, drive slower and leave a bigger gap to the vehicle in front.",
+null
+],
+"1608": [
+"A dirty headlamp gives less light, so you see less at night.",
+null
+],
+"1646": [
+"Braking all the time on a winding descent heats the brakes and makes them weaker.",
+null
+],
+"1679": [
+"Slow down before the curve and accelerate as you come out of it.",
+"Slow in, faster out."
+],
+"1690": [
+"After driving through deep water, check that the brakes work well.",
+null
+],
+"1693": [
+"You control the vehicle best when your speed suits the road conditions.",
+null
+],
+"1695": [
+"A clean windshield reduces the glare from lights at night.",
+null
+],
+"1697": [
+"In the dark you see less and others see you less, so take more care.",
+"Dark = see less, be seen less."
+],
+"1699": [
+"A panoramic mirror makes things look smaller and further away than they really are.",
+"Closer than they look."
+],
+"1701": [
+"On a wet road, the faster you drive, the greater the risk of skidding.",
+null
+],
+"1703": [
+"Fog reduces how far the driver can see.",
+null
+],
+"1704": [
+"Fatigue accidents happen when the driver's alertness drops, on any kind of road.",
+null
+],
+"1705": [
+"Keep enough distance from the vehicles in front of you and beside you.",
+null
+],
+"1709": [
+"Driving at night with the high beam can dazzle other drivers.",
+null
+],
+"1715": [
+"On a rough road, slow down and be more alert.",
+null
+],
+"1719": [
+"Driving too fast, not paying attention, and not knowing the vehicle can all lead to losing control.",
+null
+],
+"1721": [
+"The handbrake keeps the vehicle from moving.",
+null
+],
+"1723": [
+"A road accident is an unplanned event that causes injury (including to the driver), damage to property, or both.",
+"Accident = not on purpose."
+],
+"1738": [
+"Children getting out of a vehicle may run into the road. Slow down and drive carefully at a low speed.",
+null
+],
+"1754": [
+"A rear camera shows the blind areas behind the vehicle.",
+null
+],
+"1765": [
+"The top of the head rest should be level with the top of the driver's head.",
+"Head rest top = head top."
+],
+"1773": [
+"According to the question, a freeway is only for vehicles that are able and allowed to drive at least 55 k.p.h.",
+null
+],
+"1790": [
+"Both drugs and alcohol harm the driver's judgement.",
+"Drugs and alcohol: both."
+],
+"1791": [
+"Skidding is likely in the first rain, and when there is mud or oil on the road.",
+"First rain = slippery."
+]
+}
