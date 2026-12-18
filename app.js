@@ -1,12 +1,13 @@
-// Steps 3-5: Learn by topic, two feedback modes, profiles (no password), My mistakes and Exam.
+// Steps 3-6: Learn by topic, two feedback modes, profiles (no password), My mistakes, Exam and Words.
 // Questions are shown exactly as in the data.
-const QS = window.QUESTIONS, EXPL = window.EXPLAIN || {};
+const QS = window.QUESTIONS, EXPL = window.EXPLAIN || {}, WORDS = window.WORDS || [];
 const TOPICS = [
   ['laws', 'Traffic laws'], ['signs', 'Traffic signs'], ['safety', 'Safety'], ['vehicle', 'Know your vehicle']
 ];
 const LETTERS = 'ABCD';
 const app = document.getElementById('app');
 const esc = s => String(s).replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
+const sessionName = () => S.title || topicName(S.topic);
 const topicName = key => key === 'mistakes' ? 'My mistakes' : key === 'exam' ? 'Exam' : TOPICS.find(t => t[0] === key)[1];
 const countOf = key => QS.filter(q => q.topic === key).length;
 
@@ -59,7 +60,7 @@ function home() {
     <a class="btn" href="#learn">Learn</a>
     <a class="btn ${n ? '' : 'sec'}" href="#mistakes">My mistakes <small>(${n})</small></a>
     <a class="btn" href="#exam">${loadData().exam ? 'Exam – continue' : 'Exam'}</a>
-    <a class="btn off">Words (soon)</a>`;
+    <a class="btn" href="#words">Words</a>`;
 }
 
 function profilesScreen(msg) {
@@ -147,7 +148,7 @@ function question() {
     : `<div class="fb no">✘ Wrong. Correct answer: ${LETTERS[q.answer]}. ${esc(q.options[q.answer])}</div>`) + (S.notes[S.i] ? `<div class="note">${esc(S.notes[S.i])}</div>` : '') + explainBox(q);
   const last = S.i + 1 === S.qs.length;
   const canNext = instant ? S.locked : pick !== undefined;
-  app.innerHTML = `<div class="meta"><span>${topicName(S.topic)} · ${S.i + 1} / ${S.qs.length}</span><span>#${q.id}</span></div>
+  app.innerHTML = `<div class="meta"><span>${esc(sessionName())} · ${S.i + 1} / ${S.qs.length}</span><span>#${q.id}</span></div>
     <div class="bar"><i style="width:${S.i / S.qs.length * 100}%"></i></div>
     <div class="card">${q.image ? `<img class="qimg" src="${q.image}" alt="Question picture">` : ''}
       <p class="qtext">${esc(q.text)}</p>${opts}${fb}</div>
@@ -182,10 +183,11 @@ function results() {
       <div class="fb no">Your answer: ${LETTERS[p]}. ${esc(q.options[p])}</div>
       <div class="fb ok">Correct: ${LETTERS[q.answer]}. ${esc(q.options[q.answer])}</div>${explainBox(q)}</div>`).join('');
   const t = S.topic;
-  app.innerHTML = `<h1>${topicName(t)} – results</h1>
+  app.innerHTML = `<h1>${esc(sessionName())} – results</h1>
     <div class="card"><div class="score">${right} / ${answered.length}</div>
       <p style="text-align:center;margin:0">${answered.length ? Math.round(right / answered.length * 100) + '% correct' : 'No questions answered'}</p></div>
     ${t === 'mistakes' ? `<p style="text-align:center">Still in My mistakes: <b>${mistakeCount()}</b></p><a class="btn" href="#mistakes">${mistakeCount() ? 'Practise again' : 'Back'}</a><a class="btn sec" href="#home">Home</a>`
+      : t === 'words' ? `<a class="btn" href="#words/${S.slug}">Back to the word</a><a class="btn sec" href="#words">Words</a>`
       : `<a class="btn" href="#learn/${t}">Study again</a><a class="btn sec" href="#learn">Topics</a>`}
     ${wrong.length ? `<h1>Mistakes (${wrong.length})</h1>${review}` : ''}`;
   window.scrollTo(0, 0);
@@ -285,6 +287,50 @@ function examSubmit(timeUp) {
   window.scrollTo(0, 0);
 }
 
+// ---- Words: key terms found in the official questions (definitions are AI-written study aids) ----
+const slug = t => t.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const wordRe = w => new RegExp(w.re, 'gi');
+const wordQs = w => QS.filter(q => wordRe(w).test(q.text + ' ' + q.options.join(' ')));
+let wordFilter = '';
+
+function wordsScreen() {
+  S = null;
+  app.innerHTML = `<h1>Words</h1>
+    <div class="card">Key terms from the official questions. Tap a word to see what it means and practise the questions that use it.</div>
+    <input id="wsearch" placeholder="Search a word" value="${esc(wordFilter)}" autocomplete="off">
+    <div class="card wlist" id="wlist"></div><a class="btn sec" href="#home">Home</a>`;
+  const draw = () => {
+    const f = wordFilter.trim().toLowerCase();
+    const list = WORDS.filter(w => !f || w.term.toLowerCase().includes(f) || w.def.toLowerCase().includes(f));
+    document.getElementById('wlist').innerHTML = list.length ? list.map(w =>
+      `<a class="wrow" href="#words/${slug(w.term)}"><span>${esc(w.term)}</span><small>${w.n} questions</small></a>`).join('')
+      : '<p>No word found.</p>';
+  };
+  const inp = document.getElementById('wsearch');
+  inp.oninput = () => { wordFilter = inp.value; draw(); };
+  draw();
+}
+
+function wordScreen(s) {
+  S = null;
+  const w = WORDS.find(x => slug(x.term) === s);
+  if (!w) return wordsScreen();
+  const qs = wordQs(w);
+  const mark = t => esc(t).replace(wordRe(w), m => `<mark>${m}</mark>`);
+  app.innerHTML = `<h1>${esc(w.term)}</h1>
+    <div class="expl"><small class="ai">Study aid (written by AI, not official)</small><p>${esc(w.def)}</p></div>
+    <button class="btn" id="wgo">Practise the ${qs.length} questions with this word</button>
+    <h1>In the questions</h1>${qs.slice(0, 5).map(q => `<div class="card"><p class="qtext">#${q.id} ${mark(q.text)}</p>
+      ${q.options.map((o, k) => `<div class="wopt ${k === q.answer ? 'ok' : ''}">${LETTERS[k]}. ${mark(o)}${k === q.answer ? ' ✔' : ''}</div>`).join('')}</div>`).join('')}
+    ${qs.length > 5 ? `<p class="center">and ${qs.length - 5} more in the practice.</p>` : ''}
+    <a class="btn sec" href="#words">All words</a>`;
+  document.getElementById('wgo').onclick = () => {
+    S = {topic: 'words', title: w.term, slug: s, mode: 'instant', qs: shuffle(qs), i: 0, picks: [], notes: [], locked: false};
+    question();
+  };
+  window.scrollTo(0, 0);
+}
+
 function route() {
   clearInterval(tick);
   const [a, b] = (location.hash.slice(1) || 'home').split('/');
@@ -292,6 +338,8 @@ function route() {
   if (a === 'profiles') profilesScreen();
   else if (a === 'mistakes') mistakesScreen();
   else if (a === 'exam') examHome();
+  else if (a === 'words' && b) wordScreen(b);
+  else if (a === 'words') wordsScreen();
   else if (a === 'learn' && b && TOPICS.some(t => t[0] === b)) modePick(b);
   else if (a === 'learn') topics();
   else home();

@@ -32,7 +32,7 @@ Small static web app to study for the Israeli theory test, class B, **English on
 5. Exam.
 6. Words + deploy.
 
-## Current state (steps 1-5 done)
+## Current state (steps 1-6 done; live at https://kfirtz.github.io/theory-test-b/)
 - Data: `data/source/*.txt` (copied from the reference repo) -> `python3 tools/build_data.py`
   -> `data/questions.js` (1273 class-B questions, verbatim). Only normalisation: Cyrillic `В` license
   tag -> Latin B, image URL -> local `images/TQ_PIC_*.jpg` (419 files, downloaded from gov.il).
@@ -54,6 +54,11 @@ Small static web app to study for the Israeli theory test, class B, **English on
   so it survives reload; the clock is wall-clock (keeps running while away); time-up auto-submits.
   On submit: answered questions go through the mistakes logic; unanswered count as wrong;
   result added to `examHistory` (last 50).
+- Words (#words, #words/<slug>): `data/words.js` from `python3 tools/build_words.py` (66 terms, each with a
+  regex; kept only if found in >= 5 class-B questions). Definitions are AI-written, labelled "not official".
+  Word page: definition, up to 5 official questions with the term highlighted, and a practice session
+  (instant feedback, goes through the mistakes logic).
+- Deploy: GitHub Pages from branch main, root (`.nojekyll`). Push to main -> live in 1-2 minutes.
 - Git: pushed to GitHub repo theory-test-b, branch main. Tests were ad-hoc Playwright scripts (not kept in the project).
 
 ## Project documentation (Google Drive)
