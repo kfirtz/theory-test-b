@@ -1323,6 +1323,10 @@ null
 "You are turning left, so give way to the oncoming private vehicle (1). The truck (2) has a give-way sign, so it waits for you.",
 null
 ],
+"719": [
+"Each of the other vehicles has a give-way sign at its corner, so both must give way to you. Cross carefully.",
+"Check whose sign it is."
+],
 "720": [
 "The no-entry signs are for you: that street is one-way toward you. The motorcyclist coming out of it is on your right, so give him right-of-way.",
 null

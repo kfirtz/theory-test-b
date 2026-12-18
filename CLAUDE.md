@@ -38,15 +38,14 @@ Small static web app to study for the Israeli theory test, class B, **English on
   tag -> Latin B, image URL -> local `images/TQ_PIC_*.jpg` (419 files, downloaded from gov.il).
 - `tools/validate.py <dir>`: checks the raw text files (ids, 4 options, answer text matches option).
 - Known data oddities (reported, NOT patched): id 713 missing; #1801/#1802 options are Hebrew sign
-  codes; #483 answer says "winding" but picture doesn't; #519 picture vs answer unclear;
+  codes; #483 answer says "winding" but picture doesn't (#519 was suspected too, but #520/#521 confirm it);
   #550 and #553 share one picture with different answers.
 - Explanations: `data/explanations.js`, built by `python3 tools/build_explanations.py` from the dict in that
   script (136 sign questions) + `tools/explanations/<topic>.json` ({"id": ["why", "tip"]}).
   Add a batch with `python3 tools/add_expl.py <topic> < batch.json`; list unexplained questions with
   `python3 tools/dump_topic.py <topic> [start] [count]`. AI-written, labelled "not official" in the UI.
   Rule: "why" rests on the official answer (+ what the picture visibly shows); no new numbers/legal facts.
-  Coverage: vehicle 106/106, safety 305/305, laws 500/501 (#719 skipped: picture unclear),
-  signs 170/361 (the rest are mostly "which numbered sign in the picture" questions).
+  Coverage: 1272/1273 (all except #483, whose answer does not match its picture).
 - App: `index.html`, `style.css`, `app.js` (hash router: #home #learn #learn/<topic> #mistakes #profiles).
   Learn: topic -> choose mode (instant feedback / only at the end) -> shuffled questions
   (answer options keep official order).

@@ -1111,9 +1111,30 @@ window.EXPLAIN = {
 "354": {
 "why": "Apart from the navigation display, any screen the driver can see is forbidden while the vehicle is moving."
 },
+"355": {
+"why": "Sign 302 is the red octagon with a hand: the stop sign.",
+"tip": "Only the stop sign is an octagon."
+},
+"356": {
+"why": "Sign 101 (two humps) warns of an uneven road, so you must drive according to the road's condition.",
+"tip": "Two humps = uneven road."
+},
 "357": {
 "why": "On a two-way road, pass a structure or post on its right, unless a sign shows otherwise.",
 "tip": "Two-way = pass on the right."
+},
+"358": {
+"why": "Sign 622 is the blue square showing two lanes becoming one: a change in the number of lanes."
+},
+"360": {
+"why": "Sign 118 (black and white chevrons) is at the T-junction itself; sign 117 (the T in a triangle) warns of it about 150 meters before.",
+"tip": "Triangle warns first, the sign at the spot comes later."
+},
+"361": {
+"why": "Sign 124 shows a side road joining your road: another road is about to merge with yours."
+},
+"362": {
+"why": "After sign 144 (speed bump ahead) comes marking 821: the bump painted on the road itself."
 },
 "363": {
 "why": "Both signs tell the driver to slow down and be more alert."
@@ -1121,14 +1142,68 @@ window.EXPLAIN = {
 "364": {
 "why": "A new driver convicted of not obeying a red light or not giving right-of-way does not get a regular licence."
 },
+"365": {
+"why": "Sign 115 shows a T with the side road on the right: a T-junction to the right."
+},
 "366": {
 "why": "The point system measures are added to any penalty given by a court."
+},
+"367": {
+"why": "Sign 122 is a warning triangle with a traffic light: lights ahead."
+},
+"368": {
+"why": "Sign 136, an adult and child in a triangle, means pedestrians nearby.",
+"tip": "Triangle = warning. Adult + child = pedestrians nearby."
+},
+"369": {
+"why": "Before sign 303 (blue roundabout sign) there is sometimes sign 121, the roundabout warning triangle."
+},
+"370": {
+"why": "Sign 126 tells you that you are joining another road. That road gets sign 123, which warns its drivers that a road joins from the side."
+},
+"371": {
+"why": "Sign 130 has three red stripes: about 300 meters before the level crossing.",
+"tip": "One stripe per 100 m."
+},
+"372": {
+"why": "Sign 133, the single red X, is the last warning, right at the level crossing."
+},
+"373": {
+"why": "Sign 618 marks the entrance to a one-way road. At the other end of the same road is sign 402: no entry.",
+"tip": "One-way: entrance sign at one end, no entry at the other."
+},
+"374": {
+"why": "Sign 133 is a single X: a level crossing with one track. (Sign 134, the double X, is for more than one track.)",
+"tip": "One X = one track."
+},
+"375": {
+"why": "Sign 135 warns of a pedestrian crossing ahead. At the crossing itself comes sign 306, the blue square.",
+"tip": "Triangle = ahead. Blue square = here."
+},
+"376": {
+"why": "Sign 306, the blue square with a person on stripes, marks the pedestrian crossing itself."
+},
+"377": {
+"why": "Before the stop sign (302), there is sometimes sign 139: a triangle with an octagon, warning that a stop sign is ahead."
+},
+"378": {
+"why": "Sign 145, two opposite arrows in a warning triangle, warns of two-way traffic ahead."
 },
 "379": {
 "why": "With up to 20 points, the points are valid for two years from the offence."
 },
+"380": {
+"why": "Sign 203 is the blue sign with a single arrow straight ahead. You may only go straight, so a left U-turn is not allowed."
+},
 "381": {
 "why": "The road ahead becomes two-way. Keep to the right."
+},
+"382": {
+"why": "Sign 215 has an arrow pointing down to the left: pass the place on its left side only.",
+"tip": "The arrow points to the side you pass on."
+},
+"383": {
+"why": "With sign 216 (freeway entrance) comes sign 218, the blue 55: a minimum speed for the freeway."
 },
 "384": {
 "why": "Sign 135 warns of a pedestrian crossing ahead; sign 306 marks the crossing itself.",
@@ -1142,6 +1217,9 @@ window.EXPLAIN = {
 "why": "The truck-and-car picture with a diagonal bar cancels the overtaking restriction.",
 "tip": "A diagonal bar across a sign = the end of that restriction."
 },
+"387": {
+"why": "Sign 303, the blue roundabout sign, requires giving right-of-way in the roundabout."
+},
 "388": {
 "why": "A calm (restricted) zone has a posted speed limit of 30 k.p.h.",
 "tip": "Calm zone = 30."
@@ -1149,9 +1227,31 @@ window.EXPLAIN = {
 "389": {
 "why": "Do not park beside a pedestrian safety guardrail unless a sign allows it."
 },
+"390": {
+"why": "Sign 308 gives you right-of-way on a narrow section. At the other end is sign 307, which tells the opposite traffic to give way.",
+"tip": "Blue square = you go first. Red ring = you give way."
+},
+"391": {
+"why": "Sign 304 (hand-held stop sign) is likely to come before sign 305 (hand-held GO sign)."
+},
 "392": {
 "why": "At a stop sign before a level crossing: stop, turn off the radio, open your window, and look and listen along the tracks.",
 "tip": "Stop, silence, window, look and listen."
+},
+"393": {
+"why": "Sign 433 (blue disc, red ring, red diagonal bars) marks where stopping and parking at the side of the road are prohibited."
+},
+"394": {
+"why": "Sign 132 (one red stripe) is about 100 meters before the level crossing; overtaking is prohibited from there."
+},
+"395": {
+"why": "Sign 429, a crossed-out left-turn arrow, bans turning left, here into the gas station."
+},
+"396": {
+"why": "Sign 424 does not end at the nearest intersection."
+},
+"397": {
+"why": "Sign 401 (plain red ring) closes the road to all vehicles, so the same sign 401 is placed at the entrance from the other side too."
 },
 "398": {
 "why": "A new driver convicted of not stopping before a level crossing when required stays a new driver for two more years."
@@ -1159,8 +1259,29 @@ window.EXPLAIN = {
 "399": {
 "why": "Sending a text message while driving is completely forbidden, and dangerous."
 },
+"400": {
+"why": "Sign 627 shows a car parked partly on the sidewalk: parking on the sidewalk is allowed."
+},
 "401": {
 "why": "Information signs tell you about places and directions."
+},
+"402": {
+"why": "Marking 819 shows diagonal parking lines: parking not parallel to the sidewalk is allowed."
+},
+"403": {
+"why": "Sign 301, the point-down triangle, requires giving right-of-way before the intersection.",
+"tip": "Inverted triangle = give way."
+},
+"404": {
+"why": "Sign 302, the stop sign, requires stopping and giving right-of-way to vehicles from either direction."
+},
+"405": {
+"why": "Sign 705 is the yellow light. After yellow comes 701, the red light.",
+"tip": "Yellow, then red."
+},
+"406": {
+"why": "Sign 701 is the red light. After red comes 702, red and yellow together, before green.",
+"tip": "Red, red+yellow, green."
 },
 "407": {
 "why": "The road surface ahead is uneven (several bumps).",
@@ -1301,17 +1422,36 @@ window.EXPLAIN = {
 "why": "A tram or local train with arrows in both directions: it crosses the road both ways.",
 "tip": "Two arrows = both directions."
 },
+"446": {
+"why": "The sign warns of a crossing area ahead. Slow down and follow the right-of-way rules there."
+},
+"447": {
+"why": "The continuous line is on your side, so you may not cross it, even though there is a broken line beyond it.",
+"tip": "The line on YOUR side decides."
+},
+"448": {
+"why": "Falling rocks may be on the road. Be ready to brake, steer around, or stop."
+},
 "449": {
 "why": "The three red stripes mean about 300 meters to the railway crossing.",
 "tip": "One stripe per 100 m: 3 stripes = 300 m."
+},
+"450": {
+"why": "Railway tracks ahead. Slow down and be ready to stop before them."
 },
 "451": {
 "why": "The two red stripes mean about 200 meters to the railway crossing.",
 "tip": "One stripe per 100 m: 2 stripes = 200 m."
 },
+"452": {
+"why": "Level crossing ahead. Slow down and be ready to stop before it."
+},
 "453": {
 "why": "The single red stripe means about 100 meters to the railway crossing.",
 "tip": "One stripe per 100 m: 1 stripe = 100 m."
+},
+"454": {
+"why": "Level crossing ahead. Slow down and be ready to stop before it."
 },
 "455": {
 "why": "On the approach to a level crossing, overtaking is forbidden from the sign until after the crossing."
@@ -1320,33 +1460,80 @@ window.EXPLAIN = {
 "why": "A single X means a level crossing with one track.",
 "tip": "One X = one track."
 },
+"457": {
+"why": "Slow down, and stop before the crossing if needed."
+},
+"458": {
+"why": "Slow down and cross the tracks at a steady speed. Never stop on the tracks.",
+"tip": "Never stop on the tracks."
+},
 "459": {
 "why": "A double X means a level crossing with more than one track.",
 "tip": "Two Xs = more than one track."
+},
+"460": {
+"why": "Slow down, make sure you can cross the tracks in one steady drive, and never stop on them.",
+"tip": "Never stop on the tracks."
 },
 "461": {
 "why": "An octagon inside a warning triangle warns that a stop sign is coming.",
 "tip": "Octagon = the shape of the stop sign."
 },
+"462": {
+"why": "Sign 139 warns that a stop sign is ahead. At the intersection itself comes sign 302, the stop sign."
+},
+"463": {
+"why": "The sign warns that a stop sign is ahead. Get ready to stop at the next junction."
+},
+"464": {
+"why": "This is the steep descent warning sign."
+},
+"465": {
+"why": "On a steep descent, slow down and use a low gear, and do not brake for a long time.",
+"tip": "Downhill: low gear, short braking."
+},
 "466": {
 "why": "A skidding car means the road may be slippery.",
 "tip": "Car with wavy tracks = skidding."
+},
+"467": {
+"why": "Slippery road: slow down gently and avoid sudden braking or sharp turns.",
+"tip": "Slippery = everything gentle."
 },
 "468": {
 "why": "A person on a zebra crossing warns of a pedestrian crossing ahead.",
 "tip": "Person + stripes = crossing."
 },
+"469": {
+"why": "Pedestrian crossing ahead: slow down and watch for pedestrians on it."
+},
+"470": {
+"why": "Sign 135 warns of a pedestrian crossing ahead. After it comes sign 306, which marks the crossing itself."
+},
 "471": {
 "why": "An adult with a child warns that pedestrians may be near the road.",
 "tip": "Adult + child = pedestrians nearby."
+},
+"472": {
+"why": "Pedestrians nearby: slow down and be ready to brake or steer around them."
 },
 "473": {
 "why": "Two arrows in opposite directions mean two-way traffic ahead.",
 "tip": "Two arrows = two directions."
 },
+"474": {
+"why": "Two-way traffic ahead: keep to the right and watch for oncoming traffic."
+},
 "475": {
 "why": "An exclamation mark warns of a hazard that has no sign of its own.",
 "tip": "! = something dangerous, no special sign."
+},
+"476": {
+"why": "General danger ahead: slow down, be very careful, and be ready to brake suddenly."
+},
+"477": {
+"why": "A round sign is an instruction sign (an order or a ban).",
+"tip": "Round = instruction. Triangle = warning. Square = information."
 },
 "478": {
 "why": "The registered owner and the driver are both responsible for keeping the vehicle roadworthy.",
@@ -1369,12 +1556,21 @@ window.EXPLAIN = {
 "why": "A single hump warns of a speed bump ahead.",
 "tip": "Two humps = uneven road. One hump = speed bump."
 },
+"485": {
+"why": "Speed bumps ahead: slow down and cross them carefully."
+},
 "486": {
 "why": "A tractor in a warning triangle warns that work vehicles and tractors cross.",
 "tip": "Tractor picture = work vehicles."
 },
+"487": {
+"why": "You may meet a heavy, slow agricultural vehicle. Slow down."
+},
 "488": {
 "why": "A bicycle in a warning triangle warns that bicycles cross ahead."
+},
+"489": {
+"why": "Cyclists may cross the road ahead. Slow down."
 },
 "490": {
 "why": "A plain red ring closes the road to all vehicles in both directions.",
@@ -1383,6 +1579,9 @@ window.EXPLAIN = {
 "491": {
 "why": "A red disc with a white bar means no entry for any vehicle (you would be driving against one-way traffic).",
 "tip": "White bar on red = do not enter."
+},
+"492": {
+"why": "These signs ban turning at the nearest left or nearest right."
 },
 "493": {
 "why": "The two-cars picture with a diagonal bar cancels the overtaking ban.",
@@ -1396,28 +1595,87 @@ window.EXPLAIN = {
 "why": "On a narrow road you must give way to oncoming traffic.",
 "tip": "The red arrow is the traffic that must give way."
 },
+"496": {
+"why": "This sign tells you to give right-of-way to all vehicles coming from the opposite direction.",
+"tip": "Red arrow = the side that gives way."
+},
 "497": {
 "why": "A red ring with two cars forbids overtaking.",
 "tip": "Red ring = a prohibition."
+},
+"498": {
+"why": "No. This sign bans overtaking, and a motorcycle may not overtake a private car here."
 },
 "500": {
 "why": "The truck-and-car picture with a diagonal bar cancels the overtaking restriction.",
 "tip": "A diagonal bar across a sign = the end of that restriction."
 },
+"501": {
+"why": "This sign closes the road to motor vehicles. The exception is motorcycles without a side-car."
+},
+"502": {
+"why": "Yes. This sign lets motorcycles without a side-car in."
+},
 "503": {
 "why": "A motorcycle inside a red ring means no entry for motorcycles.",
 "tip": "Red ring = a prohibition."
+},
+"504": {
+"why": "Sign 622 shows lanes merging: a change in the number of lanes."
+},
+"505": {
+"why": "No. This sign bans motorcycles."
+},
+"506": {
+"why": "Yes. This sign does not ban bicycles."
 },
 "509": {
 "why": "A number with arrows pointing left and right is a width limit: wider vehicles (with load) may not enter.",
 "tip": "Arrows up and down = height. Arrows left and right = width."
 },
+"512": {
+"why": "A number in a red ring is a special speed limit: do not drive faster than the number shown.",
+"tip": "Red ring + number = maximum."
+},
+"513": {
+"why": "The yellow arrow means only public transport may pass the signpost on its left.",
+"tip": "Yellow = public transport."
+},
+"514": {
+"why": "A speed limit sign is valid until the next junction, or until another speed limit or end-of-limit sign.",
+"tip": "Valid until the next junction."
+},
 "516": {
 "why": "When approaching a marked pedestrian crossing, overtaking is prohibited."
+},
+"518": {
+"why": "A flashing green light means it will change in three seconds."
+},
+"519": {
+"why": "According to the question bank, this sign marks the entrance to an urban area."
+},
+"520": {
+"why": "After this sign the road passes through an urban area, with homes and pedestrians."
+},
+"521": {
+"why": "In an urban area, unless a sign says otherwise, the limit is 50 k.p.h.",
+"tip": "Urban = 50."
+},
+"522": {
+"why": "Sign 425 is the one that ends the restriction of sign 424."
+},
+"523": {
+"why": "Sign 212 allows U-turns only."
+},
+"524": {
+"why": "This sign is valid until the next intersection, a sign that cancels it, or a parking area sign."
 },
 "525": {
 "why": "The sign forbids stopping and parking on the side of the road where it stands.",
 "tip": "Blue centre with a red ring = a stopping or parking restriction."
+},
+"526": {
+"why": "This sign is valid until the next intersection, a sign that cancels it, or a parking sign."
 },
 "527": {
 "why": "The black diagonal bar cancels the parking ban, so stopping and parking is allowed.",
@@ -1427,6 +1685,9 @@ window.EXPLAIN = {
 "why": "The L (learner) sign in a red ring forbids driving-instruction vehicles during a lesson.",
 "tip": "Red ring = a prohibition."
 },
+"529": {
+"why": "This sign stays valid until a sign that cancels it."
+},
 "530": {
 "why": "The learner sign with a diagonal bar ends the restriction on driving-instruction vehicles.",
 "tip": "A diagonal bar across a sign = the end of that restriction."
@@ -1435,9 +1696,21 @@ window.EXPLAIN = {
 "why": "A blue board with tram, bus, taxi and a car with a number is a lane reserved for those vehicles.",
 "tip": "The pictures show who may use the lane."
 },
+"532": {
+"why": "This sign is valid until the next intersection or the end of the tracks."
+},
 "533": {
 "why": "The point-down triangle means give way to traffic on the road that crosses ahead.",
 "tip": "Inverted triangle = give way."
+},
+"534": {
+"why": "Give right-of-way to vehicles crossing from every direction."
+},
+"535": {
+"why": "With a stop line, stop before it and close to it. Without one, stop at the edge of the junction."
+},
+"536": {
+"why": "A stop sign on the left side only applies to drivers turning left or making a U-turn to the left."
 },
 "537": {
 "why": "The hand in a red circle is a hand-held stop sign: stop as long as it is held up.",
@@ -1451,13 +1724,34 @@ window.EXPLAIN = {
 "why": "A blue circle with an arrow to the right tells you to turn right before the sign.",
 "tip": "Blue circle = an order, not a warning."
 },
+"540": {
+"why": "Turn left after the sign."
+},
+"541": {
+"why": "Yes, a left U-turn is allowed here unless another sign restricts it."
+},
 "542": {
 "why": "A blue circle with an arrow to the left tells you to turn left before the sign.",
 "tip": "Blue circle = an order."
 },
+"543": {
+"why": "Yes, a right U-turn is allowed when no other sign prohibits it."
+},
+"544": {
+"why": "Turn right after the sign."
+},
 "545": {
 "why": "A blue circle with an arrow straight up means drive straight ahead only.",
 "tip": "Blue circle = an order."
+},
+"546": {
+"why": "No. With only this sign at the intersection, a left turn is not allowed."
+},
+"547": {
+"why": "With this sign at the intersection, you may only drive straight ahead."
+},
+"548": {
+"why": "This symbol means \"park and go\"."
 },
 "549": {
 "why": "A blue circle with arrows both ways means turn right or left.",
@@ -1466,6 +1760,10 @@ window.EXPLAIN = {
 "550": {
 "why": "The roundabout sign says traffic already in the roundabout has priority over you."
 },
+"551": {
+"why": "Give right-of-way to traffic crossing your path in the roundabout.",
+"tip": "Roundabout: whoever is inside goes first."
+},
 "552": {
 "why": "Two arrows pointing away from the middle mean you may pass the marked place on either side."
 },
@@ -1473,9 +1771,18 @@ window.EXPLAIN = {
 "why": "Three arrows going round in a circle mean a roundabout ahead.",
 "tip": "Arrows going round in a circle = roundabout."
 },
+"554": {
+"why": "Pass only on the right. Only public transport may also pass on the left."
+},
+"555": {
+"why": "You may pass the marked place on its right or its left."
+},
 "556": {
 "why": "A blue square with a red bar closing the side road means a dead end on your right.",
 "tip": "The red bar is the end of the road."
+},
+"557": {
+"why": "With a broken line you may overtake when the road is clear."
 },
 "558": {
 "why": "Two arrows in opposite directions mean two-way traffic ahead.",
@@ -1484,15 +1791,31 @@ window.EXPLAIN = {
 "559": {
 "why": "A left U-turn is allowed from a left-turn lane, or any other lane with no sign prohibiting it."
 },
+"560": {
+"why": "A yellow arrow means the traffic from the opposite direction is public transport, or other vehicles the sign allows.",
+"tip": "Yellow arrow = public transport."
+},
+"561": {
+"why": "The oncoming traffic in this section is only public transport or other vehicles the sign allows."
+},
 "562": {
 "why": "A car in a blue circle means the road is for motor vehicles only."
+},
+"563": {
+"why": "No. This sign does not allow cyclists to enter."
 },
 "564": {
 "why": "A number in a blue circle is a minimum speed: only vehicles able to drive at least that fast may use the road.",
 "tip": "Red ring = maximum speed. Blue circle = minimum speed."
 },
+"565": {
+"why": "No. A restricted vehicle may not use this road."
+},
 "566": {
 "why": "The road and bridge picture is the sign for the entrance to a freeway."
+},
+"567": {
+"why": "No. Cyclists and pedestrians may not enter here."
 },
 "568": {
 "why": "The freeway sign with a diagonal bar means the end of the freeway.",
@@ -1501,12 +1824,18 @@ window.EXPLAIN = {
 "569": {
 "why": "A taxi sign with a no-stopping symbol is a cab rank: other vehicles may not stop or park, except to let passengers out."
 },
+"570": {
+"why": "Where this sign is placed, any vehicle may stop to let passengers out."
+},
 "571": {
 "why": "The cab-rank sign with a diagonal bar means the end of the rank.",
 "tip": "A diagonal bar across a sign = the end of that restriction."
 },
 "572": {
 "why": "The yellow taxi sign is for loading and unloading taxi passengers only; waiting for passengers is not allowed."
+},
+"573": {
+"why": "Where this sign is placed, only taxis may stop."
 },
 "574": {
 "why": "A tractor in a red ring forbids tractors and work vehicles.",
@@ -1542,6 +1871,9 @@ window.EXPLAIN = {
 "583": {
 "why": "The P sign marks a parking area."
 },
+"584": {
+"why": "This sign is valid until the next intersection or until a no-parking zone."
+},
 "585": {
 "why": "The soldier pick-up station: you may only pick up or let down, not wait there."
 },
@@ -1557,8 +1889,15 @@ window.EXPLAIN = {
 "why": "The white arrow is your direction and the red arrow is oncoming traffic that must give way, so you have right of way.",
 "tip": "The red arrow is the traffic that must give way."
 },
+"589": {
+"why": "Slow down and check that the vehicle from the opposite direction gives way, as it must.",
+"tip": "You have priority, but check that they really give way."
+},
 "590": {
 "why": "A blue square with an arrow up marks the entrance to a one-way street."
+},
+"591": {
+"why": "Turn left from the left side, unless signs say otherwise."
 },
 "592": {
 "why": "The yellow arrow is for public transportation, which may drive in that direction.",
@@ -1567,9 +1906,15 @@ window.EXPLAIN = {
 "593": {
 "why": "The pedestrian-crossing sign tells you to give way to pedestrians crossing the marked area."
 },
+"594": {
+"why": "At this sign, always slow down, and stop if needed, so pedestrians can cross safely."
+},
 "595": {
 "why": "A yellow diamond means you are on a road that has right-of-way.",
 "tip": "Yellow diamond = you are the main road."
+},
+"596": {
+"why": "Drive normally. You are on a road that has right-of-way."
 },
 "597": {
 "why": "The yellow diamond with a diagonal bar means your priority road ends.",
@@ -1588,6 +1933,9 @@ window.EXPLAIN = {
 "602": {
 "why": "Trees and a house mark a youth hostel."
 },
+"603": {
+"why": "This sign marks a camping site or a night parking lot."
+},
 "604": {
 "why": "A plain red ring closes the road to all vehicles in both directions.",
 "tip": "Red ring = a prohibition. An empty ring = nothing may enter."
@@ -1595,9 +1943,20 @@ window.EXPLAIN = {
 "605": {
 "why": "A number on a blue board is the number of a freeway."
 },
+"606": {
+"why": "Warning signs are usually triangles pointing up.",
+"tip": "Triangle = warning."
+},
 "607": {
 "why": "The boards show the direction each lane takes at the next intersection.",
 "tip": "Each arrow is one lane."
+},
+"608": {
+"why": "Red and yellow together mean: get ready to drive when green appears.",
+"tip": "Red+yellow = get ready."
+},
+"609": {
+"why": "Red-yellow kerbs mean no stopping at all, except for the vehicle types the sign allows."
 },
 "610": {
 "why": "The truck-and-car picture with a diagonal bar ends the overtaking restriction.",
@@ -1607,12 +1966,24 @@ window.EXPLAIN = {
 "why": "On a wet road, the faster you drive, the greater the danger of skidding and rolling over.",
 "tip": "Wet road + speed = skidding."
 },
+"616": {
+"why": "In a tunnel marked with sign 633, turn on the front lights."
+},
 "617": {
 "why": "A bicycle in a blue circle marks a path for bicycles only.",
 "tip": "Blue circle = an order or permission, here: bicycles only."
 },
+"618": {
+"why": "This sign is valid until the next intersection."
+},
 "621": {
 "why": "The wheelchair sign marks parking for vehicles of disabled people who have the sticker shown on the sign."
+},
+"622": {
+"why": "These signs show that the number of lanes is increasing."
+},
+"623": {
+"why": "These signs show that the number of lanes is decreasing."
 },
 "624": {
 "why": "A fork and knife mark a restaurant."
@@ -1627,6 +1998,12 @@ window.EXPLAIN = {
 "627": {
 "why": "The P sign with a car on a pavement allows parking on the sidewalk, as the sidewalk marking shows, for light vehicles."
 },
+"628": {
+"why": "This sign marks a play street."
+},
+"629": {
+"why": "After this sign the speed limit is 30 k.p.h."
+},
 "630": {
 "why": "The play-street sign with a diagonal bar marks the end of the play street.",
 "tip": "A diagonal bar across a sign = the end of that restriction."
@@ -1638,11 +2015,38 @@ window.EXPLAIN = {
 "why": "The 30 zone sign with a diagonal bar marks the end of the 30 k.p.h zone.",
 "tip": "A diagonal bar across a sign = the end of that restriction."
 },
+"633": {
+"why": "A double yellow broken line marks a public transport lane.",
+"tip": "Yellow on the road = public transport."
+},
+"634": {
+"why": "A white broken line shows the road's direction or the line of a lane."
+},
+"635": {
+"why": "This marking across the road is a crossing for cyclists."
+},
+"636": {
+"why": "With a continuous separation line, driving on its left is prohibited."
+},
+"637": {
+"why": "Drive on the right side of the line and do not cross it."
+},
 "638": {
 "why": "A bicycle with a dashed line marks a one-way lane for bicycles."
 },
+"639": {
+"why": "The marking to your left warns that a continuous separation line will start soon."
+},
 "640": {
 "why": "Crossing a continuous line is allowed only if a broken line is on your side of it."
+},
+"641": {
+"why": "The marked vehicle must stay right of the lines and may not cross the continuous line.",
+"tip": "The line on YOUR side decides."
+},
+"642": {
+"why": "You may cross only when the broken line is on your side (to the right of the continuous line).",
+"tip": "Broken line on your side = may cross."
 },
 "643": {
 "why": "The yellow line marks the edge of the road where there are no curbstones."
@@ -1651,12 +2055,29 @@ window.EXPLAIN = {
 "why": "The arrows show that the left lane turns into a left-turn-only lane.",
 "tip": "Follow the arrows to see where each lane goes."
 },
+"645": {
+"why": "The arrows allow driving straight ahead or left."
+},
+"646": {
+"why": "Turn left from the left lane in your direction."
+},
 "647": {
 "why": "The solid line across the road is a stop line: the place to stop when you must."
+},
+"648": {
+"why": "Stop before the stop line when you must stop."
 },
 "649": {
 "why": "White stripes across the road mark a pedestrian crossing.",
 "tip": "Stripes like a zebra."
+},
+"651": {
+"why": "A left arrow in your lane means you will have to turn left at the next intersection.",
+"tip": "The arrow in your lane is a must."
+},
+"652": {
+"why": "A yellow straight arrow means only public vehicles may continue straight at the next intersection.",
+"tip": "Yellow = public transport."
 },
 "653": {
 "why": "A new driver under 21, or in the first two years, may carry at most two passengers unless a qualified escort sits beside him.",
@@ -1672,6 +2093,14 @@ window.EXPLAIN = {
 "656": {
 "why": "The white hatched shapes on the road are traffic islands."
 },
+"657": {
+"why": "Blue-white kerbs mark parking under the local authority's conditions, usually for payment.",
+"tip": "Blue-white = paid parking."
+},
+"658": {
+"why": "Red-white kerbs mean no stopping, except for public transport picking up or letting off passengers.",
+"tip": "Red-white = no stopping."
+},
 "659": {
 "why": "A box with a cross marked on the road means no parking in this area."
 },
@@ -1682,8 +2111,30 @@ window.EXPLAIN = {
 "661": {
 "why": "The yellow zigzag marks a stopping place for certain vehicle types where there are no lay-bys."
 },
+"662": {
+"why": "Where there is a lay-by with kerbs, this marking lets only the vehicle types shown on the signpost stop."
+},
 "663": {
 "why": "The white lines on the road mark parking spaces: park according to the markings only."
+},
+"664": {
+"why": "A red light means stop."
+},
+"665": {
+"why": "Stop, and do not continue as long as the red light is on."
+},
+"666": {
+"why": "Green: you may continue if the intersection is clear and safe.",
+"tip": "Green is not a guarantee: check it is clear."
+},
+"667": {
+"why": "A steady yellow light means stop before the intersection, unless you cannot stop safely."
+},
+"668": {
+"why": "With a flashing yellow light, go carefully and follow the signs at the intersection."
+},
+"669": {
+"why": "A green arrow lets you continue only in the direction of the arrow."
 },
 "670": {
 "why": "The arrows to both sides tell you to merge into the adjacent lane, to the right or to the left."
@@ -1691,6 +2142,16 @@ window.EXPLAIN = {
 "671": {
 "why": "Worn tyres hold the wet road less well, so the risk of skidding is greater.",
 "tip": "Worn tyres = more skidding."
+},
+"672": {
+"why": "At this flashing light, go carefully and let pedestrians cross safely."
+},
+"673": {
+"why": "A flashing red light before a level crossing means stop, and do not go on while it flashes.",
+"tip": "Flashing red at a railway = a train is coming."
+},
+"674": {
+"why": "When this signal flashes red, always stop before the level crossing and wait until it stops flashing."
 },
 "675": {
 "why": "A green arrow above a lane means you may drive in this lane.",
@@ -1704,11 +2165,27 @@ window.EXPLAIN = {
 "why": "A red X above a lane means the lane is closed: do not drive in it.",
 "tip": "Red X = closed."
 },
+"678": {
+"why": "This light above your lane means driving in this lane is prohibited.",
+"tip": "Red X = lane closed."
+},
+"679": {
+"why": "Do not enter this lane, and do not continue in it."
+},
 "680": {
 "why": "A red and white bar is the barrier before a level crossing."
 },
+"681": {
+"why": "When the railway barrier is down, stop before it and do not continue."
+},
+"682": {
+"why": "Black-white kerb markings make sidewalks and traffic islands next to the road easier to see."
+},
 "683": {
 "why": "Black and white diagonal stripes mark a narrow part of the road or an obstacle."
+},
+"684": {
+"why": "Slow down before the intersection and go only in the directions the chevrons show."
 },
 "685": {
 "why": "The side stub is on the left, so a road joins from the left (T-junction to the left).",
@@ -1733,9 +2210,16 @@ window.EXPLAIN = {
 "690": {
 "why": "The posts at the roadside are direction and warning posts."
 },
+"691": {
+"why": "Orange signs or markings mean you are in a road works site.",
+"tip": "Orange = road works."
+},
 "692": {
 "why": "If the foot brake does not work, try to slow down with the handbrake.",
 "tip": "No foot brake = handbrake."
+},
+"693": {
+"why": "On red, stop before the stop line; if there is a pedestrian crossing, stop before the crossing."
 },
 "696": {
 "why": "Seat belts, head rests and airbags are the parts built to protect people in a crash.",
@@ -1815,6 +2299,10 @@ window.EXPLAIN = {
 },
 "718": {
 "why": "You are turning left, so give way to the oncoming private vehicle (1). The truck (2) has a give-way sign, so it waits for you."
+},
+"719": {
+"why": "Each of the other vehicles has a give-way sign at its corner, so both must give way to you. Cross carefully.",
+"tip": "Check whose sign it is."
 },
 "720": {
 "why": "The no-entry signs are for you: that street is one-way toward you. The motorcyclist coming out of it is on your right, so give him right-of-way."
@@ -2048,6 +2536,13 @@ window.EXPLAIN = {
 },
 "785": {
 "why": "The arrow tells you to move to the next lane on the right when traffic allows."
+},
+"786": {
+"why": "These signs are used only at work sites."
+},
+"788": {
+"why": "Even with sign 308 (your right-of-way), if a vehicle is already inside the section, wait until it comes out.",
+"tip": "Priority does not mean pushing in."
 },
 "789": {
 "why": "If the intersection is not clear, stop before it and wait until it clears. Do not enter, even on green.",
@@ -2500,6 +2995,12 @@ window.EXPLAIN = {
 "910": {
 "why": "Check the mirrors, slow down, watch the children on both sides, and stop if needed."
 },
+"911": {
+"why": "The signs here contradict each other, which should not happen."
+},
+"912": {
+"why": "The signs with red stripes and a left arrow show that after the next left turn there is a level crossing."
+},
 "913": {
 "why": "Continue only when the barrier is fully open and the traffic light is green.",
 "tip": "Barrier fully open AND green light."
@@ -2653,8 +3154,18 @@ window.EXPLAIN = {
 "956": {
 "why": "The number of lanes is getting smaller. Move to the right lane and keep right."
 },
+"957": {
+"why": "The stop sign is on the left side only, so it applies only to drivers turning left.",
+"tip": "Stop sign on the left only = for left turns."
+},
 "958": {
 "why": "The signs ahead show road works, a speed limit, and no overtaking."
+},
+"960": {
+"why": "According to the signs, the road to the right is a freeway."
+},
+"961": {
+"why": "According to the signs, the road to the left is an inter-urban road."
 },
 "962": {
 "why": "The sign warns that vehicles merge from the right. Pay special attention to them."
@@ -2662,6 +3173,16 @@ window.EXPLAIN = {
 "963": {
 "why": "110 k.p.h is the speed limit for a private car on a freeway.",
 "tip": "Freeway = 110."
+},
+"964": {
+"why": "Yes. This yellow sign is legal for all purposes."
+},
+"965": {
+"why": "The blue sign with an arrow up means straight ahead only."
+},
+"966": {
+"why": "The yellow arrow on the road means only public transport may go straight.",
+"tip": "Yellow = public transport."
 },
 "967": {
 "why": "Overtaking is restricted here because you cannot see far enough ahead."
@@ -2693,6 +3214,10 @@ window.EXPLAIN = {
 },
 "975": {
 "why": "Slow down, stop if needed, and let the traffic from the opposite direction pass first."
+},
+"976": {
+"why": "The sign gives you right-of-way (white arrow), so the oncoming vehicle in the distance must give way.",
+"tip": "Red arrow = the side that gives way."
 },
 "977": {
 "why": "The garbage container hides what is behind it, so slow down.",
@@ -2810,6 +3335,9 @@ window.EXPLAIN = {
 "why": "On a flooded road, drive slowly in a low gear.",
 "tip": "Water = slow + low gear."
 },
+"1007": {
+"why": "These signs above the lanes show directions before an interchange on an inter-urban road or a freeway."
+},
 "1008": {
 "why": "Hard objects sticking out inside the car can hit and injure people in a crash.",
 "tip": "Anything hard inside the cabin can hurt you in a crash."
@@ -2921,6 +3449,9 @@ window.EXPLAIN = {
 "why": "Changing the tyre size needs approval in advance from the Licensing Authority of the Ministry of Transport.",
 "tip": "Different tyre size = approval first."
 },
+"1036": {
+"why": "This sign marks the end of an urban area."
+},
 "1037": {
 "why": "Replace the fire extinguisher once it has been used, even partly, or when its gauge shows low pressure.",
 "tip": "Used or low pressure = replace."
@@ -2983,6 +3514,9 @@ window.EXPLAIN = {
 "1052": {
 "why": "The dashboard shows the driver information from the vehicle's systems and lets them control those systems.",
 "tip": "Dashboard = information and control."
+},
+"1053": {
+"why": "Sign 405 (car and motorcycle in a red ring) bans both, so neither may enter."
 },
 "1054": {
 "why": "Before driving, check that no warning lights are on in the dashboard."
@@ -3051,6 +3585,9 @@ window.EXPLAIN = {
 "1072": {
 "why": "Adjust the seat position, the back rest angle, and the steering wheel position."
 },
+"1073": {
+"why": "This sign shows the number of a main road."
+},
 "1074": {
 "why": "In fog, besides fog lights, drive slowly, at a speed that fits how far you can see.",
 "tip": "Fog = speed by what you can see. No high beam."
@@ -3092,6 +3629,9 @@ window.EXPLAIN = {
 "1183": {
 "why": "The vehicle in front may brake suddenly, so do not drive too close to it."
 },
+"1204": {
+"why": "Sign 612, the blue number plate, shows the kilometre of the road."
+},
 "1210": {
 "why": "Vehicles with a paraplegic (wheelchair) tag may also use a bus lane."
 },
@@ -3111,6 +3651,12 @@ window.EXPLAIN = {
 },
 "1237": {
 "why": "The steep-descent triangle with a distance plate means a steep downhill about 2,500 meters ahead."
+},
+"1267": {
+"why": "No. Sidewalk parking under this sign is for vehicles up to 2,200 kg, so a 2,700 kg minibus may not park there."
+},
+"1278": {
+"why": "Sign 138, a tunnel in a warning triangle, warns of a tunnel ahead."
 },
 "1283": {
 "why": "All motor vehicles, including trailers and semi-trailers, must carry a warning triangle, except motorcycles."
@@ -3194,6 +3740,9 @@ window.EXPLAIN = {
 "1336": {
 "why": "Before a U-turn on a straight road, make sure you are not before a hill, where others cannot see you."
 },
+"1348": {
+"why": "Sign 216 marks a freeway."
+},
 "1356": {
 "why": "Headlights must light the road with a uniform white or bright-yellow colour."
 },
@@ -3221,8 +3770,14 @@ window.EXPLAIN = {
 "1383": {
 "why": "Near a hilltop or wherever your view is blocked, slow down to a speed that fits what you can see."
 },
+"1387": {
+"why": "Sign 404, the red and white bar, is the barrier before a level crossing."
+},
 "1389": {
 "why": "Yes. Some medicines, even without a prescription, can harm your driving."
+},
+"1390": {
+"why": "Sign 505 is a public transport (bus) stop; sign 506 is a tram stop."
 },
 "1395": {
 "why": "Drive downhill with a gear engaged.",
@@ -3240,6 +3795,9 @@ window.EXPLAIN = {
 "1402": {
 "why": "Towing more than one trailer needs a permit from the Licensing Authority."
 },
+"1403": {
+"why": "Private vehicles may park at a bus stop on Sabbaths and holidays only, as the sign there says."
+},
 "1404": {
 "why": "With a car of 1,520 kg all-up weight, the question's answer is a trailer of up to 750 kg."
 },
@@ -3250,6 +3808,9 @@ window.EXPLAIN = {
 "1444": {
 "why": "On a two-way road with poor visibility, overtaking is forbidden."
 },
+"1467": {
+"why": "Sign 209 shows straight ahead or turn right only, so a left U-turn is not allowed."
+},
 "1468": {
 "why": "A tyre's manufacture date is marked on the tyre itself.",
 "tip": "The date is on the tyre."
@@ -3259,6 +3820,10 @@ window.EXPLAIN = {
 },
 "1476": {
 "why": "Sand on the road reduces grip and can make the vehicle skid."
+},
+"1477": {
+"why": "Sign 227, a white bicycle on a blue circle, allows bicycles.",
+"tip": "Blue circle = allowed. Red ring = banned."
 },
 "1480": {
 "why": "Centrifugal force acts on the vehicle in curves and turns."
@@ -3333,6 +3898,10 @@ window.EXPLAIN = {
 "1503": {
 "why": "Wind resistance affects the vehicle's stability and speed."
 },
+"1507": {
+"why": "Sign 226, pedestrians on a blue circle, allows pedestrians.",
+"tip": "Blue circle = allowed. Red ring = banned."
+},
 "1508": {
 "why": "Driving for many hours makes you tired, and you may fall asleep at the wheel."
 },
@@ -3386,6 +3955,9 @@ window.EXPLAIN = {
 "1534": {
 "why": "In a strong side wind, slow down to a speed at which you can control the vehicle."
 },
+"1535": {
+"why": "Sign 216 marks a freeway, where pedestrians may not enter."
+},
 "1536": {
 "why": "You may not overtake a vehicle that stopped before a pedestrian crossing.",
 "tip": "A stopped car may hide a pedestrian."
@@ -3434,6 +4006,10 @@ window.EXPLAIN = {
 "1555": {
 "why": "Always keep enough distance from the vehicle in front, so a sudden stop does not surprise you."
 },
+"1556": {
+"why": "Sign 146 warns of wild animals nearby. Sign 411 bans animals, harnessed or not.",
+"tip": "Triangle warns. Red ring bans."
+},
 "1558": {
 "why": "If a tyre bursts, hold the steering wheel firmly and brake gradually, not hard.",
 "tip": "Burst tyre: firm grip, gentle braking."
@@ -3443,6 +4019,10 @@ window.EXPLAIN = {
 },
 "1560": {
 "why": "Reversing is allowed when traffic conditions require it."
+},
+"1561": {
+"why": "The continuous line is on your side, so you may not cross. The other direction has the broken line, so it may cross when clear.",
+"tip": "The line on YOUR side decides."
 },
 "1562": {
 "why": "If the handbrake light is on while driving, the handbrake is still on. Release it, because it is braking the car.",
@@ -3457,6 +4037,15 @@ window.EXPLAIN = {
 },
 "1568": {
 "why": "Changing a vehicle's design or type needs written approval in advance from the Licensing Authority."
+},
+"1569": {
+"why": "Sign 146 warns of wild animals ahead."
+},
+"1570": {
+"why": "Sign 135 warns of a pedestrian crossing ahead; after it comes 306, which marks the crossing itself."
+},
+"1572": {
+"why": "Marking 804, a bicycle with an arrow painted on the road, is a lane for cyclists only, in the arrow's direction."
 },
 "1573": {
 "why": "You may overtake the slow vehicle only if you do not cross the continuous centre line."
@@ -3693,6 +4282,9 @@ window.EXPLAIN = {
 "1748": {
 "why": "Parking is prohibited within 12 meters before a pedestrian crossing."
 },
+"1750": {
+"why": "A steady yellow light means red is coming: get ready to stop, or clear the intersection."
+},
 "1751": {
 "why": "Even on green, do not enter an intersection when the exit is blocked.",
 "tip": "Green but blocked = wait."
@@ -3720,8 +4312,17 @@ window.EXPLAIN = {
 "1758": {
 "why": "Near schools and playgrounds, slow down and be more alert."
 },
+"1760": {
+"why": "Sign 615 (blue with arrows down to the lanes) directs traffic to an interchange leading to a freeway."
+},
+"1761": {
+"why": "With a stop sign on the right of a two-lane one-way road, stop in either lane."
+},
 "1762": {
 "why": "Overtaking a vehicle that stopped before a level crossing is forbidden."
+},
+"1763": {
+"why": "Yes. A portable sign held by a road safety guard is a legal road sign."
 },
 "1764": {
 "why": "A driver leaving a gas station gives way to all vehicles on the road, from every direction."
@@ -3739,6 +4340,12 @@ window.EXPLAIN = {
 "1768": {
 "why": "A driver must not interfere with anyone else's right to use the road fully."
 },
+"1769": {
+"why": "A pedestrian crossing is marked by sign 306 and by marking 811 (the stripes)."
+},
+"1772": {
+"why": "Legal road markings always count as road signs."
+},
 "1773": {
 "why": "According to the question, a freeway is only for vehicles that are able and allowed to drive at least 55 k.p.h."
 },
@@ -3747,6 +4354,9 @@ window.EXPLAIN = {
 },
 "1775": {
 "why": "A licence can be revoked by the Licensing Authority, a court, or the Israel Police."
+},
+"1776": {
+"why": "Driving on a separation area is not allowed, unless a sign says otherwise."
 },
 "1777": {
 "why": "Only simple repairs on the road, without inconvenience to others, and the vehicle may stay no more than 24 hours."
@@ -3779,6 +4389,10 @@ window.EXPLAIN = {
 "1785": {
 "why": "Overtaking before a pedestrian crossing is prohibited on every road, urban or inter-urban."
 },
+"1787": {
+"why": "A flashing green light will turn yellow in 3 seconds.",
+"tip": "Green blinks 3 times."
+},
 "1788": {
 "why": "Yes, the Licensing Bureau may delay renewal, but only for an unpaid traffic fine."
 },
@@ -3806,5 +4420,14 @@ window.EXPLAIN = {
 },
 "1798": {
 "why": "Slow down especially in a congested area."
+},
+"1801": {
+"why": "The charging point sign shows a car with a charging cable (code ס-130)."
+},
+"1802": {
+"why": "The battery-change station sign shows a car with a battery (code ס-131)."
+},
+"1803": {
+"why": "Sign 151, an overturned car in a warning triangle, warns of an accident ahead."
 }
 };

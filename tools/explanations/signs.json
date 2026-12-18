@@ -39,21 +39,165 @@ null
 "These signs have a special shape so drivers recognise them quickly, even when visibility is poor.",
 "Special shape = recognised even in bad visibility."
 ],
+"355": [
+"Sign 302 is the red octagon with a hand: the stop sign.",
+"Only the stop sign is an octagon."
+],
+"356": [
+"Sign 101 (two humps) warns of an uneven road, so you must drive according to the road's condition.",
+"Two humps = uneven road."
+],
+"358": [
+"Sign 622 is the blue square showing two lanes becoming one: a change in the number of lanes.",
+null
+],
+"360": [
+"Sign 118 (black and white chevrons) is at the T-junction itself; sign 117 (the T in a triangle) warns of it about 150 meters before.",
+"Triangle warns first, the sign at the spot comes later."
+],
+"361": [
+"Sign 124 shows a side road joining your road: another road is about to merge with yours.",
+null
+],
+"362": [
+"After sign 144 (speed bump ahead) comes marking 821: the bump painted on the road itself.",
+null
+],
 "363": [
 "Both signs tell the driver to slow down and be more alert.",
+null
+],
+"365": [
+"Sign 115 shows a T with the side road on the right: a T-junction to the right.",
+null
+],
+"367": [
+"Sign 122 is a warning triangle with a traffic light: lights ahead.",
+null
+],
+"368": [
+"Sign 136, an adult and child in a triangle, means pedestrians nearby.",
+"Triangle = warning. Adult + child = pedestrians nearby."
+],
+"369": [
+"Before sign 303 (blue roundabout sign) there is sometimes sign 121, the roundabout warning triangle.",
+null
+],
+"370": [
+"Sign 126 tells you that you are joining another road. That road gets sign 123, which warns its drivers that a road joins from the side.",
+null
+],
+"371": [
+"Sign 130 has three red stripes: about 300 meters before the level crossing.",
+"One stripe per 100 m."
+],
+"372": [
+"Sign 133, the single red X, is the last warning, right at the level crossing.",
+null
+],
+"373": [
+"Sign 618 marks the entrance to a one-way road. At the other end of the same road is sign 402: no entry.",
+"One-way: entrance sign at one end, no entry at the other."
+],
+"374": [
+"Sign 133 is a single X: a level crossing with one track. (Sign 134, the double X, is for more than one track.)",
+"One X = one track."
+],
+"375": [
+"Sign 135 warns of a pedestrian crossing ahead. At the crossing itself comes sign 306, the blue square.",
+"Triangle = ahead. Blue square = here."
+],
+"376": [
+"Sign 306, the blue square with a person on stripes, marks the pedestrian crossing itself.",
+null
+],
+"377": [
+"Before the stop sign (302), there is sometimes sign 139: a triangle with an octagon, warning that a stop sign is ahead.",
+null
+],
+"378": [
+"Sign 145, two opposite arrows in a warning triangle, warns of two-way traffic ahead.",
+null
+],
+"380": [
+"Sign 203 is the blue sign with a single arrow straight ahead. You may only go straight, so a left U-turn is not allowed.",
 null
 ],
 "381": [
 "The road ahead becomes two-way. Keep to the right.",
 null
 ],
+"382": [
+"Sign 215 has an arrow pointing down to the left: pass the place on its left side only.",
+"The arrow points to the side you pass on."
+],
+"383": [
+"With sign 216 (freeway entrance) comes sign 218, the blue 55: a minimum speed for the freeway.",
+null
+],
 "384": [
 "Sign 135 warns of a pedestrian crossing ahead; sign 306 marks the crossing itself.",
 "Warning triangle = ahead. Blue square = here."
 ],
+"387": [
+"Sign 303, the blue roundabout sign, requires giving right-of-way in the roundabout.",
+null
+],
+"390": [
+"Sign 308 gives you right-of-way on a narrow section. At the other end is sign 307, which tells the opposite traffic to give way.",
+"Blue square = you go first. Red ring = you give way."
+],
+"391": [
+"Sign 304 (hand-held stop sign) is likely to come before sign 305 (hand-held GO sign).",
+null
+],
+"393": [
+"Sign 433 (blue disc, red ring, red diagonal bars) marks where stopping and parking at the side of the road are prohibited.",
+null
+],
+"394": [
+"Sign 132 (one red stripe) is about 100 meters before the level crossing; overtaking is prohibited from there.",
+null
+],
+"395": [
+"Sign 429, a crossed-out left-turn arrow, bans turning left, here into the gas station.",
+null
+],
+"396": [
+"Sign 424 does not end at the nearest intersection.",
+null
+],
+"397": [
+"Sign 401 (plain red ring) closes the road to all vehicles, so the same sign 401 is placed at the entrance from the other side too.",
+null
+],
+"400": [
+"Sign 627 shows a car parked partly on the sidewalk: parking on the sidewalk is allowed.",
+null
+],
 "401": [
 "Information signs tell you about places and directions.",
 null
+],
+"402": [
+"Marking 819 shows diagonal parking lines: parking not parallel to the sidewalk is allowed.",
+null
+],
+"403": [
+"Sign 301, the point-down triangle, requires giving right-of-way before the intersection.",
+"Inverted triangle = give way."
+],
+"404": [
+"Sign 302, the stop sign, requires stopping and giving right-of-way to vehicles from either direction.",
+null
+],
+"405": [
+"Sign 705 is the yellow light. After yellow comes 701, the red light.",
+"Yellow, then red."
+],
+"406": [
+"Sign 701 is the red light. After red comes 702, red and yellow together, before green.",
+"Red, red+yellow, green."
 ],
 "408": [
 "The road surface is uneven. Fit your speed to the road; do not ignore it.",
@@ -133,6 +277,622 @@ null
 ],
 "443": [
 "Give right-of-way to the traffic crossing on the road ahead.",
+null
+],
+"446": [
+"The sign warns of a crossing area ahead. Slow down and follow the right-of-way rules there.",
+null
+],
+"447": [
+"The continuous line is on your side, so you may not cross it, even though there is a broken line beyond it.",
+"The line on YOUR side decides."
+],
+"448": [
+"Falling rocks may be on the road. Be ready to brake, steer around, or stop.",
+null
+],
+"450": [
+"Railway tracks ahead. Slow down and be ready to stop before them.",
+null
+],
+"452": [
+"Level crossing ahead. Slow down and be ready to stop before it.",
+null
+],
+"454": [
+"Level crossing ahead. Slow down and be ready to stop before it.",
+null
+],
+"457": [
+"Slow down, and stop before the crossing if needed.",
+null
+],
+"458": [
+"Slow down and cross the tracks at a steady speed. Never stop on the tracks.",
+"Never stop on the tracks."
+],
+"460": [
+"Slow down, make sure you can cross the tracks in one steady drive, and never stop on them.",
+"Never stop on the tracks."
+],
+"462": [
+"Sign 139 warns that a stop sign is ahead. At the intersection itself comes sign 302, the stop sign.",
+null
+],
+"463": [
+"The sign warns that a stop sign is ahead. Get ready to stop at the next junction.",
+null
+],
+"464": [
+"This is the steep descent warning sign.",
+null
+],
+"465": [
+"On a steep descent, slow down and use a low gear, and do not brake for a long time.",
+"Downhill: low gear, short braking."
+],
+"467": [
+"Slippery road: slow down gently and avoid sudden braking or sharp turns.",
+"Slippery = everything gentle."
+],
+"469": [
+"Pedestrian crossing ahead: slow down and watch for pedestrians on it.",
+null
+],
+"470": [
+"Sign 135 warns of a pedestrian crossing ahead. After it comes sign 306, which marks the crossing itself.",
+null
+],
+"472": [
+"Pedestrians nearby: slow down and be ready to brake or steer around them.",
+null
+],
+"474": [
+"Two-way traffic ahead: keep to the right and watch for oncoming traffic.",
+null
+],
+"476": [
+"General danger ahead: slow down, be very careful, and be ready to brake suddenly.",
+null
+],
+"477": [
+"A round sign is an instruction sign (an order or a ban).",
+"Round = instruction. Triangle = warning. Square = information."
+],
+"485": [
+"Speed bumps ahead: slow down and cross them carefully.",
+null
+],
+"487": [
+"You may meet a heavy, slow agricultural vehicle. Slow down.",
+null
+],
+"489": [
+"Cyclists may cross the road ahead. Slow down.",
+null
+],
+"492": [
+"These signs ban turning at the nearest left or nearest right.",
+null
+],
+"496": [
+"This sign tells you to give right-of-way to all vehicles coming from the opposite direction.",
+"Red arrow = the side that gives way."
+],
+"498": [
+"No. This sign bans overtaking, and a motorcycle may not overtake a private car here.",
+null
+],
+"501": [
+"This sign closes the road to motor vehicles. The exception is motorcycles without a side-car.",
+null
+],
+"502": [
+"Yes. This sign lets motorcycles without a side-car in.",
+null
+],
+"504": [
+"Sign 622 shows lanes merging: a change in the number of lanes.",
+null
+],
+"505": [
+"No. This sign bans motorcycles.",
+null
+],
+"506": [
+"Yes. This sign does not ban bicycles.",
+null
+],
+"512": [
+"A number in a red ring is a special speed limit: do not drive faster than the number shown.",
+"Red ring + number = maximum."
+],
+"513": [
+"The yellow arrow means only public transport may pass the signpost on its left.",
+"Yellow = public transport."
+],
+"514": [
+"A speed limit sign is valid until the next junction, or until another speed limit or end-of-limit sign.",
+"Valid until the next junction."
+],
+"518": [
+"A flashing green light means it will change in three seconds.",
+null
+],
+"519": [
+"According to the question bank, this sign marks the entrance to an urban area.",
+null
+],
+"520": [
+"After this sign the road passes through an urban area, with homes and pedestrians.",
+null
+],
+"521": [
+"In an urban area, unless a sign says otherwise, the limit is 50 k.p.h.",
+"Urban = 50."
+],
+"522": [
+"Sign 425 is the one that ends the restriction of sign 424.",
+null
+],
+"523": [
+"Sign 212 allows U-turns only.",
+null
+],
+"524": [
+"This sign is valid until the next intersection, a sign that cancels it, or a parking area sign.",
+null
+],
+"526": [
+"This sign is valid until the next intersection, a sign that cancels it, or a parking sign.",
+null
+],
+"529": [
+"This sign stays valid until a sign that cancels it.",
+null
+],
+"532": [
+"This sign is valid until the next intersection or the end of the tracks.",
+null
+],
+"534": [
+"Give right-of-way to vehicles crossing from every direction.",
+null
+],
+"535": [
+"With a stop line, stop before it and close to it. Without one, stop at the edge of the junction.",
+null
+],
+"536": [
+"A stop sign on the left side only applies to drivers turning left or making a U-turn to the left.",
+null
+],
+"540": [
+"Turn left after the sign.",
+null
+],
+"541": [
+"Yes, a left U-turn is allowed here unless another sign restricts it.",
+null
+],
+"543": [
+"Yes, a right U-turn is allowed when no other sign prohibits it.",
+null
+],
+"544": [
+"Turn right after the sign.",
+null
+],
+"546": [
+"No. With only this sign at the intersection, a left turn is not allowed.",
+null
+],
+"547": [
+"With this sign at the intersection, you may only drive straight ahead.",
+null
+],
+"548": [
+"This symbol means \"park and go\".",
+null
+],
+"551": [
+"Give right-of-way to traffic crossing your path in the roundabout.",
+"Roundabout: whoever is inside goes first."
+],
+"554": [
+"Pass only on the right. Only public transport may also pass on the left.",
+null
+],
+"555": [
+"You may pass the marked place on its right or its left.",
+null
+],
+"557": [
+"With a broken line you may overtake when the road is clear.",
+null
+],
+"560": [
+"A yellow arrow means the traffic from the opposite direction is public transport, or other vehicles the sign allows.",
+"Yellow arrow = public transport."
+],
+"561": [
+"The oncoming traffic in this section is only public transport or other vehicles the sign allows.",
+null
+],
+"563": [
+"No. This sign does not allow cyclists to enter.",
+null
+],
+"565": [
+"No. A restricted vehicle may not use this road.",
+null
+],
+"567": [
+"No. Cyclists and pedestrians may not enter here.",
+null
+],
+"570": [
+"Where this sign is placed, any vehicle may stop to let passengers out.",
+null
+],
+"573": [
+"Where this sign is placed, only taxis may stop.",
+null
+],
+"584": [
+"This sign is valid until the next intersection or until a no-parking zone.",
+null
+],
+"589": [
+"Slow down and check that the vehicle from the opposite direction gives way, as it must.",
+"You have priority, but check that they really give way."
+],
+"591": [
+"Turn left from the left side, unless signs say otherwise.",
+null
+],
+"594": [
+"At this sign, always slow down, and stop if needed, so pedestrians can cross safely.",
+null
+],
+"596": [
+"Drive normally. You are on a road that has right-of-way.",
+null
+],
+"603": [
+"This sign marks a camping site or a night parking lot.",
+null
+],
+"606": [
+"Warning signs are usually triangles pointing up.",
+"Triangle = warning."
+],
+"608": [
+"Red and yellow together mean: get ready to drive when green appears.",
+"Red+yellow = get ready."
+],
+"609": [
+"Red-yellow kerbs mean no stopping at all, except for the vehicle types the sign allows.",
+null
+],
+"616": [
+"In a tunnel marked with sign 633, turn on the front lights.",
+null
+],
+"618": [
+"This sign is valid until the next intersection.",
+null
+],
+"622": [
+"These signs show that the number of lanes is increasing.",
+null
+],
+"623": [
+"These signs show that the number of lanes is decreasing.",
+null
+],
+"628": [
+"This sign marks a play street.",
+null
+],
+"629": [
+"After this sign the speed limit is 30 k.p.h.",
+null
+],
+"633": [
+"A double yellow broken line marks a public transport lane.",
+"Yellow on the road = public transport."
+],
+"634": [
+"A white broken line shows the road's direction or the line of a lane.",
+null
+],
+"635": [
+"This marking across the road is a crossing for cyclists.",
+null
+],
+"636": [
+"With a continuous separation line, driving on its left is prohibited.",
+null
+],
+"637": [
+"Drive on the right side of the line and do not cross it.",
+null
+],
+"639": [
+"The marking to your left warns that a continuous separation line will start soon.",
+null
+],
+"641": [
+"The marked vehicle must stay right of the lines and may not cross the continuous line.",
+"The line on YOUR side decides."
+],
+"642": [
+"You may cross only when the broken line is on your side (to the right of the continuous line).",
+"Broken line on your side = may cross."
+],
+"645": [
+"The arrows allow driving straight ahead or left.",
+null
+],
+"646": [
+"Turn left from the left lane in your direction.",
+null
+],
+"648": [
+"Stop before the stop line when you must stop.",
+null
+],
+"651": [
+"A left arrow in your lane means you will have to turn left at the next intersection.",
+"The arrow in your lane is a must."
+],
+"652": [
+"A yellow straight arrow means only public vehicles may continue straight at the next intersection.",
+"Yellow = public transport."
+],
+"657": [
+"Blue-white kerbs mark parking under the local authority's conditions, usually for payment.",
+"Blue-white = paid parking."
+],
+"658": [
+"Red-white kerbs mean no stopping, except for public transport picking up or letting off passengers.",
+"Red-white = no stopping."
+],
+"662": [
+"Where there is a lay-by with kerbs, this marking lets only the vehicle types shown on the signpost stop.",
+null
+],
+"664": [
+"A red light means stop.",
+null
+],
+"665": [
+"Stop, and do not continue as long as the red light is on.",
+null
+],
+"666": [
+"Green: you may continue if the intersection is clear and safe.",
+"Green is not a guarantee: check it is clear."
+],
+"667": [
+"A steady yellow light means stop before the intersection, unless you cannot stop safely.",
+null
+],
+"668": [
+"With a flashing yellow light, go carefully and follow the signs at the intersection.",
+null
+],
+"669": [
+"A green arrow lets you continue only in the direction of the arrow.",
+null
+],
+"672": [
+"At this flashing light, go carefully and let pedestrians cross safely.",
+null
+],
+"673": [
+"A flashing red light before a level crossing means stop, and do not go on while it flashes.",
+"Flashing red at a railway = a train is coming."
+],
+"674": [
+"When this signal flashes red, always stop before the level crossing and wait until it stops flashing.",
+null
+],
+"678": [
+"This light above your lane means driving in this lane is prohibited.",
+"Red X = lane closed."
+],
+"679": [
+"Do not enter this lane, and do not continue in it.",
+null
+],
+"681": [
+"When the railway barrier is down, stop before it and do not continue.",
+null
+],
+"682": [
+"Black-white kerb markings make sidewalks and traffic islands next to the road easier to see.",
+null
+],
+"684": [
+"Slow down before the intersection and go only in the directions the chevrons show.",
+null
+],
+"691": [
+"Orange signs or markings mean you are in a road works site.",
+"Orange = road works."
+],
+"693": [
+"On red, stop before the stop line; if there is a pedestrian crossing, stop before the crossing.",
+null
+],
+"786": [
+"These signs are used only at work sites.",
+null
+],
+"788": [
+"Even with sign 308 (your right-of-way), if a vehicle is already inside the section, wait until it comes out.",
+"Priority does not mean pushing in."
+],
+"911": [
+"The signs here contradict each other, which should not happen.",
+null
+],
+"912": [
+"The signs with red stripes and a left arrow show that after the next left turn there is a level crossing.",
+null
+],
+"957": [
+"The stop sign is on the left side only, so it applies only to drivers turning left.",
+"Stop sign on the left only = for left turns."
+],
+"960": [
+"According to the signs, the road to the right is a freeway.",
+null
+],
+"961": [
+"According to the signs, the road to the left is an inter-urban road.",
+null
+],
+"964": [
+"Yes. This yellow sign is legal for all purposes.",
+null
+],
+"965": [
+"The blue sign with an arrow up means straight ahead only.",
+null
+],
+"966": [
+"The yellow arrow on the road means only public transport may go straight.",
+"Yellow = public transport."
+],
+"976": [
+"The sign gives you right-of-way (white arrow), so the oncoming vehicle in the distance must give way.",
+"Red arrow = the side that gives way."
+],
+"1007": [
+"These signs above the lanes show directions before an interchange on an inter-urban road or a freeway.",
+null
+],
+"1036": [
+"This sign marks the end of an urban area.",
+null
+],
+"1053": [
+"Sign 405 (car and motorcycle in a red ring) bans both, so neither may enter.",
+null
+],
+"1073": [
+"This sign shows the number of a main road.",
+null
+],
+"1204": [
+"Sign 612, the blue number plate, shows the kilometre of the road.",
+null
+],
+"1267": [
+"No. Sidewalk parking under this sign is for vehicles up to 2,200 kg, so a 2,700 kg minibus may not park there.",
+null
+],
+"1278": [
+"Sign 138, a tunnel in a warning triangle, warns of a tunnel ahead.",
+null
+],
+"1348": [
+"Sign 216 marks a freeway.",
+null
+],
+"1387": [
+"Sign 404, the red and white bar, is the barrier before a level crossing.",
+null
+],
+"1390": [
+"Sign 505 is a public transport (bus) stop; sign 506 is a tram stop.",
+null
+],
+"1403": [
+"Private vehicles may park at a bus stop on Sabbaths and holidays only, as the sign there says.",
+null
+],
+"1467": [
+"Sign 209 shows straight ahead or turn right only, so a left U-turn is not allowed.",
+null
+],
+"1477": [
+"Sign 227, a white bicycle on a blue circle, allows bicycles.",
+"Blue circle = allowed. Red ring = banned."
+],
+"1507": [
+"Sign 226, pedestrians on a blue circle, allows pedestrians.",
+"Blue circle = allowed. Red ring = banned."
+],
+"1535": [
+"Sign 216 marks a freeway, where pedestrians may not enter.",
+null
+],
+"1556": [
+"Sign 146 warns of wild animals nearby. Sign 411 bans animals, harnessed or not.",
+"Triangle warns. Red ring bans."
+],
+"1561": [
+"The continuous line is on your side, so you may not cross. The other direction has the broken line, so it may cross when clear.",
+"The line on YOUR side decides."
+],
+"1569": [
+"Sign 146 warns of wild animals ahead.",
+null
+],
+"1570": [
+"Sign 135 warns of a pedestrian crossing ahead; after it comes 306, which marks the crossing itself.",
+null
+],
+"1572": [
+"Marking 804, a bicycle with an arrow painted on the road, is a lane for cyclists only, in the arrow's direction.",
+null
+],
+"1750": [
+"A steady yellow light means red is coming: get ready to stop, or clear the intersection.",
+null
+],
+"1760": [
+"Sign 615 (blue with arrows down to the lanes) directs traffic to an interchange leading to a freeway.",
+null
+],
+"1761": [
+"With a stop sign on the right of a two-lane one-way road, stop in either lane.",
+null
+],
+"1763": [
+"Yes. A portable sign held by a road safety guard is a legal road sign.",
+null
+],
+"1769": [
+"A pedestrian crossing is marked by sign 306 and by marking 811 (the stripes).",
+null
+],
+"1772": [
+"Legal road markings always count as road signs.",
+null
+],
+"1776": [
+"Driving on a separation area is not allowed, unless a sign says otherwise.",
+null
+],
+"1787": [
+"A flashing green light will turn yellow in 3 seconds.",
+"Green blinks 3 times."
+],
+"1801": [
+"The charging point sign shows a car with a charging cable (code ס-130).",
+null
+],
+"1802": [
+"The battery-change station sign shows a car with a battery (code ס-131).",
+null
+],
+"1803": [
+"Sign 151, an overturned car in a warning triangle, warns of an accident ahead.",
 null
 ]
 }
