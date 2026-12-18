@@ -33,3 +33,12 @@ h1{font-size:22px;margin:8px 0 16px}
 label{display:block;font-weight:600;margin-bottom:10px}
 input{display:block;width:100%;margin-top:6px;padding:12px;font-size:16px;border:2px solid #d3dae3;border-radius:10px}
 .note{margin:6px 0;font-size:14px;font-weight:600;color:#8a4b00}
+.timer{font-weight:700;color:#1b1f23}.timer.low{color:#c62828}
+.dots{display:grid;grid-template-columns:repeat(10,1fr);gap:4px;margin-bottom:12px}
+.dot{padding:6px 0;border:1px solid #c9d1db;border-radius:6px;background:#fff;font-size:12px;cursor:pointer}
+.dot.done{background:#dbe7fb;border-color:#9bbcf0}.dot.cur{outline:2px solid #0b5ed7;font-weight:700}
+.nav2{display:flex;gap:8px}.nav2 .btn{flex:1}
+.result{text-align:center}.result p{margin:0;font-weight:600}
+.result.pass{border-top:6px solid #1a8f3c}.result.fail{border-top:6px solid #c62828}
+.hist{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid #eef1f4;font-size:14px}
+.pass{color:#1a8f3c}.fail{color:#c62828}

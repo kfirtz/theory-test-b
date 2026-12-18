@@ -1,4 +1,4 @@
-// Steps 3-4: Learn by topic, two feedback modes, profiles (no password) and My mistakes.
+// Steps 3-5: Learn by topic, two feedback modes, profiles (no password), My mistakes and Exam.
 // Questions are shown exactly as in the data.
 const QS = window.QUESTIONS, EXPL = window.EXPLAIN || {};
 const TOPICS = [
@@ -7,7 +7,7 @@ const TOPICS = [
 const LETTERS = 'ABCD';
 const app = document.getElementById('app');
 const esc = s => String(s).replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
-const topicName = key => key === 'mistakes' ? 'My mistakes' : TOPICS.find(t => t[0] === key)[1];
+const topicName = key => key === 'mistakes' ? 'My mistakes' : key === 'exam' ? 'Exam' : TOPICS.find(t => t[0] === key)[1];
 const countOf = key => QS.filter(q => q.topic === key).length;
 
 function shuffle(a) { // order of QUESTIONS only; answer options keep their official order
@@ -58,7 +58,8 @@ function home() {
     <div class="card profile"><span>Profile: <b>${esc(p.name)}</b></span><a href="#profiles">Switch</a></div>
     <a class="btn" href="#learn">Learn</a>
     <a class="btn ${n ? '' : 'sec'}" href="#mistakes">My mistakes <small>(${n})</small></a>
-    <a class="btn off">Exam (soon)</a><a class="btn off">Words (soon)</a>`;
+    <a class="btn" href="#exam">${loadData().exam ? 'Exam – continue' : 'Exam'}</a>
+    <a class="btn off">Words (soon)</a>`;
 }
 
 function profilesScreen(msg) {
@@ -190,11 +191,107 @@ function results() {
   window.scrollTo(0, 0);
 }
 
+// ---- Exam: 30 random class-B questions, 40 minutes, pass at 26. No feedback until the end. ----
+const EXAM = {count: 30, minutes: 40, pass: 26};
+let tick = null; // timer interval while an exam screen is open
+let examPos = 0; // index of the question on screen (not stored: on resume we go to the first unanswered)
+
+const examLeftMs = ex => ex.start + EXAM.minutes * 60000 - Date.now();
+const mmss = ms => { const t = Math.max(0, Math.ceil(ms / 1000)); return `${Math.floor(t / 60)}:${String(t % 60).padStart(2, '0')}`; };
+
+function examHome() {
+  const d = loadData(), ex = d.exam, hist = d.examHistory || [];
+  if (ex && examLeftMs(ex) <= 0) return examSubmit(true); // time ran out while away
+  app.innerHTML = `<h1>Exam</h1>
+    <div class="card">${EXAM.count} questions from all topics · ${EXAM.minutes} minutes · pass with ${EXAM.pass} correct.<br>
+      No feedback until you finish. You can go back and change answers.</div>
+    ${ex ? `<div class="card">An exam is in progress: ${Object.keys(ex.picks).length} / ${EXAM.count} answered, ${mmss(examLeftMs(ex))} left.</div>
+      <button class="btn" id="resume">Continue exam</button><button class="btn sec" id="quit">Discard this exam</button>`
+      : '<button class="btn" id="start">Start exam</button>'}
+    ${hist.length ? `<h1>Previous exams</h1><div class="card">${hist.slice(-10).reverse().map(h =>
+      `<div class="hist"><span>${new Date(h.at).toLocaleDateString()} ${new Date(h.at).toLocaleTimeString([], {hour: '2-digit', minute: '2-digit'})}</span>
+       <b>${h.score} / ${h.total}</b><span class="${h.passed ? 'pass' : 'fail'}">${h.passed ? 'Passed' : 'Failed'}</span></div>`).join('')}</div>` : ''}
+    <a class="btn sec" href="#home">Home</a>`;
+  const on = (id, f) => { const b = document.getElementById(id); if (b) b.onclick = f; };
+  on('start', () => {
+    const d2 = loadData();
+    d2.exam = {ids: shuffle(QS).slice(0, EXAM.count).map(q => q.id), picks: {}, start: Date.now()};
+    saveData(d2); examPos = 0; examQuestion();
+  });
+  on('resume', () => { const e = loadData().exam; examPos = Math.max(0, e.ids.findIndex((_, i) => e.picks[i] === undefined)); examQuestion(); });
+  on('quit', () => { if (!confirm('Discard this exam? It will not be saved in your history.')) return; const d2 = loadData(); delete d2.exam; saveData(d2); examHome(); });
+}
+
+function examQuestion() {
+  const ex = loadData().exam;
+  if (!ex) return examHome();
+  if (examLeftMs(ex) <= 0) return examSubmit(true);
+  const q = QS.find(x => x.id === ex.ids[examPos]), pick = ex.picks[examPos];
+  const answered = Object.keys(ex.picks).length;
+  app.innerHTML = `<div class="meta"><span>Exam · ${examPos + 1} / ${EXAM.count}</span><span class="timer" id="timer">⏱ ${mmss(examLeftMs(ex))}</span></div>
+    <div class="dots">${ex.ids.map((_, i) => `<button class="dot ${ex.picks[i] !== undefined ? 'done' : ''} ${i === examPos ? 'cur' : ''}" data-go="${i}" aria-label="Question ${i + 1}">${i + 1}</button>`).join('')}</div>
+    <div class="card">${q.image ? `<img class="qimg" src="${q.image}" alt="Question picture">` : ''}
+      <p class="qtext">${esc(q.text)}</p>${q.options.map((t, k) =>
+      `<button class="opt ${pick === k ? 'sel' : ''}" data-k="${k}"><b>${LETTERS[k]}.</b> ${esc(t)}</button>`).join('')}</div>
+    <div class="nav2"><button class="btn sec ${examPos ? '' : 'off'}" id="prev">‹ Back</button>
+      <button class="btn ${examPos + 1 < EXAM.count ? '' : 'off'}" id="next">Next ›</button></div>
+    <button class="btn ${answered === EXAM.count ? '' : 'sec'}" id="submit">Finish exam (${answered} / ${EXAM.count} answered)</button>`;
+  app.querySelectorAll('.opt').forEach(b => b.onclick = () => {
+    const d = loadData(); if (!d.exam) return examHome();
+    d.exam.picks[examPos] = +b.dataset.k; saveData(d); examQuestion();
+  });
+  const go = i => { examPos = i; examQuestion(); window.scrollTo(0, 0); };
+  app.querySelectorAll('[data-go]').forEach(b => b.onclick = () => go(+b.dataset.go));
+  document.getElementById('prev').onclick = () => { if (examPos) go(examPos - 1); };
+  document.getElementById('next').onclick = () => { if (examPos + 1 < EXAM.count) go(examPos + 1); };
+  document.getElementById('submit').onclick = () => {
+    const left = EXAM.count - Object.keys(loadData().exam.picks).length;
+    if (left && !confirm(`${left} question${left > 1 ? 's are' : ' is'} not answered and will count as wrong. Finish anyway?`)) return;
+    examSubmit();
+  };
+  clearInterval(tick);
+  tick = setInterval(() => {
+    const e = loadData().exam;
+    if (!e) return clearInterval(tick);
+    const ms = examLeftMs(e), el = document.getElementById('timer');
+    if (ms <= 0) { clearInterval(tick); examSubmit(true); return; }
+    if (el) { el.textContent = '⏱ ' + mmss(ms); el.classList.toggle('low', ms < 5 * 60000); }
+  }, 1000);
+}
+
+function examSubmit(timeUp) {
+  clearInterval(tick);
+  const d = loadData(), ex = d.exam;
+  if (!ex) return examHome();
+  delete d.exam; saveData(d); // save before record(), which reads and writes the same data
+  const rows = ex.ids.map((id, i) => [QS.find(q => q.id === id), ex.picks[i]]);
+  rows.forEach(([q, p]) => { if (p !== undefined) record(q, p); }); // wrong answers go to My mistakes
+  const score = rows.filter(([q, p]) => p === q.answer).length, passed = score >= EXAM.pass;
+  const used = Math.min(Date.now() - ex.start, EXAM.minutes * 60000);
+  const d2 = loadData();
+  d2.examHistory = (d2.examHistory || []).concat({at: Date.now(), score, total: EXAM.count, passed, secs: Math.round(used / 1000)}).slice(-50);
+  saveData(d2);
+  const missed = rows.filter(([q, p]) => p !== q.answer);
+  app.innerHTML = `<h1>Exam results</h1>
+    ${timeUp ? '<div class="card">⏱ Time is up. The exam was submitted automatically.</div>' : ''}
+    <div class="card result ${passed ? 'pass' : 'fail'}"><div class="score">${score} / ${EXAM.count}</div>
+      <p>${passed ? '✔ Passed' : '✘ Not passed'} · you need ${EXAM.pass} · time ${mmss(used)}</p></div>
+    <a class="btn" href="#exam">New exam</a><a class="btn sec" href="#home">Home</a>
+    ${missed.length ? `<h1>Review (${missed.length})</h1>` + missed.map(([q, p]) => `<div class="card">
+      ${q.image ? `<img class="qimg" src="${q.image}" alt="Question picture">` : ''}
+      <p class="qtext">#${q.id} ${esc(q.text)}</p>
+      ${p === undefined ? '<div class="fb no">Not answered</div>' : `<div class="fb no">Your answer: ${LETTERS[p]}. ${esc(q.options[p])}</div>`}
+      <div class="fb ok">Correct: ${LETTERS[q.answer]}. ${esc(q.options[q.answer])}</div>${explainBox(q)}</div>`).join('') : ''}`;
+  window.scrollTo(0, 0);
+}
+
 function route() {
+  clearInterval(tick);
   const [a, b] = (location.hash.slice(1) || 'home').split('/');
   if (!currentProfile()) return profilesScreen();
   if (a === 'profiles') profilesScreen();
   else if (a === 'mistakes') mistakesScreen();
+  else if (a === 'exam') examHome();
   else if (a === 'learn' && b && TOPICS.some(t => t[0] === b)) modePick(b);
   else if (a === 'learn') topics();
   else home();

@@ -32,7 +32,7 @@ Small static web app to study for the Israeli theory test, class B, **English on
 5. Exam.
 6. Words + deploy.
 
-## Current state (steps 1-4 done)
+## Current state (steps 1-5 done)
 - Data: `data/source/*.txt` (copied from the reference repo) -> `python3 tools/build_data.py`
   -> `data/questions.js` (1273 class-B questions, verbatim). Only normalisation: Cyrillic `В` license
   tag -> Latin B, image URL -> local `images/TQ_PIC_*.jpg` (419 files, downloaded from gov.il).
@@ -49,6 +49,11 @@ Small static web app to study for the Israeli theory test, class B, **English on
 - Storage keys: `tt.profiles` [{id,name}], `tt.current` id, `tt.p.<id>` {mistakes:{qid:streak}}.
   Wrong answer -> streak 0; correct answer on a listed question -> +1; at 3 it is removed.
   Instant mode saves on tap; end mode saves on Next / End session.
+- Exam (#exam): 30 random class-B questions (all topics), 40 min, pass >= 26, no feedback until the end,
+  Back/Next + numbered grid to jump. In-progress exam is stored in `tt.p.<id>`.exam {ids, picks, start}
+  so it survives reload; the clock is wall-clock (keeps running while away); time-up auto-submits.
+  On submit: answered questions go through the mistakes logic; unanswered count as wrong;
+  result added to `examHistory` (last 50).
 - Git: pushed to GitHub repo theory-test-b, branch main. Tests were ad-hoc Playwright scripts (not kept in the project).
 
 ## Project documentation (Google Drive)
