@@ -53,6 +53,10 @@ window.EXPLAIN = {
 "why": "An ATV has at least four wheels; the rider sits astride it and steers with handlebars.",
 "tip": "ATV = 4 wheels + handlebars."
 },
+"15": {
+"why": "A no-stopping sign on the right of a two-way road applies to its side: the right side of the roadway and the hard shoulder.",
+"tip": "The sign applies to its own side."
+},
 "16": {
 "why": "A one-way street is a roadway where vehicles may drive in one direction only."
 },
@@ -291,6 +295,10 @@ window.EXPLAIN = {
 "92": {
 "why": "A licence that expired more than one year ago is not renewed unless you pass the required tests.",
 "tip": "Over 1 year = tests again."
+},
+"93": {
+"why": "Before turning yellow, a working green light blinks three times.",
+"tip": "Green blinks 3 times."
 },
 "94": {
 "why": "An ATV may drive on dirt roads and on roadways inside a moshav or kibbutz."
@@ -581,12 +589,28 @@ window.EXPLAIN = {
 "why": "You must give right-of-way here, so slow down and stop if needed.",
 "tip": "Give right-of-way = slow down, stop if needed."
 },
+"180": {
+"why": "This sign means you are joining a road from the right side. Give right-of-way to the traffic on that road, which is to your left."
+},
+"181": {
+"why": "At a stop sign, stop completely, then give right-of-way to every vehicle entering or approaching from another road.",
+"tip": "Stop sign = stop AND give way."
+},
+"182": {
+"why": "Stop before the stop line and close to it."
+},
+"183": {
+"why": "Where there is no stop line, stop where you can see the traffic crossing your path."
+},
 "184": {
 "why": "The stop sign means you must come to a full stop and give way.",
 "tip": "Only the stop sign is an octagon (8 sides)."
 },
 "185": {
 "why": "The light is red, so stop before the junction and do not enter it."
+},
+"186": {
+"why": "A flashing yellow light means: slow down, and stop if needed, according to the traffic around you."
 },
 "187": {
 "why": "Cross the tracks only when the crossing is free, the barrier is up, and you can cross safely."
@@ -684,6 +708,9 @@ window.EXPLAIN = {
 "214": {
 "why": "Do not stop next to a pedestrian guardrail unless a sign allows it."
 },
+"215": {
+"why": "At this taxi sign, other vehicles may stop only to let passengers out."
+},
 "216": {
 "why": "Here stopping is forbidden, except for a vehicle with the tag shown on the sign."
 },
@@ -773,6 +800,10 @@ window.EXPLAIN = {
 },
 "244": {
 "why": "Angled parking is allowed only where there are markings for it."
+},
+"246": {
+"why": "With a flashing yellow light, slow down and follow the right-of-way rules and the signs at the intersection.",
+"tip": "Flashing yellow = the lights are not in charge; signs and rules are."
 },
 "247": {
 "why": "A security vehicle is an ambulance, police, fire or other security vehicle giving a red or blue light and a siren."
@@ -964,6 +995,10 @@ window.EXPLAIN = {
 "why": "What matters is the amount of alcohol in the blood compared to the legal limit, not whether you mixed drinks.",
 "tip": "Blood alcohol level decides, not the type of drink."
 },
+"310": {
+"why": "These signs have a special shape so drivers recognise them quickly, even when visibility is poor.",
+"tip": "Special shape = recognised even in bad visibility."
+},
 "311": {
 "why": "Alcohol makes the driver react more slowly.",
 "tip": "Alcohol = slower reactions."
@@ -1080,6 +1115,9 @@ window.EXPLAIN = {
 "why": "On a two-way road, pass a structure or post on its right, unless a sign shows otherwise.",
 "tip": "Two-way = pass on the right."
 },
+"363": {
+"why": "Both signs tell the driver to slow down and be more alert."
+},
 "364": {
 "why": "A new driver convicted of not obeying a red light or not giving right-of-way does not get a regular licence."
 },
@@ -1088,6 +1126,13 @@ window.EXPLAIN = {
 },
 "379": {
 "why": "With up to 20 points, the points are valid for two years from the offence."
+},
+"381": {
+"why": "The road ahead becomes two-way. Keep to the right."
+},
+"384": {
+"why": "Sign 135 warns of a pedestrian crossing ahead; sign 306 marks the crossing itself.",
+"tip": "Warning triangle = ahead. Blue square = here."
 },
 "385": {
 "why": "A number with a diagonal bar cancels the special speed section.",
@@ -1114,17 +1159,30 @@ window.EXPLAIN = {
 "399": {
 "why": "Sending a text message while driving is completely forbidden, and dangerous."
 },
+"401": {
+"why": "Information signs tell you about places and directions."
+},
 "407": {
 "why": "The road surface ahead is uneven (several bumps).",
 "tip": "Two humps = uneven road. One hump = speed bump."
+},
+"408": {
+"why": "The road surface is uneven. Fit your speed to the road; do not ignore it."
 },
 "409": {
 "why": "A bold bent arrow in a warning triangle shows a sharp bend in that direction.",
 "tip": "The arrow bends the way the road bends."
 },
+"410": {
+"why": "Slow down before the curve and accelerate gradually as you come out of it.",
+"tip": "Slow in, faster out."
+},
 "411": {
 "why": "The drawn road bends one way and then the other.",
 "tip": "Read the drawing from the bottom up, like driving along it."
+},
+"412": {
+"why": "Slow down, fit your speed to the road, and keep to the right."
 },
 "413": {
 "why": "A zigzag road line means a winding road ahead.",
@@ -1134,9 +1192,15 @@ window.EXPLAIN = {
 "why": "The road gets narrower ahead.",
 "tip": "The lines of the road squeeze together."
 },
+"415": {
+"why": "The road narrows. Slow down, keep right, and watch for oncoming traffic."
+},
 "416": {
 "why": "A worker digging means road works ahead.",
 "tip": "Digging man = road works."
+},
+"417": {
+"why": "Road works: slow down and obey the workers and all the signs there."
 },
 "418": {
 "why": "A number with arrows pointing up and down is a height limit: vehicles taller than that may not enter.",
@@ -1150,37 +1214,84 @@ window.EXPLAIN = {
 "why": "An X in a triangle is a crossroad ahead.",
 "tip": "The X is the two roads crossing."
 },
+"421": {
+"why": "This sign only warns of a crossroad. Slow down and follow the right-of-way rules and the signs at the intersection.",
+"tip": "Warning signs warn; they do not give right-of-way."
+},
+"422": {
+"why": "No. This warning sign does not set who goes first. Follow the right-of-way rules or the signs at the intersection."
+},
 "423": {
 "why": "The side stub is on the right, so a road joins from the right (T-junction to the right).",
 "tip": "The picture shows the junction as you will meet it."
+},
+"424": {
+"why": "This sign warns of a junction. Give right-of-way according to the rules and the signs at the junction."
+},
+"425": {
+"why": "No. Right-of-way is decided by the law's rules or by the signs at the junction, not by this warning sign."
 },
 "426": {
 "why": "A T shape in a triangle means a T-junction ahead.",
 "tip": "The road you are on ends at the top of the T."
 },
+"427": {
+"why": "A warning sign is placed a reasonable distance before the place it warns about.",
+"tip": "Warning signs come before the danger."
+},
 "428": {
 "why": "The side roads come one after the other: first to the right, then to the left.",
 "tip": "Follow the picture from the bottom up."
+},
+"429": {
+"why": "No. This warning sign does not set right-of-way. Follow the rules and the signs at the intersection."
 },
 "430": {
 "why": "Circular arrows in a warning triangle mean a roundabout ahead.",
 "tip": "Arrows going round in a circle = roundabout."
 },
+"431": {
+"why": "The sign warns of a roundabout ahead. Slow down before it."
+},
 "432": {
 "why": "A traffic light in a warning triangle warns of a traffic light ahead.",
 "tip": "It looks like the real traffic light."
+},
+"433": {
+"why": "The sign warns of traffic lights ahead. Continue carefully and obey the light."
 },
 "434": {
 "why": "A side road merges from the right, and you have right-of-way over it.",
 "tip": "Red triangle warns; the thick road is yours."
 },
+"435": {
+"why": "Vehicles merge from your left. Continue, and pay attention to them."
+},
+"436": {
+"why": "You are joining a road from its left side. Give right-of-way and do not turn left."
+},
+"437": {
+"why": "Give right-of-way and carefully join the traffic on the road to your left."
+},
+"438": {
+"why": "Yes. This sign tells you to give right-of-way to the traffic on the road ahead."
+},
 "439": {
 "why": "A lit sign with queuing cars warns of traffic congestion ahead.",
 "tip": "Cars bunched up = traffic jam."
 },
+"440": {
+"why": "The sign warns of traffic congestion. Be ready to slow down and fit your driving to the traffic and the road."
+},
 "441": {
 "why": "A train in a warning triangle warns of a railway crossing ahead.",
 "tip": "Train = railway."
+},
+"442": {
+"why": "Railway crossing ahead. Slow down and be ready to stop before the tracks."
+},
+"443": {
+"why": "Give right-of-way to the traffic crossing on the road ahead."
 },
 "444": {
 "why": "A reasonable speed fits the traffic conditions and does not exceed the speed limit on that road.",

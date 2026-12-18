@@ -1,0 +1,138 @@
+{
+"15": [
+"A no-stopping sign on the right of a two-way road applies to its side: the right side of the roadway and the hard shoulder.",
+"The sign applies to its own side."
+],
+"93": [
+"Before turning yellow, a working green light blinks three times.",
+"Green blinks 3 times."
+],
+"180": [
+"This sign means you are joining a road from the right side. Give right-of-way to the traffic on that road, which is to your left.",
+null
+],
+"181": [
+"At a stop sign, stop completely, then give right-of-way to every vehicle entering or approaching from another road.",
+"Stop sign = stop AND give way."
+],
+"182": [
+"Stop before the stop line and close to it.",
+null
+],
+"183": [
+"Where there is no stop line, stop where you can see the traffic crossing your path.",
+null
+],
+"186": [
+"A flashing yellow light means: slow down, and stop if needed, according to the traffic around you.",
+null
+],
+"215": [
+"At this taxi sign, other vehicles may stop only to let passengers out.",
+null
+],
+"246": [
+"With a flashing yellow light, slow down and follow the right-of-way rules and the signs at the intersection.",
+"Flashing yellow = the lights are not in charge; signs and rules are."
+],
+"310": [
+"These signs have a special shape so drivers recognise them quickly, even when visibility is poor.",
+"Special shape = recognised even in bad visibility."
+],
+"363": [
+"Both signs tell the driver to slow down and be more alert.",
+null
+],
+"381": [
+"The road ahead becomes two-way. Keep to the right.",
+null
+],
+"384": [
+"Sign 135 warns of a pedestrian crossing ahead; sign 306 marks the crossing itself.",
+"Warning triangle = ahead. Blue square = here."
+],
+"401": [
+"Information signs tell you about places and directions.",
+null
+],
+"408": [
+"The road surface is uneven. Fit your speed to the road; do not ignore it.",
+null
+],
+"410": [
+"Slow down before the curve and accelerate gradually as you come out of it.",
+"Slow in, faster out."
+],
+"412": [
+"Slow down, fit your speed to the road, and keep to the right.",
+null
+],
+"415": [
+"The road narrows. Slow down, keep right, and watch for oncoming traffic.",
+null
+],
+"417": [
+"Road works: slow down and obey the workers and all the signs there.",
+null
+],
+"421": [
+"This sign only warns of a crossroad. Slow down and follow the right-of-way rules and the signs at the intersection.",
+"Warning signs warn; they do not give right-of-way."
+],
+"422": [
+"No. This warning sign does not set who goes first. Follow the right-of-way rules or the signs at the intersection.",
+null
+],
+"424": [
+"This sign warns of a junction. Give right-of-way according to the rules and the signs at the junction.",
+null
+],
+"425": [
+"No. Right-of-way is decided by the law's rules or by the signs at the junction, not by this warning sign.",
+null
+],
+"427": [
+"A warning sign is placed a reasonable distance before the place it warns about.",
+"Warning signs come before the danger."
+],
+"429": [
+"No. This warning sign does not set right-of-way. Follow the rules and the signs at the intersection.",
+null
+],
+"431": [
+"The sign warns of a roundabout ahead. Slow down before it.",
+null
+],
+"433": [
+"The sign warns of traffic lights ahead. Continue carefully and obey the light.",
+null
+],
+"435": [
+"Vehicles merge from your left. Continue, and pay attention to them.",
+null
+],
+"436": [
+"You are joining a road from its left side. Give right-of-way and do not turn left.",
+null
+],
+"437": [
+"Give right-of-way and carefully join the traffic on the road to your left.",
+null
+],
+"438": [
+"Yes. This sign tells you to give right-of-way to the traffic on the road ahead.",
+null
+],
+"440": [
+"The sign warns of traffic congestion. Be ready to slow down and fit your driving to the traffic and the road.",
+null
+],
+"442": [
+"Railway crossing ahead. Slow down and be ready to stop before the tracks.",
+null
+],
+"443": [
+"Give right-of-way to the traffic crossing on the road ahead.",
+null
+]
+}
