@@ -1,16 +1,460 @@
 // AI-written study aids (NOT official). Official questions/answers are never edited.
 window.EXPLAIN = {
+"1": {
+"why": "Traffic laws apply to everyone who uses the road, not only to drivers.",
+"tip": "Every road user."
+},
+"2": {
+"why": "To drive a motor vehicle you need a valid licence for that class of vehicle.",
+"tip": "Licence for the same class."
+},
+"3": {
+"why": "A vehicle owner must not let anyone drive it without a valid licence for that type of vehicle."
+},
+"4": {
+"why": "Besides an instructor, an escort must have held a licence for the same class for at least 5 years and be at least 24, or for at least 3 years and be at least 30.",
+"tip": "5 years + 24, or 3 years + 30."
+},
+"5": {
+"why": "A policeman may detain a driver without a warrant if the driver does not give a name and address or does not show the licence."
+},
+"6": {
+"why": "30 days: when the driver endangers a person on a pedestrian crossing.",
+"tip": "30 days = endangering someone on a crossing."
+},
+"7": {
+"why": "60 days: when a driver in an accident is reasonably suspected of causing injury or damage.",
+"tip": "60 days = suspected of injury or damage."
+},
+"8": {
+"why": "90 days: when a driver in an accident is reasonably suspected of causing a death.",
+"tip": "90 days = suspected of causing a death."
+},
+"9": {
+"why": "Driving while disqualified can bring up to 3 years in jail, plus other penalties.",
+"tip": "Up to 3 years in jail."
+},
+"10": {
+"why": "Legally, a \"road\" is any place the public may pass through: street, alley, square, bridge and so on.",
+"tip": "Road = any public passage."
+},
+"11": {
+"why": "\"Lighting up time\" is night time, or any time when weather makes visibility poor.",
+"tip": "Night OR poor visibility."
+},
+"12": {
+"why": "Parking is leaving the vehicle standing without a break, not just to let people or goods on or off right away.",
+"tip": "Parking = not just a quick drop-off."
+},
+"13": {
+"why": "A utility tractor has at least four wheels, weighs up to 1,500 kg, and is steered with a wheel."
+},
+"14": {
+"why": "An ATV has at least four wheels; the rider sits astride it and steers with handlebars.",
+"tip": "ATV = 4 wheels + handlebars."
+},
+"16": {
+"why": "A one-way street is a roadway where vehicles may drive in one direction only."
+},
+"17": {
+"why": "Night time starts 15 minutes after sunset and ends 15 minutes before sunrise.",
+"tip": "15 minutes on each side."
+},
+"18": {
+"why": "The pavement (sidewalk) is for pedestrians only."
+},
+"19": {
+"why": "An interchange is where roads meet at different levels and you can pass from one to the other.",
+"tip": "Interchange = different levels."
+},
+"21": {
+"why": "The edge of an intersection is the imaginary line between the pavements or kerbs of the roads that meet there."
+},
+"22": {
+"why": "If a back seat passenger does not wear a seat belt, both the driver and the passenger are responsible.",
+"tip": "Both are responsible."
+},
+"23": {
+"why": "A pedestrian crossing is a marked part of the road where pedestrians cross."
+},
+"24": {
+"why": "A level crossing is where a road and a railway meet or cross at the same level.",
+"tip": "Level crossing = same level."
+},
+"27": {
+"why": "Giving right-of-way means letting others continue without making them slow down or stop.",
+"tip": "Nobody has to brake because of you."
+},
+"28": {
+"why": "You may pass two vehicles at once when overtaking is not prohibited and you can finish safely."
+},
+"30": {
+"why": "A road user is anyone using the road for any purpose: driving, riding, walking, standing and so on."
+},
+"31": {
+"why": "Dipping the lights means switching from high beam to low beam.",
+"tip": "Dip = down to low beam."
+},
+"32": {
+"why": "A junction is where two or more roads meet."
+},
+"33": {
+"why": "A stop line is a line across all or half of the road that marks where vehicles stop."
+},
+"34": {
+"why": "A play street is for children's games, pedestrians and vehicles together, and has a \"play street\" sign at the entrance."
+},
+"36": {
+"why": "A slow-moving vehicle is one limited by law to 40 k.p.h or less.",
+"tip": "Slow-moving = 40 or less."
+},
+"37": {
+"why": "An emergency vehicle (ambulance, police, IDF, fire-fighting and others approved) counts as one only while using its siren and flashing lights.",
+"tip": "Emergency vehicle = with siren and lights on."
+},
+"38": {
+"why": "You may not carry passengers for payment in a private car."
+},
+"39": {
+"why": "A private car made more than 19 years ago is an \"obsolete vehicle\".",
+"tip": "Obsolete = over 19 years."
+},
+"40": {
+"why": "A private car is a private motor vehicle for up to eight passengers besides the driver.",
+"tip": "Up to 8 passengers + driver."
+},
+"41": {
+"why": "A vehicle taken off the road may not be on the road without permission from the Licensing Authority."
+},
+"42": {
+"why": "A path is a lane, or part of one, that is not a road and is meant for specific users."
+},
 "43": {
 "why": "Another person may guide you while you reverse. It is allowed, not required.",
 "tip": "Permitted, not obligatory."
+},
+"44": {
+"why": "Before getting out of the car, make sure you will not disturb any road user."
+},
+"45": {
+"why": "A built dividing area is a raised structure that divides the road along its length."
+},
+"46": {
+"why": "A safety seat meets set standards, is fixed to the car with a seat belt, and holds the child with its own belts.",
+"tip": "Safety seat = its own belts."
+},
+"47": {
+"why": "A booster seat is for small children who are held by the car's own seat belt.",
+"tip": "Booster = the car's seat belt holds the child."
+},
+"48": {
+"why": "A motor vehicle is any vehicle moved by an engine or any mechanical power."
+},
+"49": {
+"why": "While driving, carry a valid driving licence, the vehicle licence, the compulsory insurance certificate, and any other required certificate."
+},
+"50": {
+"why": "Photocopies are allowed only for a vehicle owned by a corporation, with copies signed and stamped by its safety officer."
+},
+"51": {
+"why": "Yes. You must show the originals at a time and place the policeman decides."
+},
+"52": {
+"why": "The point system gives demerit points to drivers convicted of breaking the traffic regulations."
+},
+"53": {
+"why": "Keep the documents in the car, clean and readable."
+},
+"54": {
+"why": "The \"new driver\" sign goes at the bottom of the rear window, where drivers behind can see it."
+},
+"55": {
+"why": "The \"new driver\" sign stays for two years, or as long as you are a new driver."
+},
+"56": {
+"why": "Only the Licensing Authority may change details in vehicle or driver documents."
+},
+"57": {
+"why": "A driver must report conditions such as heart disease, or problems with the nerves, bones, eyesight or hearing."
+},
+"58": {
+"why": "Every road user must obey traffic signs."
+},
+"59": {
+"why": "A traffic light comes before any traffic sign, except when it is flashing yellow.",
+"tip": "Light beats sign, unless flashing yellow."
+},
+"60": {
+"why": "Always obey a uniformed policeman, while taking extra care."
+},
+"61": {
+"why": "Obey a policeman who has identified himself with a certificate, even against a road sign."
+},
+"62": {
+"why": "Obey a uniformed municipal inspector when the directions are about traffic control."
+},
+"63": {
+"why": "Obey a uniformed Public Works employee wherever road works or maintenance are going on."
+},
+"64": {
+"why": "Obey a uniformed military policeman just like a civil policeman."
+},
+"65": {
+"why": "Obey a policeman's directions even when they contradict the traffic signs, with full caution.",
+"tip": "A person directing traffic beats the sign."
+},
+"66": {
+"why": "Obey a military policeman's directions even when they contradict the traffic signs, with full caution."
+},
+"67": {
+"why": "Obey an authorized municipal inspector even against the traffic signs, with full caution."
+},
+"68": {
+"why": "A temporary sign put up by order of a police officer is a legal traffic sign."
+},
+"69": {
+"why": "Traffic lights come before a right-of-way sign, except when the light is flashing yellow.",
+"tip": "Light beats sign, unless flashing yellow."
+},
+"70": {
+"why": "A licence for a vehicle group lets you drive any vehicle in it, if you can operate and use it well."
+},
+"71": {
+"why": "Nobody may drive when their physical or mental state could endanger other road users."
+},
+"72": {
+"why": "No. Do not drive after taking medicine that affects your fitness to drive."
+},
+"73": {
+"why": "You may not drive an unroadworthy vehicle that cannot be fully controlled."
+},
+"74": {
+"why": "No, you may not drive with a restricted front view, unless the restriction is tiny."
+},
+"75": {
+"why": "Both hands stay on the wheel, except to change gear, use the indicator, or keep the vehicle working properly."
+},
+"76": {
+"why": "A phone may be used while driving only through a hands-free device installed in the car, without holding it.",
+"tip": "Phone = hands-free only."
+},
+"77": {
+"why": "You must wear glasses or lenses when your licence says so.",
+"tip": "The licence decides."
+},
+"78": {
+"why": "In a play street, let pedestrians and children carry on without endangering them.",
+"tip": "Play street = they come first."
+},
+"79": {
+"why": "Where there is a roadway, a car drives only on the roadway."
+},
+"80": {
+"why": "A cyclist may use a public transport lane when it is on the right side of the roadway."
+},
+"81": {
+"why": "On every type of road you must keep to the far right.",
+"tip": "Keep right, on every road."
+},
+"82": {
+"why": "Number 3 marks the paved part for one direction of driving: a roadway.",
+"tip": "Road (2) = everything. Roadway (3) = the driving surface. Lane (6) = one line of cars."
+},
+"83": {
+"why": "Parking on a central divider is prohibited unless a sign allows it."
+},
+"84": {
+"why": "Drive to the right of the central divider unless markings show otherwise."
+},
+"85": {
+"why": "With a continuous white line, drive only on its right side.",
+"tip": "Continuous line = stay right of it."
+},
+"86": {
+"why": "Driving against traffic in a one-way street is prohibited, except for a security vehicle on duty or by a policeman's direction."
+},
+"87": {
+"why": "You may drive on the sidewalk only to cross it into or out of a yard or building.",
+"tip": "Sidewalk: only to cross it."
+},
+"89": {
+"why": "On a two-way road, pass a structure, post or closed area on its right side, unless marked otherwise.",
+"tip": "Two-way = pass on the right."
+},
+"90": {
+"why": "On a one-way road you may pass an obstacle on either side, unless marked otherwise.",
+"tip": "One-way = either side."
+},
+"91": {
+"why": "A B licence allows driving a licensed invalid carriage of up to 4,000 kg."
+},
+"92": {
+"why": "A licence that expired more than one year ago is not renewed unless you pass the required tests.",
+"tip": "Over 1 year = tests again."
+},
+"94": {
+"why": "An ATV may drive on dirt roads and on roadways inside a moshav or kibbutz."
+},
+"95": {
+"why": "A non-use notice is given by a policeman, car assessor or driving examiner because of a fault or accident damage."
+},
+"96": {
+"why": "A passenger on an ATV is allowed only with a Licensing Authority permit written in the vehicle documents."
+},
+"97": {
+"why": "On an ATV the driver and every passenger must wear a helmet."
+},
+"98": {
+"why": "The driver of a utility vehicle may carry a passenger only with a Licensing Authority permit."
+},
+"99": {
+"why": "A utility vehicle may drive at most 40 km/h."
+},
+"100": {
+"why": "In a utility vehicle, the driver and all passengers must wear seat belts on every road."
+},
+"101": {
+"why": "Number 6 marks the width of one line of vehicles: a lane.",
+"tip": "Road (2) = everything. Roadway (3) = the driving surface. Lane (6) = one line of cars."
+},
+"102": {
+"why": "Number 4 marks the strip between the two directions of traffic: the centre reservation (divider)."
+},
+"103": {
+"why": "Number 7 marks the strip at the outer edge, beyond the driving lanes: the hard shoulder."
+},
+"104": {
+"why": "Only security vehicles may drive against traffic on a one-way road."
+},
+"105": {
+"why": "You may move out of your lane only if it causes no risk or disturbance to other road users.",
+"tip": "Signal and mirrors are not enough: it must be safe."
+},
+"106": {
+"why": "A vehicle may leave its line only if it causes no risk or disturbance to anyone."
+},
+"107": {
+"why": "Turn right from the right lane into the right lane of the new road, at a reasonable speed, without disturbance or danger.",
+"tip": "Right lane to right lane."
+},
+"108": {
+"why": "A right turn goes from the right lane (7) into the right lane of the new road (6).",
+"tip": "Right turn: right lane to right lane."
+},
+"109": {
+"why": "Before turning right, check that no vehicle is driving on your right."
+},
+"110": {
+"why": "Road C is one-way (arrows). A left turn into a one-way road goes from the left lane (2) to the left lane of the new road (3).",
+"tip": "Left into one-way: left lane to left lane."
+},
+"111": {
+"why": "Road C is two-way. A left turn goes from the left lane (2) into the lane on the right side of the new road's centre line (4).",
+"tip": "Left into two-way: end up right of the centre line."
+},
+"112": {
+"why": "Road C is two-way. Turn left from the left lane (2) into the lane closest to the centre line on your side (5).",
+"tip": "Left into two-way: the lane nearest the centre."
+},
+"113": {
+"why": "Road C is two-way. Turn left from the left lane (2) into the lane on the right side of its centre line (4)."
+},
+"114": {
+"why": "Your lane is 1. Turning left into a two-way road, you enter the lane nearest the centre on your side (3)."
+},
+"115": {
+"why": "Your lane is 1. Turning left into the two-way road B, you enter the lane on your side of its centre line (4)."
+},
+"116": {
+"why": "A right turn from C goes from your lane (5) into the right-hand lane of road A (4).",
+"tip": "Right turn: right lane to right lane."
+},
+"117": {
+"why": "A U-turn is allowed when it disturbs no traffic, puts nobody at risk, and no sign prohibits it."
+},
+"118": {
+"why": "A U-turn is prohibited where drivers from other directions cannot see it."
+},
+"119": {
+"why": "A U-turn to the left is made from the left lane, or another lane if no marking or sign prohibits it."
+},
+"120": {
+"why": "Reversing is allowed when needed and when it causes no risk or disturbance to other road users."
+},
+"121": {
+"why": "On a narrow flat road, both drivers slow down and move to the edge of the road to avoid a collision."
+},
+"122": {
+"why": "On a narrow steep road, the vehicle going down stops if needed and lets the vehicle going up pass.",
+"tip": "Downhill gives way to uphill."
+},
+"123": {
+"why": "Overtake only on the left side of the other vehicle.",
+"tip": "Overtake on the left."
+},
+"124": {
+"why": "You may pass on the right of a vehicle that signals and positions itself to turn left."
+},
+"125": {
+"why": "When you drive in a bus lane, you may pass vehicles on their right."
+},
+"126": {
+"why": "A vehicle in a left-turn-only lane may be passed on its right."
+},
+"127": {
+"why": "Demerit points are added on top of any punishment the court gives."
+},
+"128": {
+"why": "When you are in a right-turn-only lane, you may pass vehicles on their right."
+},
+"129": {
+"why": "Overtake when the road is clear and you can do it safely without endangering anyone."
+},
+"130": {
+"why": "Do not overtake, or try to, when visibility is poor or your view is blocked or limited."
+},
+"131": {
+"why": "Overtaking, or even trying to overtake, within 100 meters before a railway crossing is completely forbidden.",
+"tip": "100 m before a railway crossing = no overtaking."
+},
+"132": {
+"why": "Before a pedestrian crossing, do not overtake and do not try to overtake."
+},
+"133": {
+"why": "Inside an intersection with one lane each way, overtaking is prohibited, except for overtaking a two-wheeler."
+},
+"134": {
+"why": "Do not overtake a vehicle that stopped before an intersection, a pedestrian crossing or a railway crossing. It may have stopped for someone you cannot see.",
+"tip": "A stopped car may hide a pedestrian."
+},
+"135": {
+"why": "The driver being overtaken moves as far as possible to the edge of the road and does not change speed.",
+"tip": "Being overtaken: keep right, keep speed."
+},
+"137": {
+"why": "Keep a gap that always lets you stop and avoid a collision."
+},
+"138": {
+"why": "The legal minimum gap is the distance you travel in one second. (The recommended gap is two seconds.)",
+"tip": "Law: 1 second minimum. Recommended: 2."
+},
+"139": {
+"why": "A reasonable speed considers all the road conditions and signs and lets you control the vehicle."
 },
 "140": {
 "why": "Slow down whenever your vehicle, a passer-by or property is at risk.",
 "tip": "Any risk = slow down."
 },
+"141": {
+"why": "The law requires slowing down when the road is blocked, visibility is poor, or there are sharp bends."
+},
 "142": {
 "why": "The picture shows a give-way sign and a pedestrian crossing ahead, so slow down.",
 "tip": "Give-way sign + crossing = slow down."
+},
+"143": {
+"why": "Slow down when you meet or pass an animal.",
+"tip": "Animal on the road = slow down."
 },
 "144": {
 "why": "People are walking at the edge of the road ahead, so slow down.",
@@ -20,9 +464,118 @@ window.EXPLAIN = {
 "why": "An emergency stop is only for preventing an accident that cannot be prevented any other way, because a sudden stop is itself dangerous for the traffic behind you.",
 "tip": "Emergency stop = the only way to prevent an accident."
 },
+"146": {
+"why": "An emergency brake is also allowed to test the brakes, if it disturbs and endangers nobody."
+},
+"147": {
+"why": "A freeway is for motor vehicles that are allowed and able to drive at the speed shown on the sign."
+},
+"148": {
+"why": "An all-terrain vehicle may drive at most 40 k.p.h on any road.",
+"tip": "ATV = 40."
+},
+"149": {
+"why": "The vehicle licence test is done every year, or in another period set by law."
+},
+"150": {
+"why": "On a freeway, unless a sign says otherwise, a private car may drive up to 110 k.p.h.",
+"tip": "Freeway = 110."
+},
+"151": {
+"why": "On an inter-urban road with a central divider, unless a sign says otherwise, the limit is 90 k.p.h.",
+"tip": "Inter-urban with divider = 90."
+},
+"152": {
+"why": "Unless signs say otherwise: urban area up to 50 k.p.h, inter-urban road up to 80 k.p.h.",
+"tip": "Urban 50, inter-urban 80, with divider 90, freeway 110."
+},
 "153": {
 "why": "A red ring with a number is a maximum speed limit.",
 "tip": "Red ring + number = do not go faster than this."
+},
+"154": {
+"why": "The speed limit in a play street is 30 k.p.h.",
+"tip": "Play street = 30."
+},
+"155": {
+"why": "Approaching a railway crossing, slow down to a speed that lets you stop before it if needed."
+},
+"156": {
+"why": "Even with a barrier and a traffic light, always slow down before a railway crossing."
+},
+"157": {
+"why": "Stop before the stop line; with no stop line, before the barrier; with no barrier, at least four meters before the nearest rail.",
+"tip": "Stop line, else barrier, else 4 m."
+},
+"158": {
+"why": "If a train is seen, heard or signals, stop before the crossing until it passes."
+},
+"159": {
+"why": "At a stop sign before a railway crossing, stop, turn off the radio or other sound, and open your window to hear.",
+"tip": "Stop, silence, window open."
+},
+"160": {
+"why": "You may not cross while the barrier is moving in any direction, or while it is down.",
+"tip": "Barrier moving = do not cross."
+},
+"161": {
+"why": "You must stop before a railway crossing when a train is seen, heard, or sounds a warning."
+},
+"162": {
+"why": "If a warning signal starts before you reach the crossing, stop and do not continue."
+},
+"163": {
+"why": "Signal when you start driving, turn, or move out of your lane."
+},
+"164": {
+"why": "Signal before any move out of your lane, and keep signalling until the move is complete."
+},
+"165": {
+"why": "Signal at a time and place where other road users can notice it."
+},
+"166": {
+"why": "The brake lights are the signal that you are braking."
+},
+"167": {
+"why": "If the electric signals do not work, you must signal by hand."
+},
+"168": {
+"why": "When the indicators do not work, signal with your left hand, as the law says."
+},
+"169": {
+"why": "Let the driver in front do what he signalled: slow down and stop if needed."
+},
+"170": {
+"why": "A horn signal should not be longer than necessary.",
+"tip": "Horn: short."
+},
+"171": {
+"why": "In an urban road, use the horn only to avoid a danger that cannot be avoided any other way."
+},
+"172": {
+"why": "Number 2 spans the whole width, from edge to edge: that is the road.",
+"tip": "Road (2) = everything. Roadway (3) = the driving surface. Lane (6) = one line of cars."
+},
+"173": {
+"why": "When crossing the sidewalk from a driveway, slow down and stop if needed to let pedestrians cross safely."
+},
+"174": {
+"why": "When entering a road from a driveway, give way to the vehicles approaching on that road.",
+"tip": "Driveway = you give way."
+},
+"175": {
+"why": "When turning left at an intersection with no sign, give way to vehicles coming from the front and from the right.",
+"tip": "Left turn: front and right."
+},
+"176": {
+"why": "Street A has \"one-way\" arrow signs, so it is the one-way road."
+},
+"177": {
+"why": "When leaving a yard, petrol station or driveway, slow down and stop if needed to let pedestrians cross safely."
+},
+"178": {
+"why": "When leaving a premises, give way to every vehicle on the road you enter and to pedestrians on the sidewalk.",
+"tip": "Leaving a premises = give way to everyone."
 },
 "179": {
 "why": "You must give right-of-way here, so slow down and stop if needed.",
@@ -35,9 +588,28 @@ window.EXPLAIN = {
 "185": {
 "why": "The light is red, so stop before the junction and do not enter it."
 },
+"187": {
+"why": "Cross the tracks only when the crossing is free, the barrier is up, and you can cross safely."
+},
 "188": {
 "why": "Before pulling out, signal and make sure you can join the traffic without putting anyone in danger. Signalling does not give you right-of-way.",
 "tip": "Signal + check it is safe. Others do not have to stop for you."
+},
+"189": {
+"why": "When pedestrians are crossing, slow down and stop if needed to let them cross safely."
+},
+"190": {
+"why": "A pedestrian crossing divided by a traffic island counts as two separate crossings."
+},
+"191": {
+"why": "If your lane is blocked, obey the policeman, signaller or road sign there."
+},
+"192": {
+"why": "If your lane is blocked, give way to vehicles coming from the opposite direction.",
+"tip": "Your lane blocked = oncoming traffic goes first."
+},
+"193": {
+"why": "On an urban road you may stop or park on the roadway or shoulder, if no law or sign prohibits it and traffic is not disturbed."
 },
 "194": {
 "why": "On a long steep descent, slow down and change to a lower gear that fits the slope, so the engine helps to brake.",
@@ -47,13 +619,320 @@ window.EXPLAIN = {
 "why": "Only public-works vehicles and army (IDF) vehicles, while doing their duties, may stop on the hard shoulder of an inter-urban main road.",
 "tip": "Hard shoulder stopping: public works or IDF on duty only."
 },
+"196": {
+"why": "Picking up or letting off passengers on a freeway is completely forbidden."
+},
+"197": {
+"why": "Stopping or parking on a freeway is not allowed, unless a sign allows it."
+},
+"198": {
+"why": "Place a warning triangle behind the vehicle, visible from at least 100 meters.",
+"tip": "Triangle, seen from 100 m."
+},
+"199": {
+"why": "Do not stop or park where the vehicle blocks traffic or hides a road sign."
+},
+"200": {
+"why": "Parking on the left side of a two-way street is forbidden."
+},
+"201": {
+"why": "Parking on the sidewalk is not allowed, except where a sign allows it."
+},
+"202": {
+"why": "Parking inside an intersection is not allowed unless a sign permits it."
+},
+"203": {
+"why": "Standing within twelve meters of a junction is not allowed unless the authority permits it with a sign or marking.",
+"tip": "12 m from a junction."
+},
+"204": {
+"why": "Do not park within two meters of a fire hydrant in any direction.",
+"tip": "Hydrant = 2 m."
+},
+"205": {
+"why": "Do not stand a vehicle on a pedestrian crossing or within twelve meters before it.",
+"tip": "12 m BEFORE the crossing."
+},
+"206": {
+"why": "Yes. The ban is before the crossing, not after it."
+},
+"207": {
+"why": "Do not stop or park within twelve meters before the stop line.",
+"tip": "12 m before the stop line."
+},
+"208": {
+"why": "Stand or park at least twenty meters before or after a railway crossing.",
+"tip": "Railway crossing = 20 m."
+},
+"209": {
+"why": "On a one-lane two-way road divided by a continuous white line, stopping is completely forbidden."
+},
+"210": {
+"why": "Stopping next to a vehicle parked at the side of the road (double parking) is completely forbidden.",
+"tip": "No double parking."
+},
+"211": {
+"why": "Stopping on a bridge or inside a tunnel is completely forbidden."
+},
+"212": {
+"why": "Do not stop within twenty meters before or after a bus stop sign, unless marked otherwise.",
+"tip": "Bus stop = 20 m each side."
+},
+"213": {
+"why": "You may stop opposite a bus stop if the roadway is at least twelve meters wide."
+},
+"214": {
+"why": "Do not stop next to a pedestrian guardrail unless a sign allows it."
+},
+"216": {
+"why": "Here stopping is forbidden, except for a vehicle with the tag shown on the sign."
+},
+"217": {
+"why": "After parking, make sure the vehicle cannot move."
+},
+"218": {
+"why": "After parking: handbrake on, engine off, key out of the ignition."
+},
+"219": {
+"why": "Downhill: handbrake on, front wheels turned toward the edge of the road, and reverse gear (manual car).",
+"tip": "Downhill: wheels to the edge + reverse gear."
+},
+"220": {
+"why": "With demerit points, the Licensing Authority may require tests and may revoke the licence."
+},
+"221": {
+"why": "Leave a vehicle parallel to the edge of the road, or as the road markings show."
+},
+"222": {
+"why": "Angled parking is allowed only where angled markings are painted, and according to them."
+},
+"223": {
+"why": "When standing parallel to the kerb, the vehicle may be at most forty centimetres from it.",
+"tip": "40 cm from the kerb."
+},
+"224": {
+"why": "No part of your body may stick out of the vehicle, except on a motorbike."
+},
+"225": {
+"why": "Driving with a door open is completely forbidden."
+},
+"226": {
+"why": "Opening the doors while driving is completely forbidden."
+},
+"227": {
+"why": "Get in and out on the kerb side. Only the driver, or the front passenger when parked on the left, may use the road side."
+},
+"228": {
+"why": "Getting on or off a moving vehicle is completely forbidden."
+},
+"229": {
+"why": "Only one passenger may sit next to the driver, unless the vehicle licence says otherwise."
+},
+"230": {
+"why": "Children under eight must be in a safety seat or a booster.",
+"tip": "Under 8 = safety seat or booster."
+},
+"231": {
+"why": "A child under three sits in a safety seat that fits his height and weight."
+},
+"232": {
+"why": "A child from three to eight sits in a safety seat or a booster that fits his height and weight."
+},
+"233": {
+"why": "A baby under one sits in a safety seat facing backwards (its back toward the front of the car).",
+"tip": "Baby = rear-facing seat."
+},
+"234": {
+"why": "According to the sign at the bus stop, on Saturdays and holidays only private vehicles may park there."
+},
+"235": {
+"why": "Driver and passengers must wear seat belts in every vehicle that has them."
+},
+"236": {
+"why": "A private-car driver does not have to wear a seat belt while reversing.",
+"tip": "Only in reverse."
+},
+"237": {
+"why": "A court may revoke the licence, send to prison, fine, and give other legal penalties."
+},
+"238": {
+"why": "A combined commercial vehicle up to 3,500 kg may carry the number of passengers on its licence, at most eight besides the driver."
+},
+"239": {
+"why": "Carrying passengers for payment in a private car is not allowed."
+},
+"240": {
+"why": "Cargo may be carried in a private car: inside, in the boot, or on a roof rack."
+},
+"241": {
+"why": "No one except the driver may be inside a vehicle while it is being towed."
+},
+"242": {
+"why": "With 12 to 22 points, the driver is called to a corrective driving course and an exam.",
+"tip": "12-22 points = course + exam."
+},
+"244": {
+"why": "Angled parking is allowed only where there are markings for it."
+},
+"247": {
+"why": "A security vehicle is an ambulance, police, fire or other security vehicle giving a red or blue light and a siren."
+},
+"248": {
+"why": "Move as far right as possible, give right-of-way, and stop if needed (not right at an intersection)."
+},
+"249": {
+"why": "Behind a security vehicle, stay at least 100 meters back.",
+"tip": "100 m behind a security vehicle."
+},
+"250": {
+"why": "The driver is responsible for excessive noise from the vehicle."
+},
+"251": {
+"why": "The driver must carry the vehicle papers while driving, even if he is not the owner."
+},
+"252": {
+"why": "Driving with faulty lights is not allowed."
+},
+"253": {
+"why": "On an urban road, high beam is allowed only where the road is not properly lit and nobody is dazzled."
+},
+"254": {
+"why": "Dip your lights when driving towards another vehicle on the same or a nearby road."
+},
+"255": {
+"why": "Dip your lights when your high beam reaches the back of the vehicle in front."
+},
+"256": {
+"why": "Dip your lights when the vehicle is standing."
+},
 "257": {
 "why": "Another person may guide you while you reverse. It is allowed, not required.",
 "tip": "Permitted, not obligatory."
 },
+"258": {
+"why": "You may not exceed the speed limit, even while overtaking.",
+"tip": "No extra speed for overtaking."
+},
+"259": {
+"why": "Floodlights only when the vehicle is stopped, and not aimed at other vehicles or along the road."
+},
+"260": {
+"why": "Fog lights only in fog, heavy rain or snow."
+},
+"261": {
+"why": "The white reversing light is only for reversing, together with the reverse gear."
+},
+"264": {
+"why": "The owner is responsible for a photographed offence, unless he proves and names who was driving."
+},
+"265": {
+"why": "Pedestrians who must walk on the road walk at its left edge, facing the oncoming traffic.",
+"tip": "Walk facing the traffic."
+},
+"266": {
+"why": "A new driver of a private car needs an escort for three months from getting the licence.",
+"tip": "Escort period = 3 months."
+},
+"267": {
+"why": "Anyone getting a first licence for a private car or a C1 (light truck) licence needs an escort as a new driver."
+},
+"268": {
+"why": "A new driver under 21 (or in the first two years) may carry at most two passengers, unless an escort sits in front.",
+"tip": "Max 2 passengers without an escort."
+},
+"269": {
+"why": "With 36 points or more, the licence is revoked for three months and a theory exam is required.",
+"tip": "36 points = 3 months + theory exam."
+},
+"270": {
+"why": "A new driver convicted of illegal overtaking does not get a regular licence."
+},
+"271": {
+"why": "A new driver convicted of driving under alcohol or drugs does not get a regular licence."
+},
+"272": {
+"why": "A cyclist rides as close as possible to the right side of the road."
+},
 "273": {
 "why": "LPG vehicles may park only in parking lots permitted for them, as the Ministry of Environmental Protection directs.",
 "tip": "LPG parking: Ministry of Environmental Protection rules."
+},
+"274": {
+"why": "After an accident with casualties, do not move your vehicle unless a policeman says so or it is needed to evacuate the injured.",
+"tip": "Casualties = don't move the car."
+},
+"275": {
+"why": "Give first aid as well as you can, call the rescue services, and wait there until they arrive."
+},
+"276": {
+"why": "After an accident with casualties, give your name, address, licence number, vehicle number and the owner's name."
+},
+"277": {
+"why": "After an accident with damage only, move the vehicles off the road right away and exchange details.",
+"tip": "Damage only = clear the road + exchange details."
+},
+"278": {
+"why": "If the owner is not there, leave your details where they can be clearly seen and report to the nearest police station within 24 hours.",
+"tip": "Leave a note + police within 24 hours."
+},
+"279": {
+"why": "You do not have to report to the police station if a policeman arrives at the scene and you tell him the details."
+},
+"280": {
+"why": "When passing an accident with casualties, stop, give first aid as well as you can, and call the rescue services."
+},
+"281": {
+"why": "Do not overtake from fifty meters before a tunnel until fifty meters after it.",
+"tip": "Tunnel = 50 m before and after."
+},
+"282": {
+"why": "Do not place or leave objects on the road that may disturb or endanger anyone."
+},
+"283": {
+"why": "A broken-down vehicle must be moved as soon as possible, and within 24 hours.",
+"tip": "Broken-down car: 24 hours."
+},
+"284": {
+"why": "A vehicle that makes unreasonable noise may not be driven."
+},
+"285": {
+"why": "Driving downhill in neutral is completely forbidden. A gear must always be engaged.",
+"tip": "Never neutral downhill."
+},
+"286": {
+"why": "When driving downhill, make sure a gear is engaged."
+},
+"288": {
+"why": "Refuelling with the engine running is completely forbidden."
+},
+"290": {
+"why": "The owner is fully responsible for an offence with his vehicle, unless he proves someone else was driving."
+},
+"291": {
+"why": "The driver of a hand-propelled vehicle must follow the same law as any vehicle driver."
+},
+"294": {
+"why": "Besides buses, private vehicles may park at a bus stop on Sabbaths and holidays only, as the sign there says."
+},
+"295": {
+"why": "Driving under drugs or alcohol is completely forbidden."
+},
+"296": {
+"why": "No. Someone under the influence of alcohol may not escort a new driver.",
+"tip": "Escort must be sober."
+},
+"297": {
+"why": "Yes. A policeman may ask a driver for a breath test at any time."
+},
+"298": {
+"why": "A breathalyzer test measures breath with a device that shows the blood alcohol level."
+},
+"299": {
+"why": "Yes, the driver must take the test. If he refuses, he is treated as a drunk driver.",
+"tip": "Refuse = considered drunk."
+},
+"300": {
+"why": "A driver who refuses a breath test is treated as a drunk driver."
 },
 "301": {
 "why": "A can of beer and a shot of whisky affect your driving about the same.",
@@ -62,6 +941,24 @@ window.EXPLAIN = {
 "302": {
 "why": "Beer affects driving like any other alcoholic drink.",
 "tip": "Beer = alcohol."
+},
+"303": {
+"why": "Wrong. The law explicitly forbids driving under the influence of drugs."
+},
+"304": {
+"why": "A vehicle that gives off oil or smoke above normal levels may not be driven."
+},
+"305": {
+"why": "Yes. A breathalyzer result is accepted as evidence in court."
+},
+"306": {
+"why": "Yes. With reasonable suspicion, a policeman may require a blood test for alcohol or drugs."
+},
+"307": {
+"why": "A driver may not refuse a policeman's request for a breath test or a blood, urine or saliva sample."
+},
+"308": {
+"why": "Yes. Above the legal alcohol level, the driver is considered drunk even without any other violation."
 },
 "309": {
 "why": "What matters is the amount of alcohol in the blood compared to the legal limit, not whether you mixed drinks.",
@@ -97,9 +994,100 @@ window.EXPLAIN = {
 "why": "Alcohol is a depressant: it slows the body and the driver's reactions.",
 "tip": "Alcohol slows you down, even if you feel good."
 },
+"323": {
+"why": "A change of address is reported to the Ministry of the Interior within 15 days."
+},
+"327": {
+"why": "A licence can be refused if the person is disqualified from driving or has health problems that may endanger people."
+},
+"329": {
+"why": "A class B licence covers motor vehicles up to 3,500 kg.",
+"tip": "B = up to 3,500 kg."
+},
+"330": {
+"why": "A class B holder may tow a trailer whose all-up weight is up to 1,500 kg."
+},
+"331": {
+"why": "Driving a security or rescue vehicle needs a permit from the Licensing Authority."
+},
+"332": {
+"why": "The law requires reducing speed when there is an immediate danger to life or property."
+},
+"333": {
+"why": "The minimum age for a class B licence is 17.",
+"tip": "B licence = 17."
+},
+"335": {
+"why": "Yes, the Licensing Authority may revoke or suspend a licence because of driving skill or medical fitness."
+},
+"336": {
+"why": "Yes, the Licensing Authority may legally call a driver to a driving education course."
+},
+"337": {
+"why": "Report a change in your health to the Licensing Authority."
+},
+"338": {
+"why": "Place a warning triangle whenever you have to leave a vehicle on the road."
+},
+"339": {
+"why": "A new driver licence is valid for two years."
+},
+"341": {
+"why": "Ownership changes only after all fees and taxes are paid and all liens and restrictions are removed."
+},
+"342": {
+"why": "Both the registered owner and the buyer are responsible for registering the change of ownership.",
+"tip": "Seller AND buyer."
+},
+"343": {
+"why": "If a vehicle will not be used for more than a month, inform the Licensing Authority."
+},
+"344": {
+"why": "A private car needs two standard number plates: front and rear."
+},
+"345": {
+"why": "A Licensing Authority examiner, or a policeman with a traffic examiner certificate, may call a vehicle for a technical test."
+},
+"346": {
+"why": "They may tell the driver the vehicle is off the road and take its registration documents."
+},
+"347": {
+"why": "Extra lamps may be added only with Licensing Authority approval."
+},
+"348": {
+"why": "Yes. The speedometer must always work properly."
+},
 "349": {
 "why": "A diagonal bar across the taxi-rank sign cancels it, so the rank ends here.",
 "tip": "A diagonal bar across a sign = the end of that restriction."
+},
+"350": {
+"why": "A one-way street is a street where traffic may move in one direction only."
+},
+"351": {
+"why": "Lighting up time is night time, or any time when visibility is poor."
+},
+"352": {
+"why": "All vehicles need a fire extinguisher, except private cars, tractors, motorcycles and tri-motorcycles."
+},
+"353": {
+"why": "Yes. A private car must have a wastebasket of a type approved by the Licensing Authority."
+},
+"354": {
+"why": "Apart from the navigation display, any screen the driver can see is forbidden while the vehicle is moving."
+},
+"357": {
+"why": "On a two-way road, pass a structure or post on its right, unless a sign shows otherwise.",
+"tip": "Two-way = pass on the right."
+},
+"364": {
+"why": "A new driver convicted of not obeying a red light or not giving right-of-way does not get a regular licence."
+},
+"366": {
+"why": "The point system measures are added to any penalty given by a court."
+},
+"379": {
+"why": "With up to 20 points, the points are valid for two years from the offence."
 },
 "385": {
 "why": "A number with a diagonal bar cancels the special speed section.",
@@ -108,6 +1096,23 @@ window.EXPLAIN = {
 "386": {
 "why": "The truck-and-car picture with a diagonal bar cancels the overtaking restriction.",
 "tip": "A diagonal bar across a sign = the end of that restriction."
+},
+"388": {
+"why": "A calm (restricted) zone has a posted speed limit of 30 k.p.h.",
+"tip": "Calm zone = 30."
+},
+"389": {
+"why": "Do not park beside a pedestrian safety guardrail unless a sign allows it."
+},
+"392": {
+"why": "At a stop sign before a level crossing: stop, turn off the radio, open your window, and look and listen along the tracks.",
+"tip": "Stop, silence, window, look and listen."
+},
+"398": {
+"why": "A new driver convicted of not stopping before a level crossing when required stays a new driver for two more years."
+},
+"399": {
+"why": "Sending a text message while driving is completely forbidden, and dangerous."
 },
 "407": {
 "why": "The road surface ahead is uneven (several bumps).",
@@ -232,6 +1237,20 @@ window.EXPLAIN = {
 "why": "An exclamation mark warns of a hazard that has no sign of its own.",
 "tip": "! = something dangerous, no special sign."
 },
+"478": {
+"why": "The registered owner and the driver are both responsible for keeping the vehicle roadworthy.",
+"tip": "Owner AND driver."
+},
+"479": {
+"why": "If a vehicle comes toward you while you are being overtaken, move as far right as you can and do not speed up.",
+"tip": "Being overtaken: keep right, don't speed up."
+},
+"480": {
+"why": "Near a group of children, slow down, be ready to stop, and stop if needed."
+},
+"481": {
+"why": "All road users must act carefully."
+},
 "482": {
 "why": "A plate with an arrow under a sign applies only to vehicles turning in the direction of the arrow."
 },
@@ -281,6 +1300,9 @@ window.EXPLAIN = {
 "509": {
 "why": "A number with arrows pointing left and right is a width limit: wider vehicles (with load) may not enter.",
 "tip": "Arrows up and down = height. Arrows left and right = width."
+},
+"516": {
+"why": "When approaching a marked pedestrian crossing, overtaking is prohibited."
 },
 "525": {
 "why": "The sign forbids stopping and parking on the side of the road where it stands.",
@@ -347,6 +1369,9 @@ window.EXPLAIN = {
 "558": {
 "why": "Two arrows in opposite directions mean two-way traffic ahead.",
 "tip": "Two arrows = two directions."
+},
+"559": {
+"why": "A left U-turn is allowed from a left-turn lane, or any other lane with no sign prohibiting it."
 },
 "562": {
 "why": "A car in a blue circle means the road is for motor vehicles only."
@@ -522,9 +1547,16 @@ window.EXPLAIN = {
 "why": "White stripes across the road mark a pedestrian crossing.",
 "tip": "Stripes like a zebra."
 },
+"653": {
+"why": "A new driver under 21, or in the first two years, may carry at most two passengers unless a qualified escort sits beside him.",
+"tip": "Max 2 passengers without an escort."
+},
 "654": {
 "why": "Braking distance is measured from the moment the brakes are applied until the vehicle stops.",
 "tip": "Braking distance starts when the brakes work, not when you see the danger."
+},
+"655": {
+"why": "The rear fog light can be turned on only when the front lights are on."
 },
 "656": {
 "why": "The white hatched shapes on the road are traffic islands."
@@ -598,6 +1630,114 @@ window.EXPLAIN = {
 "why": "Seat belts, head rests and airbags are the parts built to protect people in a crash.",
 "tip": "Wipers, fog lights and pedals help you drive; they do not protect you in a crash."
 },
+"697": {
+"why": "You are turning left, so you give way to the oncoming blue vehicle (1). The red vehicle (2) comes from your left and must give way to you.",
+"tip": "Turning left: give way to the front and the right."
+},
+"698": {
+"why": "The cyclist comes from your right, and at an intersection without signs you give way to the right. A bicycle is a vehicle too.",
+"tip": "No signs = give way to the right."
+},
+"699": {
+"why": "You are turning left: give way to the motorcyclist from your right (1) and to the cyclist coming from the front (2).",
+"tip": "Turning left: give way to the front and the right."
+},
+"700": {
+"why": "No signs: give way to the right. The green vehicle (1) is on your right, so it goes first. You are on the red vehicle's (2) right, so you go before it.",
+"tip": "No signs = give way to the right."
+},
+"701": {
+"why": "You are turning left, so you give way to the vehicles from the front and from the right, and you go last."
+},
+"702": {
+"why": "The cyclist (1) has no one on his right, so he enters first.",
+"tip": "Whoever has nobody on his right goes first."
+},
+"703": {
+"why": "You are turning left, so you wait for both. The cyclist (2) goes first, then the red car (1)."
+},
+"704": {
+"why": "The give-way sign faces you, so you go last. The motorcyclist (2) goes first, then the blue vehicle (1).",
+"tip": "Sign facing you = you go last."
+},
+"705": {
+"why": "You turn right and no one is on your right, so you go first. The red vehicle (2) has you on its right, so it goes after you, and the cyclist last."
+},
+"706": {
+"why": "Traffic already in the roundabout has right-of-way, including a cyclist.",
+"tip": "Roundabout: whoever is inside goes first."
+},
+"707": {
+"why": "You are turning left. The green vehicle (1) is coming from your right, so give way to it."
+},
+"708": {
+"why": "The give-way sign faces you, so give way to the crossing traffic from both sides: the tractor (1) and the truck (2).",
+"tip": "Sign facing you = give way to all crossing traffic."
+},
+"709": {
+"why": "The give-way sign faces you, so give way to both the motorcyclist (2) and the bus (1).",
+"tip": "Sign facing you = give way."
+},
+"710": {
+"why": "You are turning left, so give way to the oncoming motorcyclist (1). The red car (2) has a give-way sign."
+},
+"711": {
+"why": "You are turning left: give way to the oncoming motorcyclist (1) and to the bus from your right (2).",
+"tip": "Turning left: give way to the front and the right."
+},
+"712": {
+"why": "You have a stop sign, so you go last. The cyclist (2) is on the bus's right, so the cyclist goes first."
+},
+"714": {
+"why": "The give-way sign faces you, so give way to the red vehicle (1)."
+},
+"715": {
+"why": "The give-way sign faces the yellow vehicle (1), so it must give way. Continue carefully and keep eye contact with its driver.",
+"tip": "Check whose sign it is."
+},
+"716": {
+"why": "The blue vehicle (1) has a give-way sign, so it goes last. You are on the tractor's (2) right, so you go before it."
+},
+"717": {
+"why": "The give-way sign faces you, so you go last, after the red vehicle (1) and the motorcycle (2).",
+"tip": "Sign facing you = you go last."
+},
+"718": {
+"why": "You are turning left, so give way to the oncoming private vehicle (1). The truck (2) has a give-way sign, so it waits for you."
+},
+"720": {
+"why": "The no-entry signs are for you: that street is one-way toward you. The motorcyclist coming out of it is on your right, so give him right-of-way."
+},
+"721": {
+"why": "Traffic in the roundabout has right-of-way. Give way to the red vehicle (1).",
+"tip": "Roundabout: whoever is inside goes first."
+},
+"722": {
+"why": "When stopping on an inter-urban road, the first person to get out must wear a standard fluorescent vest.",
+"tip": "Inter-urban stop = vest before stepping out."
+},
+"724": {
+"why": "No signs: give way to the right. Vehicle 1 (right) goes first, then you, then vehicle 2 (left), which has you on its right.",
+"tip": "No signs = give way to the right."
+},
+"725": {
+"why": "When turning right, let the cyclist on your right continue, and turn behind him.",
+"tip": "Right turn: bikes on your right go first."
+},
+"726": {
+"why": "Red X over a lane = closed. Green arrow = open. Use one of the two right lanes, which have green arrows.",
+"tip": "Red X closed, green arrow open."
+},
+"727": {
+"why": "Turn left from the left-hand lane."
+},
+"728": {
+"why": "The blue sign tells traffic to pass on its right. The light vehicle (1) is on its left, so it is in the wrong lane."
+},
+"729": {
+"why": "The white diagonal arrow over your lane tells you to move to the next lane in the direction of the arrow, to the right.",
+"tip": "White diagonal arrow = move over."
+},
 "730": {
 "why": "Looking far ahead lets you plan your driving by what is coming, so other road users do not surprise you.",
 "tip": "Look far = plan ahead, no surprises."
@@ -614,8 +1754,15 @@ window.EXPLAIN = {
 "why": "Look in the mirrors first, then ease off the accelerator, then slow down with the brakes or gears.",
 "tip": "Mirrors, off the gas, brake."
 },
+"734": {
+"why": "Keep the fluorescent vest in the driver's compartment, so you can put it on before getting out.",
+"tip": "Vest within reach, not in the boot."
+},
 "735": {
 "why": "Choose the gear by your speed, taking into account traffic, road conditions and visibility."
+},
+"736": {
+"why": "Before driving an unfamiliar vehicle, make sure you know how to operate its controls."
 },
 "737": {
 "why": "To secure a parked automatic car, put the selector in P and apply the handbrake.",
@@ -645,12 +1792,20 @@ window.EXPLAIN = {
 "why": "To leave P you must press the brake pedal and the selector lock button, then move the selector to the drive position.",
 "tip": "Brake + lock button, then move the selector."
 },
+"744": {
+"why": "Going downhill, give way to vehicles going uphill when the road is too narrow for both to pass at once.",
+"tip": "Downhill gives way to uphill."
+},
 "745": {
 "why": "Keeping to the right keeps you further from oncoming traffic and lowers the risk of a head-on collision.",
 "tip": "Keep right = distance from oncoming traffic."
 },
 "746": {
 "why": "Keeping to the right lets you escape quickly to the hard shoulder if there is danger."
+},
+"747": {
+"why": "Even when a security vehicle is behind you, you may not enter the intersection on a red light.",
+"tip": "Red light still means stop."
 },
 "748": {
 "why": "When you keep to the right, other vehicles can overtake you."
@@ -661,6 +1816,29 @@ window.EXPLAIN = {
 "750": {
 "why": "Keeping to the right creates a safety distance from oncoming traffic.",
 "tip": "Keep right = space from oncoming traffic."
+},
+"751": {
+"why": "Overtaking is forbidden inside a tunnel and within 50 meters before and after it.",
+"tip": "Tunnel = 50 m before and after."
+},
+"752": {
+"why": "You do not have to keep to the right while overtaking."
+},
+"753": {
+"why": "When turning left from a single-lane two-way road, you do not keep to the far right of the lane."
+},
+"754": {
+"why": "You may leave the right lane while overtaking."
+},
+"755": {
+"why": "If the right lane is reserved for others (for example public transport), you do not drive in it."
+},
+"756": {
+"why": "With two lanes in your direction, drive in the right lane unless you are overtaking or turning left.",
+"tip": "Right lane, unless overtaking or turning left."
+},
+"758": {
+"why": "A lane is the part of the road's width for one line of vehicles (not counting two-wheelers)."
 },
 "759": {
 "why": "An orange and black cone is used to give direction or mark an obstruction at road works."
@@ -681,6 +1859,9 @@ window.EXPLAIN = {
 "why": "Change lanes only after checking where the vehicles in that lane are and how fast they are going.",
 "tip": "Check position and speed in the new lane."
 },
+"764": {
+"why": "Parking on the left is allowed only on a one-way roadway that is not part of a road with a separation area."
+},
 "765": {
 "why": "Keeping a safe distance lets you drive smoothly. Less sudden braking and accelerating means less brake wear and less fuel.",
 "tip": "Smooth driving saves brakes and fuel."
@@ -688,6 +1869,12 @@ window.EXPLAIN = {
 "766": {
 "why": "Before stopping or parking, check that it is allowed there, look all around, and slow down carefully.",
 "tip": "Allowed? Look. Slow down."
+},
+"767": {
+"why": "When an emergency vehicle on duty comes from behind, stop on the right, away from the intersection, and let it pass."
+},
+"768": {
+"why": "Signal at a reasonable distance before you begin to move out to overtake."
 },
 "769": {
 "why": "At an intersection the driver must do many things at once in a short time: look, signal, choose a lane, give way.",
@@ -705,6 +1892,9 @@ window.EXPLAIN = {
 "why": "Start overtaking only when the road ahead is clear for a long enough distance, and keep checking that it stays clear.",
 "tip": "Clear road before AND during the overtaking."
 },
+"773": {
+"why": "Handicapped spaces are only for drivers with the matching card, even when the spaces are free."
+},
 "774": {
 "why": "On a wet road the vehicle may skid into the intersection instead of stopping before it.",
 "tip": "Wet road = you may slide into the intersection."
@@ -717,12 +1907,18 @@ window.EXPLAIN = {
 "why": "At an intersection many kinds of road users cross each other's paths, so there are many points where they can collide.",
 "tip": "Many crossing paths = many chances to collide."
 },
+"777": {
+"why": "Non-motor vehicles, tractors and speed-restricted vehicles may drive on the hard shoulder."
+},
 "778": {
 "why": "The pedestrian crossing next to an intersection is the safest place to cross, because drivers must slow down near the intersection."
 },
 "779": {
 "why": "Before crossing an intersection, first make sure it is clear and can be crossed safely.",
 "tip": "First: is the intersection clear?"
+},
+"780": {
+"why": "A disabled driver may use the bus lane, but may not exceed the speed limit."
 },
 "781": {
 "why": "When turning right, start and finish the turn close to the right edge of the road.",
@@ -732,6 +1928,13 @@ window.EXPLAIN = {
 "why": "While you turn right, a two-wheeler may squeeze into the gap on your right.",
 "tip": "Right turn: watch for bikes on your right."
 },
+"783": {
+"why": "A private car may turn right from a lane other than the right one only where more than one lane is marked for turning right."
+},
+"784": {
+"why": "Turning left into a one-way road: from the left lane of your direction (2) into the left lane of the new road (5).",
+"tip": "Left into one-way: left lane to left lane."
+},
 "785": {
 "why": "The arrow tells you to move to the next lane on the right when traffic allows."
 },
@@ -739,13 +1942,35 @@ window.EXPLAIN = {
 "why": "If the intersection is not clear, stop before it and wait until it clears. Do not enter, even on green.",
 "tip": "Not clear = do not enter, even on green."
 },
+"790": {
+"why": "Yes. A lane exists even when it is not marked."
+},
+"791": {
+"why": "You may turn left from another lane only where two or more left-turn lanes are marked."
+},
+"792": {
+"why": "No. You may not cross a continuous separation line to make a U-turn."
+},
+"793": {
+"why": "A U-turn is turning back to drive in the opposite direction."
+},
 "794": {
 "why": "A U-turn can delay other vehicles, make them brake suddenly, and lead to a collision. All of these are risks.",
 "tip": "U-turn risks: all of the above."
 },
+"795": {
+"why": "A left U-turn is prohibited in all these cases: where a sign forbids it, where other drivers cannot see you, and near a peak or a curve.",
+"tip": "All the answers are correct."
+},
+"796": {
+"why": "The blue sign shows an arrow straight ahead only, so a U-turn is not allowed here."
+},
 "797": {
 "why": "Before a U-turn, make sure it is allowed and that it will not disturb other traffic.",
 "tip": "Allowed + no disturbance."
+},
+"798": {
+"why": "The driver is responsible for safety while reversing."
 },
 "799": {
 "why": "When reversing, road users may be in your blind spots and you may hit them.",
@@ -758,6 +1983,12 @@ window.EXPLAIN = {
 "801": {
 "why": "When reversing, keep looking all around and drive slowly.",
 "tip": "Reverse: look all the time, go slowly."
+},
+"802": {
+"why": "A reasonable speed is within the law, fits the road, the surroundings and the traffic, and keeps the driver in full control."
+},
+"803": {
+"why": "Never. A reasonable speed is always within the speed limit."
 },
 "804": {
 "why": "At high speed it is harder to stop in time to prevent an accident, and you may even lose control.",
@@ -855,6 +2086,9 @@ window.EXPLAIN = {
 "828": {
 "why": "On a one-way road with two lanes, moving left may disturb a vehicle already in the left lane.",
 "tip": "Check the left lane before moving into it."
+},
+"829": {
+"why": "You may pass on the right of a vehicle that is in a left-turn lane and signalling left."
 },
 "830": {
 "why": "A hybrid has an electric engine next to its regular engine.",
@@ -1085,6 +2319,9 @@ window.EXPLAIN = {
 "why": "The hard shoulder on a freeway is an escape place in case of danger.",
 "tip": "Hard shoulder = escape route, not a rest stop."
 },
+"891": {
+"why": "A U-turn is allowed from any lane, unless a specific sign prohibits it."
+},
 "892": {
 "why": "Pedestrians or children may suddenly step out from between parked cars.",
 "tip": "Parked cars hide children."
@@ -1203,6 +2440,9 @@ window.EXPLAIN = {
 "926": {
 "why": "Pedestrians are crossing. Stop."
 },
+"927": {
+"why": "Use the horn only to prevent an immediate danger that cannot be prevented any other way."
+},
 "928": {
 "why": "The vehicle is standing on a traffic island and blocking the traffic.",
 "tip": "Never stop on a traffic island."
@@ -1249,6 +2489,9 @@ window.EXPLAIN = {
 "940": {
 "why": "Both vehicles should slow down before the sharp curve and keep to the far right."
 },
+"941": {
+"why": "The signs end the special speed limit, so the regular limit applies: on an inter-urban road with a divider it is 90 k.p.h."
+},
 "942": {
 "why": "Slow down and watch for any change in how the other road users behave."
 },
@@ -1275,6 +2518,9 @@ window.EXPLAIN = {
 "949": {
 "why": "The blue vehicle is not driving in the right-hand lane."
 },
+"950": {
+"why": "In heavy rain you may turn on the fog lights."
+},
 "951": {
 "why": "When you park, make sure that getting out of the vehicle does not disturb any other road user.",
 "tip": "Check before opening the door."
@@ -1298,6 +2544,16 @@ window.EXPLAIN = {
 },
 "958": {
 "why": "The signs ahead show road works, a speed limit, and no overtaking."
+},
+"962": {
+"why": "The sign warns that vehicles merge from the right. Pay special attention to them."
+},
+"963": {
+"why": "110 k.p.h is the speed limit for a private car on a freeway.",
+"tip": "Freeway = 110."
+},
+"967": {
+"why": "Overtaking is restricted here because you cannot see far enough ahead."
 },
 "968": {
 "why": "A vehicle on the hard shoulder may pull out, or people may be next to it. Slow down.",
@@ -1407,6 +2663,9 @@ window.EXPLAIN = {
 "997": {
 "why": "The handbrake does not work on all the wheels and is not very strong, so it is only for parking.",
 "tip": "Handbrake is weak: parking only."
+},
+"998": {
+"why": "With one headlight broken at night, you may not continue until it is fixed."
 },
 "999": {
 "why": "A brake fault is dangerous. Stop driving at once and have the car towed to a garage.",
@@ -1716,15 +2975,43 @@ window.EXPLAIN = {
 "1123": {
 "why": "The board with destinations gives directions to destinations on an urban road."
 },
+"1133": {
+"why": "If one headlight fails during lighting up time, stop. You may not continue driving."
+},
 "1183": {
 "why": "The vehicle in front may brake suddenly, so do not drive too close to it."
+},
+"1210": {
+"why": "Vehicles with a paraplegic (wheelchair) tag may also use a bus lane."
+},
+"1211": {
+"why": "A vehicle with a paraplegic tag may use the bus lane also when an escort drives it for the disabled person."
+},
+"1218": {
+"why": "Letting passengers off on a freeway is not allowed."
 },
 "1219": {
 "why": "A tunnel mouth in a warning triangle warns of a tunnel ahead.",
 "tip": "Tunnel picture = tunnel."
 },
+"1225": {
+"why": "With a B licence you may carry at most eight passengers besides the driver, whatever the vehicle licence says.",
+"tip": "B licence = 8 passengers max."
+},
 "1237": {
 "why": "The steep-descent triangle with a distance plate means a steep downhill about 2,500 meters ahead."
+},
+"1283": {
+"why": "All motor vehicles, including trailers and semi-trailers, must carry a warning triangle, except motorcycles."
+},
+"1284": {
+"why": "Near a group of children, slow down and stop if needed."
+},
+"1285": {
+"why": "Integrated policing vehicles may show a blue light with a flashing yellow light."
+},
+"1286": {
+"why": "Keep the fire extinguisher in a visible place with easy access, so you can use it quickly."
 },
 "1287": {
 "why": "The right gear and a moderate speed (up to 90 k.p.h) keep fuel consumption low.",
@@ -1752,9 +3039,19 @@ window.EXPLAIN = {
 "1293": {
 "why": "On a road with bumps and cracks, slow down and fit your speed to the road."
 },
+"1294": {
+"why": "A policeman may stop and check a vehicle because of the pollution its engine gives off."
+},
+"1295": {
+"why": "A policeman may take a vehicle off the road if it pollutes the air beyond the permitted level."
+},
 "1296": {
 "why": "When the sun is behind you, oncoming drivers face it and may not see you. Lights on help them see you.",
 "tip": "Sun behind you = lights on, so others see you."
+},
+"1297": {
+"why": "If a vehicle comes at you in your lane, slow down, move as far right as you can, and onto the hard shoulder if needed.",
+"tip": "Head-on danger: slow down, go right."
 },
 "1298": {
 "why": "Headlights that are not adjusted do not light the road as the law requires."
@@ -1763,27 +3060,91 @@ window.EXPLAIN = {
 "why": "The circles around a dot mark the center of a city, settlement or region.",
 "tip": "Target = centre."
 },
+"1311": {
+"why": "Report a change in your health to the Licensing Bureau immediately, by registered mail."
+},
+"1318": {
+"why": "A pedestrian is crossing in front of the car that slowed down. Slow down and let the pedestrian finish crossing.",
+"tip": "A car slowing at a crossing may hide a pedestrian."
+},
+"1321": {
+"why": "This flashing orange light is placed at road works."
+},
+"1325": {
+"why": "All motor vehicles must carry a fire extinguisher, except private cars, tractors, and motorcycles (with or without a side-car)."
+},
 "1332": {
 "why": "Even in emergency braking, the vehicle travels some distance before it stops.",
 "tip": "No car stops on the spot."
+},
+"1334": {
+"why": "A commercial vehicle up to 3,500 kg may carry freight up to 3.0 meters high from the road."
+},
+"1336": {
+"why": "Before a U-turn on a straight road, make sure you are not before a hill, where others cannot see you."
+},
+"1356": {
+"why": "Headlights must light the road with a uniform white or bright-yellow colour."
+},
+"1357": {
+"why": "The chains between the towing vehicle and the trailer must let the trailer turn 90 degrees or more."
+},
+"1366": {
+"why": "Every vehicle whose rear wheels have no wings needs mud protectors, except tractors and speed-restricted vehicles."
+},
+"1376": {
+"why": "The service brakes are the main brakes: they act on all wheels and slow or stop the vehicle in all conditions.",
+"tip": "Service brake = foot brake, all wheels."
+},
+"1379": {
+"why": "A pedestrian crossing is a part of the roadway marked or signed for pedestrians to cross."
+},
+"1381": {
+"why": "To park downhill, turn the front wheels toward the sidewalk and put the car in reverse (automatic: P).",
+"tip": "Downhill: wheels to the kerb + reverse."
 },
 "1382": {
 "why": "The cab-rank sign with a diagonal bar means the end of the rank.",
 "tip": "A diagonal bar across a sign = the end of that restriction."
 },
+"1383": {
+"why": "Near a hilltop or wherever your view is blocked, slow down to a speed that fits what you can see."
+},
 "1389": {
 "why": "Yes. Some medicines, even without a prescription, can harm your driving."
 },
+"1395": {
+"why": "Drive downhill with a gear engaged.",
+"tip": "Never neutral downhill."
+},
 "1397": {
 "why": "Yes. On every steep descent you must use a suitable lower gear."
+},
+"1398": {
+"why": "Stopping on a freeway is not allowed, except on the hard shoulder when the vehicle breaks down and cannot continue."
+},
+"1399": {
+"why": "A path is a part of the road that is not a roadway and is meant for specific users."
+},
+"1402": {
+"why": "Towing more than one trailer needs a permit from the Licensing Authority."
+},
+"1404": {
+"why": "With a car of 1,520 kg all-up weight, the question's answer is a trailer of up to 750 kg."
 },
 "1417": {
 "why": "After a flooded section, drive slowly and press the brake gently a few times to make sure the brakes work.",
 "tip": "After water: test the brakes gently."
 },
+"1444": {
+"why": "On a two-way road with poor visibility, overtaking is forbidden."
+},
 "1468": {
 "why": "A tyre's manufacture date is marked on the tyre itself.",
 "tip": "The date is on the tyre."
+},
+"1471": {
+"why": "A commercial vehicle up to 3.5 tons on an inter-urban road without a divider may drive up to 80 k.p.h."
 },
 "1476": {
 "why": "Sand on the road reduces grip and can make the vehicle skid."
@@ -1798,9 +3159,23 @@ window.EXPLAIN = {
 "1483": {
 "why": "A low gear uses the engine to hold a slow, steady speed downhill, so you do not overuse the brakes."
 },
+"1484": {
+"why": "You may not exceed the speed limit, even while overtaking.",
+"tip": "No extra speed for overtaking."
+},
 "1485": {
 "why": "Emergency lights (hazard lights) are all the indicators flashing together.",
 "tip": "All indicators blinking = emergency lights."
+},
+"1486": {
+"why": "On an urban road, unless a sign says otherwise, the limit for a private car is 50 k.p.h.",
+"tip": "Urban = 50."
+},
+"1487": {
+"why": "No. You may not exceed the speed limit while overtaking."
+},
+"1488": {
+"why": "A vehicle with a non-use notice may not be driven, except to a nearby garage if the form allows it."
 },
 "1489": {
 "why": "Reaction distance depends on how long the driver takes to react and how fast the vehicle is going.",
@@ -1820,6 +3195,10 @@ window.EXPLAIN = {
 "1493": {
 "why": "When visibility is poor, slow down to fit what you can see, and turn on your dipped (low) beam."
 },
+"1496": {
+"why": "Leave a note on the car with your details, your vehicle's details and your insurance, and report to the police within 24 hours.",
+"tip": "Note + police within 24 hours."
+},
 "1497": {
 "why": "The faster you drive, the longer the braking distance.",
 "tip": "Faster = longer braking."
@@ -1831,6 +3210,14 @@ window.EXPLAIN = {
 "1499": {
 "why": "Before lifting the car, make sure in every possible way that it cannot move.",
 "tip": "First: the car must not be able to move."
+},
+"1500": {
+"why": "Third-party insurance covers damage you cause to other vehicles.",
+"tip": "Others' cars = third party."
+},
+"1501": {
+"why": "Tyre grooves must be at least 2 mm deep, including the spare tyre.",
+"tip": "2 mm, spare included."
 },
 "1503": {
 "why": "Wind resistance affects the vehicle's stability and speed."
@@ -1848,6 +3235,10 @@ window.EXPLAIN = {
 "1515": {
 "why": "Blind spots are areas around the vehicle where you cannot see road users, either directly or in the mirrors."
 },
+"1517": {
+"why": "A B licence lets you drive private vehicles and commercial vehicles up to 3,500 kg.",
+"tip": "B = up to 3,500 kg."
+},
 "1518": {
 "why": "The real solution for tiredness is to stop and rest.",
 "tip": "Tired = stop and rest."
@@ -1859,8 +3250,17 @@ window.EXPLAIN = {
 "1523": {
 "why": "Slow down while approaching and crossing a narrow bridge."
 },
+"1525": {
+"why": "Do not drive after taking sedatives if the prescription or the doctor says not to."
+},
+"1528": {
+"why": "If a vehicle suddenly comes at you on a narrow road, slow down, move as far right as possible, and leave the road if needed."
+},
 "1529": {
 "why": "On a wet road, slow down and drive at a reasonable speed for the conditions."
+},
+"1530": {
+"why": "In a curve, slow down and keep a steady speed."
 },
 "1531": {
 "why": "Keep a safe distance from the vehicle in front to prevent an accident."
@@ -1869,16 +3269,52 @@ window.EXPLAIN = {
 "why": "The distance needed to overtake depends on the speeds of both vehicles: yours and the one you pass.",
 "tip": "Both speeds count."
 },
+"1533": {
+"why": "A commercial vehicle over 2,200 kg may tow one vehicle, unless the Licensing Authority approves more."
+},
 "1534": {
 "why": "In a strong side wind, slow down to a speed at which you can control the vehicle."
+},
+"1536": {
+"why": "You may not overtake a vehicle that stopped before a pedestrian crossing.",
+"tip": "A stopped car may hide a pedestrian."
+},
+"1538": {
+"why": "Freight sticking out at the back is marked with a red reflecting triangle at its end."
+},
+"1539": {
+"why": "Freight sticking out at the back is marked with a red reflecting triangle, each side 60 cm.",
+"tip": "Red triangle, 60 cm sides."
+},
+"1540": {
+"why": "A reasonable speed fits the road conditions and circumstances and does not exceed the speed limit."
 },
 "1542": {
 "why": "High beam in the dark can dazzle other drivers.",
 "tip": "High beam = dazzles others."
 },
+"1543": {
+"why": "Driving on the sidewalk to get around an obstacle is prohibited."
+},
+"1546": {
+"why": "If freight falls onto the road, stop at once and make sure it is cleared away immediately."
+},
+"1547": {
+"why": "Sudden braking is allowed only when it is the only way to prevent an accident."
+},
+"1548": {
+"why": "When leaving a dirt road for a paved road, give way to traffic on the paved road from all directions."
+},
 "1550": {
 "why": "If you are tired at night, find a safe place where you do not disturb traffic and take a short nap.",
 "tip": "Tired = stop and nap."
+},
+"1552": {
+"why": "Driving under the influence of alcohol is completely forbidden."
+},
+"1553": {
+"why": "When stopped or parked, the wheels may be at most 40 cm from the edge of the road.",
+"tip": "40 cm."
 },
 "1554": {
 "why": "Decide in advance on a driver who will not drink alcohol at all.",
@@ -1894,6 +3330,9 @@ window.EXPLAIN = {
 "1559": {
 "why": "When the sun dazzles you, slow down to fit what you can see, and use the sun visor."
 },
+"1560": {
+"why": "Reversing is allowed when traffic conditions require it."
+},
 "1562": {
 "why": "If the handbrake light is on while driving, the handbrake is still on. Release it, because it is braking the car.",
 "tip": "Handbrake light while driving = release it."
@@ -1904,6 +3343,15 @@ window.EXPLAIN = {
 "1564": {
 "why": "When an oncoming car dazzles you, slow down and keep as far right as you can.",
 "tip": "Dazzled = slow down + keep right."
+},
+"1568": {
+"why": "Changing a vehicle's design or type needs written approval in advance from the Licensing Authority."
+},
+"1573": {
+"why": "You may overtake the slow vehicle only if you do not cross the continuous centre line."
+},
+"1574": {
+"why": "A commercial tractor (mule) may drive up to 40 k.p.h on an inter-urban road."
 },
 "1578": {
 "why": "The driver controls the vehicle with three systems: brakes, steering and accelerator.",
@@ -1918,8 +3366,18 @@ window.EXPLAIN = {
 "1608": {
 "why": "A dirty headlamp gives less light, so you see less at night."
 },
+"1622": {
+"why": "At night in good weather, the high beam must light at least 100 meters and the low beam at least 30 meters.",
+"tip": "High 100 m, low 30 m."
+},
+"1641": {
+"why": "If your licence has restrictions, you must obey them."
+},
 "1646": {
 "why": "Braking all the time on a winding descent heats the brakes and makes them weaker."
+},
+"1650": {
+"why": "An ATV may carry an extra passenger only if the vehicle registration document says so."
 },
 "1656": {
 "why": "Check the tyre's manufacture date, so you do not buy a tyre that is too old (over 6 years).",
@@ -1929,13 +3387,47 @@ window.EXPLAIN = {
 "why": "For a used tyre, check its manufacture date so it is not too old (over 2 years).",
 "tip": "Used tyre: not over 2 years old."
 },
+"1674": {
+"why": "A new driver convicted of speeding may have to take a driving test; if he passes, he is a new driver for two more years."
+},
 "1675": {
 "why": "The oil pressure light means the engine may not be getting oil. Stop at once and turn off the engine.",
 "tip": "Oil light = stop and turn off the engine."
 },
+"1677": {
+"why": "Signal when you intend to change lanes."
+},
+"1678": {
+"why": "The law requires slowing down, and even stopping, whenever danger is expected."
+},
 "1679": {
 "why": "Slow down before the curve and accelerate as you come out of it.",
 "tip": "Slow in, faster out."
+},
+"1681": {
+"why": "A new driver under 21 may carry at most two passengers without an escort.",
+"tip": "Max 2 passengers without an escort."
+},
+"1682": {
+"why": "Every motor vehicle must carry a reflective vest."
+},
+"1683": {
+"why": "The reflective vest is kept in the driver's compartment (except on motorcycles)."
+},
+"1684": {
+"why": "On an inter-urban road, a driver or passenger getting out of a stopped vehicle must wear a reflective vest."
+},
+"1685": {
+"why": "A new driver convicted of exceeding the speed limit does not get a regular licence."
+},
+"1686": {
+"why": "A new driver convicted of driving under alcohol or drugs does not get a regular licence."
+},
+"1687": {
+"why": "A private minibus may drive up to 110 k.p.h on a freeway, unless a sign says otherwise."
+},
+"1688": {
+"why": "A new driver convicted of driving without the required escort does not get a regular licence."
 },
 "1690": {
 "why": "After driving through deep water, check that the brakes work well."
@@ -1954,13 +3446,22 @@ window.EXPLAIN = {
 "1695": {
 "why": "A clean windshield reduces the glare from lights at night."
 },
+"1696": {
+"why": "Slow down while approaching and crossing a narrow bridge."
+},
 "1697": {
 "why": "In the dark you see less and others see you less, so take more care.",
 "tip": "Dark = see less, be seen less."
 },
+"1698": {
+"why": "During lighting up time, use high beam on an inter-urban road when traffic allows and there is no vehicle ahead of you."
+},
 "1699": {
 "why": "A panoramic mirror makes things look smaller and further away than they really are.",
 "tip": "Closer than they look."
+},
+"1700": {
+"why": "Reverse lights come on only while reverse gear is engaged."
 },
 "1701": {
 "why": "On a wet road, the faster you drive, the greater the risk of skidding."
@@ -1982,6 +3483,10 @@ window.EXPLAIN = {
 "why": "The blue light on the dashboard shows that the high beam is on.",
 "tip": "Blue light = high beam."
 },
+"1707": {
+"why": "Keep a distance that lets you brake safely. The law requires at least one second.",
+"tip": "Law: at least 1 second."
+},
 "1708": {
 "why": "The grooves in the tyre tread let water out from under the tyre on wet roads, so the tyre keeps grip on the road.",
 "tip": "Grooves = drain water, keep grip."
@@ -1992,39 +3497,179 @@ window.EXPLAIN = {
 "1711": {
 "why": "A portable flashing sign with an arrow is placed before road works."
 },
+"1713": {
+"why": "If the brake warning lamp lights up, stop and do not continue driving.",
+"tip": "Brake light = stop."
+},
+"1714": {
+"why": "The driver is responsible for a vehicle giving off smoke above the permitted level."
+},
 "1715": {
 "why": "On a rough road, slow down and be more alert."
+},
+"1716": {
+"why": "A utility tractor may carry an extra passenger only if the vehicle registration document says so."
+},
+"1717": {
+"why": "Of the options, only changing gear is a permitted reason to take a hand off the wheel."
+},
+"1718": {
+"why": "A left U-turn at an intersection without lights is allowed when it blocks no traffic, the view is clear, and no sign forbids it."
 },
 "1719": {
 "why": "Driving too fast, not paying attention, and not knowing the vehicle can all lead to losing control."
 },
+"1720": {
+"why": "Driving under sedatives is forbidden, unless the prescription says otherwise."
+},
 "1721": {
 "why": "The handbrake keeps the vehicle from moving."
+},
+"1722": {
+"why": "Driving downhill in neutral is forbidden and very dangerous.",
+"tip": "Never neutral downhill."
 },
 "1723": {
 "why": "A road accident is an unplanned event that causes injury (including to the driver), damage to property, or both.",
 "tip": "Accident = not on purpose."
 },
+"1727": {
+"why": "A B licence also covers a private minibus up to 3,500 kg."
+},
+"1732": {
+"why": "The medical check for the licence is done by a doctor who has treated the applicant for at least three years."
+},
+"1736": {
+"why": "The registered owner is responsible, unless he proves who else was driving."
+},
+"1737": {
+"why": "Parking is prohibited on a pedestrian crossing and within 12 meters before it.",
+"tip": "12 m BEFORE the crossing."
+},
 "1738": {
 "why": "Children getting out of a vehicle may run into the road. Slow down and drive carefully at a low speed."
+},
+"1739": {
+"why": "You may pass a vehicle signalling left on its right side."
+},
+"1740": {
+"why": "No. Pushing a vehicle counts as driving it."
+},
+"1741": {
+"why": "At an intersection with no signs, give right-of-way to vehicles coming from your right.",
+"tip": "No signs = give way to the right."
+},
+"1742": {
+"why": "A U-turn is allowed from any lane, unless a sign prohibits it."
+},
+"1743": {
+"why": "You may not cross these lines, because the continuous line is on your side.",
+"tip": "The line on YOUR side decides."
 },
 "1744": {
 "why": "ESP prevents loss of control in a skid and keeps the vehicle on its course.",
 "tip": "ESP = against skidding. ABS = against wheel locking."
 },
+"1745": {
+"why": "You may overtake a vehicle on the hard shoulder, as long as none of your wheels crosses the continuous white line."
+},
+"1746": {
+"why": "Hand-propelled vehicles, tractors and slow vehicles that delay traffic may use the hard shoulder."
+},
+"1747": {
+"why": "Overtaking before a pedestrian crossing is always prohibited."
+},
+"1748": {
+"why": "Parking is prohibited within 12 meters before a pedestrian crossing."
+},
+"1751": {
+"why": "Even on green, do not enter an intersection when the exit is blocked.",
+"tip": "Green but blocked = wait."
+},
+"1752": {
+"why": "When two vehicles cannot pass each other, both keep as far right as possible, even onto the hard shoulder."
+},
+"1753": {
+"why": "Stopping or parking is prohibited within 20 meters before and after a level crossing.",
+"tip": "Level crossing = 20 m."
+},
 "1754": {
 "why": "A rear camera shows the blind areas behind the vehicle."
+},
+"1755": {
+"why": "On urban roads the limit for private cars is 50 k.p.h, unless a sign says otherwise.",
+"tip": "Urban = 50."
+},
+"1756": {
+"why": "After the level crossing sign, overtaking is prohibited until after the crossing."
+},
+"1757": {
+"why": "On a one-lane two-way road with a continuous separation line, stopping and parking are prohibited, even on the shoulder."
+},
+"1758": {
+"why": "Near schools and playgrounds, slow down and be more alert."
+},
+"1762": {
+"why": "Overtaking a vehicle that stopped before a level crossing is forbidden."
+},
+"1764": {
+"why": "A driver leaving a gas station gives way to all vehicles on the road, from every direction."
 },
 "1765": {
 "why": "The top of the head rest should be level with the top of the driver's head.",
 "tip": "Head rest top = head top."
 },
+"1766": {
+"why": "Do not stop, park or stand on a pedestrian crossing or within 12 meters before it."
+},
+"1767": {
+"why": "Vehicles driving in a bus lane may pass other vehicles on their right."
+},
+"1768": {
+"why": "A driver must not interfere with anyone else's right to use the road fully."
+},
 "1773": {
 "why": "According to the question, a freeway is only for vehicles that are able and allowed to drive at least 55 k.p.h."
+},
+"1774": {
+"why": "Fog lights are for heavy rain, fog or snow only."
+},
+"1775": {
+"why": "A licence can be revoked by the Licensing Authority, a court, or the Israel Police."
+},
+"1777": {
+"why": "Only simple repairs on the road, without inconvenience to others, and the vehicle may stay no more than 24 hours."
 },
 "1778": {
 "why": "In the annual test the facility records the vehicle's mileage from the odometer.",
 "tip": "Annual test records the kilometres."
+},
+"1779": {
+"why": "When turning left at an intersection without lights, always give way to oncoming vehicles.",
+"tip": "Turning left = oncoming traffic first."
+},
+"1780": {
+"why": "With a continuous line you may not overtake, so drive slowly behind the wagon."
+},
+"1781": {
+"why": "On a two-way road, pass a traffic island on its right, unless a sign says otherwise.",
+"tip": "Two-way = pass on the right."
+},
+"1782": {
+"why": "On a narrow steep road, the vehicle going downhill gives way and stops if needed.",
+"tip": "Downhill gives way to uphill."
+},
+"1783": {
+"why": "With a no-left-turn sign, a U-turn is allowed if it disturbs no traffic and no sign or marking forbids it."
+},
+"1784": {
+"why": "On a steep hill, do not overtake when your view is limited or blocked."
+},
+"1785": {
+"why": "Overtaking before a pedestrian crossing is prohibited on every road, urban or inter-urban."
+},
+"1788": {
+"why": "Yes, the Licensing Bureau may delay renewal, but only for an unpaid traffic fine."
 },
 "1789": {
 "why": "Check the engine oil before starting the engine, with the car on level ground.",
@@ -2037,5 +3682,18 @@ window.EXPLAIN = {
 "1791": {
 "why": "Skidding is likely in the first rain, and when there is mud or oil on the road.",
 "tip": "First rain = slippery."
+},
+"1792": {
+"why": "None of these is allowed in summer either: lights, wipers and enough tread are always required.",
+"tip": "All the answers are incorrect."
+},
+"1795": {
+"why": "Driving on the sidewalk is allowed only to clean it."
+},
+"1797": {
+"why": "Slow down especially at the entrance to a tunnel and inside it."
+},
+"1798": {
+"why": "Slow down especially in a congested area."
 }
 };
